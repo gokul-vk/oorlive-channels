@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
 OorLive Automated MPEG-TS Live Checker & Backup URL Manager.
+- Supports name_eng, tvg_name_ta, state, language, group_title, region, status
 - Zero external dependencies (Python 3.10+ stdlib only)
 - Verifies real 188-byte MPEG-TS sync packets (0x47) and fMP4 segments
 - Merges duplicate channels into primary URL + backupUrls
@@ -160,7 +161,6 @@ def parse_master_variants(manifest: str, base_url: str) -> tuple[list[str], int]
         if not safe_url(variant_url):
             continue
 
-        # Prefer AVC/H.264 and 720p/1080p variants for reliable Android/TV playback
         variants.append((int(is_hevc_only), int(height > 1080), abs((height or 720) - 720), bw, variant_url))
 
     variants.sort()
@@ -187,7 +187,6 @@ def extract_segments(manifest: str, base_url: str) -> tuple[list[str], bool]:
                 if safe_url(seg_url):
                     segments.append(seg_url)
 
-    # Last segment may not yet be published on CDN; test near-tail segments first
     candidates = segments[-3:-1] or segments[-1:]
     return candidates, is_fmp4
 
@@ -204,14 +203,12 @@ def inspect_stream(url: str, channel_name: str = "") -> tuple[bool, str, str]:
     except Exception as e:
         return False, "LIVE", str(e)[:80]
 
-    # Case 1: Direct raw MPEG-TS stream (non-HLS)
     text = raw.decode("utf-8-sig", errors="replace").lstrip()
     if not text.startswith("#EXTM3U"):
         if valid_mpeg_ts(raw):
             return True, resolution_label(0, channel_name), "OK (Direct TS)"
         return False, "LIVE", "Not #EXTM3U or MPEG-TS"
 
-    # Case 2: HLS Master Playlist
     max_height = 0
     if "#EXT-X-STREAM-INF:" in text:
         variant_urls, max_height = parse_master_variants(text, final_url)
@@ -222,7 +219,6 @@ def inspect_stream(url: str, channel_name: str = "") -> tuple[bool, str, str]:
 
     quality = resolution_label(max_height, channel_name)
 
-    # Case 3: Verify media segments from chosen variant(s)
     last_reason = "No valid segments"
     for v_url in variant_urls:
         try:
@@ -278,6 +274,15 @@ def stable_channel_id(name: str, region: str) -> str:
     return str(num or 1)
 
 
+def get_channel_name(item: dict) -> str:
+    """Extract channel display name across OorLive and standard schemas."""
+    for k in ("name_eng", "name", "title", "tvg_name_ta", "channel_name"):
+        val = str(item.get(k) or "").strip()
+        if val:
+            return val
+    return ""
+
+
 def detect_url_key(item: dict) -> str:
     for k in ("url", "streamUrl", "stream_url", "link"):
         if k in item and isinstance(item[k], str):
@@ -286,15 +291,17 @@ def detect_url_key(item: dict) -> str:
 
 
 def normalize_and_merge(raw_list: list[dict], exclusions: set[str]) -> list[dict]:
-    """Filter excluded items and merge duplicate (name + region) entries into backupUrls."""
+    """Filter excluded items and merge duplicate channels into backupUrls."""
     merged = {}
     order_keys = []
 
     for item in raw_list:
         if not isinstance(item, dict):
             continue
-        name = str(item.get("name") or item.get("title") or "").strip()
-        region = str(item.get("region") or item.get("district") or item.get("category") or "Tamil Nadu").strip()
+        name = get_channel_name(item)
+        name_ta = str(item.get("tvg_name_ta") or "").strip()
+        region = str(item.get("region") or item.get("district") or item.get("group_title") or "Unknown").strip()
+        state = str(item.get("state") or "Tamil Nadu").strip()
         url_key = detect_url_key(item)
         primary_url = str(item.get(url_key) or "").strip()
         existing_backups = item.get("backupUrls") or item.get("backup_urls") or []
@@ -305,6 +312,7 @@ def normalize_and_merge(raw_list: list[dict], exclusions: set[str]) -> list[dict
         if (
             (cid and f"id:{cid}".casefold() in exclusions)
             or (name and f"name:{name}".casefold() in exclusions)
+            or (name_ta and f"name:{name_ta}".casefold() in exclusions)
         ):
             continue
 
@@ -318,7 +326,7 @@ def normalize_and_merge(raw_list: list[dict], exclusions: set[str]) -> list[dict
         if not name or not candidate_urls:
             continue
 
-        group_key = (name.casefold(), region.casefold())
+        group_key = (name.casefold(), region.casefold(), state.casefold())
         if group_key not in merged:
             entry = dict(item)
             entry["_url_key"] = url_key
@@ -332,16 +340,17 @@ def normalize_and_merge(raw_list: list[dict], exclusions: set[str]) -> list[dict
             for u in candidate_urls:
                 if u not in existing_list:
                     existing_list.append(u)
-            # Fill missing logo if duplicate has one
             if not merged[group_key].get("logo") and item.get("logo"):
                 merged[group_key]["logo"] = item["logo"]
+            if not merged[group_key].get("tvg_name_ta") and name_ta:
+                merged[group_key]["tvg_name_ta"] = name_ta
 
     return [merged[k] for k in order_keys]
 
 
 def check_channel_entry(entry: dict) -> dict:
     """Test primary + backup URLs for one channel and promote working backup if needed."""
-    name = str(entry.get("name") or entry.get("title") or "")
+    name = get_channel_name(entry)
     candidates = entry["_candidates"]
     working = []
     errors = []
@@ -414,7 +423,6 @@ def main():
 
         working = res["working"]
         if working:
-            # First working URL becomes primary; if original index > 0, a backup was promoted!
             if working[0][0] > 0:
                 promoted_backups += 1
             primary_url = working[0][1]
@@ -424,13 +432,16 @@ def main():
             entry[url_key] = primary_url
             entry["backupUrls"] = backup_urls
             entry["quality"] = res["quality"]
+            entry["status"] = "active"
             entry["active"] = True
             live_channels.append(entry)
         else:
             dead_channels.append({
                 "id": entry.get("id", ""),
-                "name": entry.get("name") or entry.get("title") or "",
-                "region": entry.get("region") or entry.get("category") or "",
+                "name_eng": entry.get("name_eng") or get_channel_name(entry),
+                "tvg_name_ta": entry.get("tvg_name_ta", ""),
+                "group_title": entry.get("group_title", ""),
+                "region": entry.get("region", ""),
                 "errors": res["errors"],
             })
 
@@ -446,7 +457,6 @@ def main():
             "Preserving existing channels.json to avoid outage."
         )
 
-    # Preserve original wrapper format if input was {"channels": [...]}
     if wrapper_key:
         out_payload = dict(raw_data)
         out_payload[wrapper_key] = live_channels
