@@ -1,0 +1,54 @@
+name: OorLive MPEG-TS Channel Checker
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # 6 மணி நேரத்திற்கு ஒருமுறை (தினமும் 4 முறை)
+  push:
+    branches:
+      - main
+    paths:
+      - 'sources/channels_raw.json'
+      - 'exclude.txt'
+      - 'scripts/check_channels.py'
+  workflow_dispatch: # தேவைப்படும்போது கைமுறையாக இயக்க
+
+concurrency:
+  group: oorlive-channel-check
+  cancel-in-progress: true
+
+jobs:
+  verify-streams:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run MPEG-TS & Backup URL Checker
+        env:
+          CHECK_TIMEOUT: '7'
+          CHECK_WORKERS: '24'
+          MIN_GOOD_CHANNELS: '10'
+          ALLOW_INSECURE_SSL: 'true'
+        run: python3 scripts/check_channels.py
+
+      - name: Commit updated channels.json if changed
+        run: |
+          git config --global user.name "OorLive Bot"
+          git config --global user.email "action@github.com"
+          git add channels.json dead_channels.json status.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Auto-check channels ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin main
+            git push origin main
+          fi
