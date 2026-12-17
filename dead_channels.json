@@ -1,70 +1,5 @@
 [
   {
-    "id": "4",
-    "name_eng": "NTC TV [Tata Play]",
-    "tvg_name_ta": "NTC டிவி",
-    "group_title": "PLC",
-    "region": "Pattukkottai;Thanjavur",
-    "errors": [
-      {
-        "url": "https://cable85tataplay.akamaized.net/live/ntvpkt/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 403"
-      }
-    ]
-  },
-  {
-    "id": "6",
-    "name_eng": "Ultimate TV",
-    "tvg_name_ta": "அல்டிமேட் டிவி",
-    "group_title": "PLC",
-    "region": "Trichy",
-    "errors": [
-      {
-        "url": "https://cable92tataplay.akamaized.net/live/utv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 403"
-      }
-    ]
-  },
-  {
-    "id": "7",
-    "name_eng": "Anandham TV",
-    "tvg_name_ta": "ஆனந்தம் டிவி (தென்காசி)",
-    "group_title": "PLC",
-    "region": "Tenkasi",
-    "errors": [
-      {
-        "url": "https://server.sscloud7.in/live/anandhamtv/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
-      }
-    ]
-  },
-  {
-    "id": "12",
-    "name_eng": "Dharsan TV",
-    "tvg_name_ta": "தர்ஷன் டிவி",
-    "group_title": "Hindu Devotional",
-    "region": "Kanchipuram",
-    "errors": [
-      {
-        "url": "https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 403"
-      }
-    ]
-  },
-  {
-    "id": "16",
-    "name_eng": "Suriyan TV [OliDigital]",
-    "tvg_name_ta": "சூரியன் டிவி (சுரண்டை)",
-    "group_title": "PLC",
-    "region": "Surandai;Tenkasi",
-    "errors": [
-      {
-        "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 503"
-      }
-    ]
-  },
-  {
     "id": "18",
     "name_eng": "Aaryaa TV (Cloud7)",
     "tvg_name_ta": "ஆர்யா டிவி (Cloud7)",
@@ -72,7 +7,7 @@
     "region": "Erode",
     "errors": [
       {
-        "url": "https://live.sscloud7.in/live/aaryaatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.sscloud7.in/live/aaryaatv/index.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -85,21 +20,8 @@
     "region": "Puducherry",
     "errors": [
       {
-        "url": "https://bhagyam.iptv.pics/bhagyam/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://bhagyam.iptv.pics/bhagyam/index.m3u8",
         "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "29",
-    "name_eng": "Om Sakthi TV",
-    "tvg_name_ta": "ஓம் சக்தி டிவி",
-    "group_title": "PLC",
-    "region": "Sankarankovil;Tenkasi",
-    "errors": [
-      {
-        "url": "https://live1.sscloud7.com/live/omsakthitv/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
       }
     ]
   },
@@ -111,7 +33,7 @@
     "region": "Nagapattinam",
     "errors": [
       {
-        "url": "https://live.skystream.in/live/ntntv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.skystream.in/live/ntntv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -124,7 +46,7 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/kumaritv/gvkumaritv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://applelive.in/kumaritv/gvkumaritv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -137,21 +59,8 @@
     "region": "Cuddalore",
     "errors": [
       {
-        "url": "https://live.sscloud7.in/live/sakthitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.sscloud7.in/live/sakthitv/index.m3u8",
         "reason": "HTTP 400"
-      }
-    ]
-  },
-  {
-    "id": "38",
-    "name_eng": "Deiva Oli",
-    "tvg_name_ta": "தெய்வ ஒளி",
-    "group_title": "PLC",
-    "region": "Thoothukudi",
-    "errors": [
-      {
-        "url": "https://stream.sscloud7.in/live/deivaoli/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
       }
     ]
   },
@@ -163,8 +72,21 @@
     "region": "Vellore",
     "errors": [
       {
-        "url": "https://stream.ipcloud.live/velavantv/velavantvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.ipcloud.live/velavantv/velavantvhd/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "name_eng": "Tunes 6 Music",
+    "tvg_name_ta": "டியூன்ஸ் 6 மியூசிக்",
+    "group_title": "Music",
+    "region": "Coimbatore",
+    "errors": [
+      {
+        "url": "https://stream.d6-pro.com/Tunes6music/live/video.m3u8",
+        "reason": "Segment HTTP 404"
       }
     ]
   },
@@ -176,7 +98,7 @@
     "region": "Chengalpattu",
     "errors": [
       {
-        "url": "https://streaming.livebox.co.in/tharunmovieshls/live.m3u8?origin=github.com/amazeyourself",
+        "url": "https://streaming.livebox.co.in/tharunmovieshls/live.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -189,8 +111,8 @@
     "region": "Kanchipuram",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/successtv/successtvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/successtv/successtvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -202,8 +124,8 @@
     "region": "Tirupattur",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/phoenixtv/phoenixtv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/phoenixtv/phoenixtv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -215,8 +137,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://ipcloud.live/devadhaitv/devadhaitv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/devadhaitv/devadhaitv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -228,7 +150,7 @@
     "region": "Coimbatore",
     "errors": [
       {
-        "url": "http://rojatv.stream.nellaiiptv.com/rojatv/rojatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://rojatv.stream.nellaiiptv.com/rojatv/rojatv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -241,7 +163,7 @@
     "region": "Coimbatore",
     "errors": [
       {
-        "url": "http://rojatventer.stream.nellaiiptv.com/rojatventer/rojatventer/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://rojatventer.stream.nellaiiptv.com/rojatventer/rojatventer/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -254,7 +176,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://apstv-a1.tamilstream.in/apstv/apstv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://apstv-a1.tamilstream.in/apstv/apstv/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -267,8 +189,21 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://apsgold-a1.tamilstream.in/apsgold/apsgold/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://apsgold-a1.tamilstream.in/apsgold/apsgold/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
+      }
+    ]
+  },
+  {
+    "id": "68",
+    "name_eng": "Sasi TV",
+    "tvg_name_ta": "சசி டிவி",
+    "group_title": "PLC",
+    "region": "Aladipatti;Tirunelveli",
+    "errors": [
+      {
+        "url": "http://sasitv.phoenixcreations.online/sasitv/sasitv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -280,7 +215,7 @@
     "region": "Valliyur;Tirunelveli;Tenkasi",
     "errors": [
       {
-        "url": "http://sartv.phoenixcreations.online/sartv/sartv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://sartv.phoenixcreations.online/sartv/sartv/index.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
       }
     ]
@@ -293,7 +228,7 @@
     "region": "Alangulam;Tenkasi",
     "errors": [
       {
-        "url": "http://josetv.phoenixcreations.online/josetv/josetv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://josetv.phoenixcreations.online/josetv/josetv/index.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -306,7 +241,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://phoenix.phoenixcreations.online/phoenix/phoenix/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://phoenix.phoenixcreations.online/phoenix/phoenix/index.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -319,7 +254,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://phoenix-hs-ott.tamilstream.in/phoenix/phoenix/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://phoenix-hs-ott.tamilstream.in/phoenix/phoenix/playlist.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -332,7 +267,7 @@
     "region": "Trichy",
     "errors": [
       {
-        "url": "https://stream.galaxyott.live/live/sktv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.galaxyott.live/live/sktv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -345,7 +280,7 @@
     "region": "Tenkasi",
     "errors": [
       {
-        "url": "https://server.sscloud7.in/marantv/marantv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://server.sscloud7.in/marantv/marantv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -358,7 +293,20 @@
     "region": "Thoothukudi",
     "errors": [
       {
-        "url": "https://live.sscloud7.in/live/suryatv/index.mpd?origin=github.com/amazeyourself",
+        "url": "https://live.sscloud7.in/live/suryatv/index.mpd",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "76",
+    "name_eng": "Isai TV",
+    "tvg_name_ta": "இசை டிவி",
+    "group_title": "Music",
+    "region": "Ramanathapuram",
+    "errors": [
+      {
+        "url": "https://server.sscloud7.in/isaihd/isaihd/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -371,8 +319,8 @@
     "region": "Pochampalli;Krishnagiri",
     "errors": [
       {
-        "url": "https://ipcloud.live/udhayamtv/udhayamtv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/udhayamtv/udhayamtv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -384,8 +332,8 @@
     "region": "Erode",
     "errors": [
       {
-        "url": "https://ipcloud.live/mullaitv/mullaitv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 503"
+        "url": "https://ipcloud.live/mullaitv/mullaitv/index.m3u8",
+        "reason": "HTTP 403"
       }
     ]
   },
@@ -397,8 +345,8 @@
     "region": "Sambavarvadakarai",
     "errors": [
       {
-        "url": "https://ipcloud.live/sachintv/dhonitv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/sachintv/dhonitv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -410,21 +358,21 @@
     "region": "Sambavarvadakarai",
     "errors": [
       {
-        "url": "http://jptv.sscloud7.in/live/jptv/video.m3u8?origin=github.com/amazeyourself",
+        "url": "http://jptv.sscloud7.in/live/jptv/video.m3u8",
         "reason": "HTTP 404"
       }
     ]
   },
   {
-    "id": "91",
-    "name_eng": "Devasena TV",
-    "tvg_name_ta": "தேவசேனா டிவி",
+    "id": "90",
+    "name_eng": "Aaron TV",
+    "tvg_name_ta": "ஆரோன் டிவி",
     "group_title": "PLC",
     "region": "Sambavarvadakarai",
     "errors": [
       {
-        "url": "http://stream.onecloudlive.in/sachintv/devasenatvhd/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
+        "url": "http://stream.onecloudlive.in/sachintv/aarontvhd/index.m3u8",
+        "reason": "Empty or encrypted playlist"
       }
     ]
   },
@@ -436,8 +384,8 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://ipcloud.live/app/minnaltv/minnalhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/app/minnaltv/minnalhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -449,7 +397,7 @@
     "region": "Thisayanvilai;Tirunelveli",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/akilamtv/akilamtvhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/akilamtv/akilamtvhd/index.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -462,7 +410,7 @@
     "region": "Thisayanvilai;Tirunelveli",
     "errors": [
       {
-        "url": "https://stream.rojatv.cloud/AKILAMTV/onecloud/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.rojatv.cloud/AKILAMTV/onecloud/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -475,8 +423,8 @@
     "region": "Namakkal",
     "errors": [
       {
-        "url": "https://notvstream.in/queens/queens/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://notvstream.in/queens/queens/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -488,8 +436,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -501,21 +449,8 @@
     "region": "Sholavandan;Madurai",
     "errors": [
       {
-        "url": "https://view.apserver.in/tmp_hls3/aadhavantv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.apserver.in/tmp_hls3/aadhavantv/index.m3u8",
         "reason": "The read operation timed out"
-      }
-    ]
-  },
-  {
-    "id": "103",
-    "name_eng": "Aadhavan TV HD",
-    "tvg_name_ta": "ஆதவன் டிவி HD",
-    "group_title": "PLC",
-    "region": "Sholavandan;Madurai",
-    "errors": [
-      {
-        "url": "https://ipcloud.live/aadhavantv/aadhavanhd/index.m3u8?origin=github.com/amazeyourself&token=aadhavantv",
-        "reason": "HTTP 503"
       }
     ]
   },
@@ -527,7 +462,7 @@
     "region": "Sholavandan;Madurai",
     "errors": [
       {
-        "url": "https://live.olidigital.in/aadhavantvcolours/aadhavantvcolours/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.olidigital.in/aadhavantvcolours/aadhavantvcolours/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -540,7 +475,7 @@
     "region": "Sholavandan;Madurai",
     "errors": [
       {
-        "url": "https://view.apserver.in/tmp_hls4/aadhavancolours/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.apserver.in/tmp_hls4/aadhavancolours/index.m3u8",
         "reason": "The read operation timed out"
       }
     ]
@@ -553,7 +488,7 @@
     "region": "Sholavandan;Madurai",
     "errors": [
       {
-        "url": "http://mkpcloud.playit.plus:1024/AadhavanColours/AadhavanColours.stream/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://mkpcloud.playit.plus:1024/AadhavanColours/AadhavanColours.stream/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -566,7 +501,7 @@
     "region": "Vazhapadi;Salem",
     "errors": [
       {
-        "url": "https://live4.onecloudlive.in/maruthitv/maruthitvhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live4.onecloudlive.in/maruthitv/maruthitvhd/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -579,33 +514,7 @@
     "region": "Sivakasi;Virudhunagar",
     "errors": [
       {
-        "url": "https://stream.rojatv.cloud/jayam4k/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "109",
-    "name_eng": "Jayam TV Sivakasi [TamilStream]",
-    "tvg_name_ta": "ஜெயம் டிவி (சிவகாசி)",
-    "group_title": "PLC",
-    "region": "Sivakasi;Virudhunagar",
-    "errors": [
-      {
-        "url": "https://jayamtv-ott.tamilstream.in/jayamtv/sivakasi/playlist.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "110",
-    "name_eng": "Jayam TV Sivakasi [Phoenix]",
-    "tvg_name_ta": "ஜெயம் டிவி (சிவகாசி)",
-    "group_title": "PLC",
-    "region": "Sivakasi;Virudhunagar",
-    "errors": [
-      {
-        "url": "http://jayamtv.phoenixcreations.online/jayamtv/sivakasi/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.rojatv.cloud/jayam4k/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -618,7 +527,7 @@
     "region": "Kodaikanal",
     "errors": [
       {
-        "url": "https://ipcloud.live/mtv/menhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://ipcloud.live/mtv/menhd/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -631,8 +540,8 @@
     "region": "Cuddalore",
     "errors": [
       {
-        "url": "https://ipcloud.live/msntv/msntv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/msntv/msntv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -644,34 +553,21 @@
     "region": "Cuddalore",
     "errors": [
       {
-        "url": "https://ipcloud.live/msntv/saamitv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/msntv/saamitv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
   {
-    "id": "119",
-    "name_eng": "3 Star TV",
-    "tvg_name_ta": "3 ஸ்டார் டிவி",
+    "id": "126",
+    "name_eng": "Channel Spice",
+    "tvg_name_ta": "சேனல் ஸ்பைஸ்",
     "group_title": "PLC",
-    "region": "Chennai",
+    "region": "Theni",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/threestartv/threestarhd/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
-      }
-    ]
-  },
-  {
-    "id": "120",
-    "name_eng": "Shalini TV Tiruvannamalai",
-    "tvg_name_ta": "ஷாலினி டிவி (திருவண்ணாமலை)",
-    "group_title": "PLC",
-    "region": "Tiruvannamalai",
-    "errors": [
-      {
-        "url": "https://ipcloud.live/shalinitv/shalinitv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 503"
+        "url": "https://stream.onecloudlive.in/spicetv/spicetv/index.m3u8",
+        "reason": "HTTP 403"
       }
     ]
   },
@@ -683,8 +579,8 @@
     "region": "Theni",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/spicetv/spicetv/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
+        "url": "https://stream.onecloudlive.in/spicetv/spicetv/index.mpd",
+        "reason": "HTTP 403"
       }
     ]
   },
@@ -696,7 +592,7 @@
     "region": "Gobichettipalayam;Erode",
     "errors": [
       {
-        "url": "https://cdn1.rojatv.cloud/kumaran/tv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://cdn1.rojatv.cloud/kumaran/tv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -709,7 +605,7 @@
     "region": "Srivilliputhur;Virudhunagar",
     "errors": [
       {
-        "url": "https://hls.thendraltv.in/ganeshtv_ade49abb/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://hls.thendraltv.in/ganeshtv_ade49abb/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -722,7 +618,7 @@
     "region": "Erode",
     "errors": [
       {
-        "url": "https://live.cloudvu.in/rainbowtv/ssdslive/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.cloudvu.in/rainbowtv/ssdslive/playlist.m3u8",
         "reason": "<urlopen error [Errno 101] Network is unreachable>"
       }
     ]
@@ -735,21 +631,8 @@
     "region": "Erode",
     "errors": [
       {
-        "url": "https://cloudstream4k.com/rainbowtv/ssdslive/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://cloudstream4k.com/rainbowtv/ssdslive/index.m3u8",
         "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "137",
-    "name_eng": "Sai TV Madurai",
-    "tvg_name_ta": "சாய் டிவி (மதுரை)",
-    "group_title": "PLC",
-    "region": "Madurai",
-    "errors": [
-      {
-        "url": "https://stream.onecloudlive.in/saitvmdu/saitvmdu/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
       }
     ]
   },
@@ -761,7 +644,7 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/NOTV/SAITVMD/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/NOTV/SAITVMD/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -774,8 +657,8 @@
     "region": "Sivakasi;Virudhunagar",
     "errors": [
       {
-        "url": "https://ipcloud.live/anbutv/anbutvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/anbutv/anbutvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -787,8 +670,8 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "https://ipcloud.live/nellaitv/suriyatv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/nellaitv/suriyatv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -800,8 +683,8 @@
     "region": "Salem",
     "errors": [
       {
-        "url": "http://stream.ashokadigital.net/ashokaslm/paramstv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "http://stream.ashokadigital.net/ashokaslm/paramstv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -813,7 +696,7 @@
     "region": "Namakkal",
     "errors": [
       {
-        "url": "https://notvstream.in/kingtv/kingtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://notvstream.in/kingtv/kingtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -826,7 +709,33 @@
     "region": "Tenkasi",
     "errors": [
       {
-        "url": "https://live1.sscloud7.com/live/smileytv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live1.sscloud7.com/live/smileytv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "145",
+    "name_eng": "VIP TV Virudhunagar",
+    "tvg_name_ta": "VIP டிவி (விருதுநகர்)",
+    "group_title": "PLC",
+    "region": "Virudhunagar",
+    "errors": [
+      {
+        "url": "http://whistletv1.stream.nellaiiptv.com:80/live/whistletv1/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "146",
+    "name_eng": "Vishil TV",
+    "tvg_name_ta": "விசில் டிவி",
+    "group_title": "PLC",
+    "region": "Virudhunagar",
+    "errors": [
+      {
+        "url": "http://whistletv2.stream.nellaiiptv.com/live/whistletv2/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -839,7 +748,7 @@
     "region": "Alangulam;Tenkasi",
     "errors": [
       {
-        "url": "https://ipcloud.live/duraitv/live/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://ipcloud.live/duraitv/live/index.m3u8",
         "reason": "HTTP 403"
       }
     ]
@@ -852,7 +761,7 @@
     "region": "Alangulam;Tenkasi",
     "errors": [
       {
-        "url": "https://stream.iplive.xyz/hls/duraitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.iplive.xyz/hls/duraitv/index.m3u8",
         "reason": "HTTP 403"
       }
     ]
@@ -865,8 +774,8 @@
     "region": "Alangulam;Tenkasi",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/duraitv/classic/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 503"
+        "url": "https://stream.onecloudlive.in/duraitv/classic/index.m3u8",
+        "reason": "HTTP 403"
       }
     ]
   },
@@ -878,8 +787,8 @@
     "region": "Kerala",
     "errors": [
       {
-        "url": "https://applelive.in/appletv/appletvklm/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://applelive.in/appletv/appletvklm/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -891,8 +800,8 @@
     "region": "Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/jctv/jctv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://applelive.in/jctv/jctv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -904,8 +813,8 @@
     "region": "Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/digitaltv/digitaltv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://applelive.in/digitaltv/digitaltv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -917,7 +826,7 @@
     "region": "Tenkasi",
     "errors": [
       {
-        "url": "https://sscloud7.com/live/malartv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://sscloud7.com/live/malartv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -930,7 +839,7 @@
     "region": "Tiruvannamalai",
     "errors": [
       {
-        "url": "https://notvstream.in/arunaitv/arunaitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://notvstream.in/arunaitv/arunaitv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -943,7 +852,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://notvstream.in/rrtv/rrtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://notvstream.in/rrtv/rrtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -956,8 +865,21 @@
     "region": "Tiruppur",
     "errors": [
       {
-        "url": "https://notvstream.in/sstv/sstv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://notvstream.in/sstv/sstv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "167",
+    "name_eng": "UTV Mayuram",
+    "tvg_name_ta": "UTV மாயவரம்",
+    "group_title": "PLC",
+    "region": "Mayiladuthurai",
+    "errors": [
+      {
+        "url": "https://notvstream.in/utv/utv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -969,8 +891,8 @@
     "region": "Kanchipuram",
     "errors": [
       {
-        "url": "https://notvstream.in/hitechtv/hitechtv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://notvstream.in/hitechtv/hitechtv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -982,7 +904,7 @@
     "region": "Gandarvakottai;Thanjavur",
     "errors": [
       {
-        "url": "https://notvstream.in/rainbowtv/rainbowtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://notvstream.in/rainbowtv/rainbowtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -995,7 +917,7 @@
     "region": "Salem",
     "errors": [
       {
-        "url": "https://app.ashokadigital.net/app/78b1bc36/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://app.ashokadigital.net/app/78b1bc36/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1008,7 +930,7 @@
     "region": "Kanchipuram",
     "errors": [
       {
-        "url": "https://notvstream.in/tembletv/tembletv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://notvstream.in/tembletv/tembletv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1021,8 +943,8 @@
     "region": "Tiruvannamalai",
     "errors": [
       {
-        "url": "https://ipcloud.live/malathitv/malathitvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/malathitv/malathitvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -1034,7 +956,7 @@
     "region": "Erode",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/sangamamtv/sangamamtvhd/index.mpd?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/sangamamtv/sangamamtvhd/index.mpd",
         "reason": "HTTP 404"
       }
     ]
@@ -1047,7 +969,7 @@
     "region": "Erode",
     "errors": [
       {
-        "url": "https://stream.rojatv.cloud/SANGAMAMTV/onecloud/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.rojatv.cloud/SANGAMAMTV/onecloud/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1060,8 +982,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://live-stream.in/sscntv/sscntv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://live-stream.in/sscntv/sscntv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -1073,7 +995,7 @@
     "region": "Trichy",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/jeyantv/jeyantv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/jeyantv/jeyantv/index.m3u8",
         "reason": "HTTP 503"
       }
     ]
@@ -1086,7 +1008,7 @@
     "region": "Kanchipuram",
     "errors": [
       {
-        "url": "https://cloudstream4k.com/velantvhdkanchi/bsk/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://cloudstream4k.com/velantvhdkanchi/bsk/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1099,7 +1021,7 @@
     "region": "Dindigul",
     "errors": [
       {
-        "url": "https://ipcloud.live/jrptv/bala/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://ipcloud.live/jrptv/bala/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1112,7 +1034,7 @@
     "region": "Salem",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/NOTV/KAVINTV/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/NOTV/KAVINTV/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -1125,7 +1047,7 @@
     "region": "Salem",
     "errors": [
       {
-        "url": "https://app.ashokadigital.net/app/6a01fb97/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://app.ashokadigital.net/app/6a01fb97/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1138,7 +1060,7 @@
     "region": "Salem",
     "errors": [
       {
-        "url": "http://jawahar.7starcloud.com:1935/jawahartv/streamingbox2/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://jawahar.7starcloud.com:1935/jawahartv/streamingbox2/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1151,8 +1073,8 @@
     "region": "Kumbakonam",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/santhiyatv/santhiyatvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/santhiyatv/santhiyatvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -1164,7 +1086,7 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://in-2.castr.io/live_537b9540239611f08690576446b3c082/index.mpd?origin=github.com/amazeyourself",
+        "url": "https://in-2.castr.io/live_537b9540239611f08690576446b3c082/index.mpd",
         "reason": "HTTP 404"
       }
     ]
@@ -1177,21 +1099,8 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://mumt07.tangotv.in/zHjX9OFlANANDAMTV/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://mumt07.tangotv.in/zHjX9OFlANANDAMTV/index.m3u8",
         "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "211",
-    "name_eng": "Anandam Abi TV",
-    "tvg_name_ta": "ஆனந்தம் அபி டிவி",
-    "group_title": "PLC",
-    "region": "Madurai",
-    "errors": [
-      {
-        "url": "https://in-2.castr.io/live_40fb69e0107211f0adde2f394a2bbc0f/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
       }
     ]
   },
@@ -1203,21 +1112,8 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://mumt07.tangotv.in/zHjX9OFlABITV/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://mumt07.tangotv.in/zHjX9OFlABITV/index.m3u8",
         "reason": "HTTP 403"
-      }
-    ]
-  },
-  {
-    "id": "213",
-    "name_eng": "Anandam UTV",
-    "tvg_name_ta": "ஆனந்தம் UTV",
-    "group_title": "PLC",
-    "region": "Madurai",
-    "errors": [
-      {
-        "url": "https://in-2.castr.io/live_b47b59f00ef311f0ad1ef1ea4c2387d9/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
       }
     ]
   },
@@ -1229,7 +1125,7 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://mumt07.tangotv.in/zHjX9OFlUTVANANDAM/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://mumt07.tangotv.in/zHjX9OFlUTVANANDAM/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1242,7 +1138,7 @@
     "region": "Dharmapuri",
     "errors": [
       {
-        "url": "https://stream.ashokadigital.net/csktv/csktv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.ashokadigital.net/csktv/csktv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1255,7 +1151,7 @@
     "region": "Chekkanurani;Madurai",
     "errors": [
       {
-        "url": "https://vaanivisualsin.proxy.nellaiiptv.com/vaanitv/vaanitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://vaanivisualsin.proxy.nellaiiptv.com/vaanitv/vaanitv/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -1268,7 +1164,7 @@
     "region": "Kallakurichi",
     "errors": [
       {
-        "url": "https://ktismaservers.in:3456/live/kctntvlive.m3u8?origin=github.com/amazeyourself",
+        "url": "https://ktismaservers.in:3456/live/kctntvlive.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1281,7 +1177,7 @@
     "region": "Srivilliputhur;Virudhunagar",
     "errors": [
       {
-        "url": "http://120.138.14.16:8080/hls/tamilmagantv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://120.138.14.16:8080/hls/tamilmagantv/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -1294,7 +1190,7 @@
     "region": "Bhavani;Erode",
     "errors": [
       {
-        "url": "http://yours.7starcloud.com:1935/live/nmtv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://yours.7starcloud.com:1935/live/nmtv/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1307,7 +1203,7 @@
     "region": "Bhavani;Erode",
     "errors": [
       {
-        "url": "http://yours.7starcloud.com:1935/live/yourstv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://yours.7starcloud.com:1935/live/yourstv/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1320,7 +1216,7 @@
     "region": "Namakkal",
     "errors": [
       {
-        "url": "http://visaka.7starcloud.com:1935/live/visakatv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://visaka.7starcloud.com:1935/live/visakatv/playlist.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -1333,7 +1229,7 @@
     "region": "Karur",
     "errors": [
       {
-        "url": "http://hlsstream.apcloud.in/iworld/iworldhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://hlsstream.apcloud.in/iworld/iworldhd/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1346,7 +1242,7 @@
     "region": "Dindigul",
     "errors": [
       {
-        "url": "https://aadhavantamiltv.tamilstream.in/aadhavantamiltv/aadhavantamiltv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://aadhavantamiltv.tamilstream.in/aadhavantamiltv/aadhavantamiltv/playlist.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -1359,7 +1255,7 @@
     "region": "Virudhunagar",
     "errors": [
       {
-        "url": "http://jothibalatv.phoenixcreations.online/jothibalatv/jothibalatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://jothibalatv.phoenixcreations.online/jothibalatv/jothibalatv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1372,7 +1268,7 @@
     "region": "Kodumudi;Erode",
     "errors": [
       {
-        "url": "http://lotustv.phoenixcreations.online/lotustv/lotustv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://lotustv.phoenixcreations.online/lotustv/lotustv/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -1385,7 +1281,7 @@
     "region": "Ambasamudram",
     "errors": [
       {
-        "url": "http://thendraltv.phoenixcreations.online/thendraltv/thendraltv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://thendraltv.phoenixcreations.online/thendraltv/thendraltv/index.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
       }
     ]
@@ -1398,21 +1294,8 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "http://ntv.phoenixcreations.online/ntv/ntv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://ntv.phoenixcreations.online/ntv/ntv/index.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
-      }
-    ]
-  },
-  {
-    "id": "238",
-    "name_eng": "Sky Media",
-    "tvg_name_ta": "ஸ்கை மீடியா",
-    "group_title": "PLC",
-    "region": "Alangulam;Tenkasi",
-    "errors": [
-      {
-        "url": "http://skymedia.phoenixcreations.online/skymedia/skymedia/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 404"
       }
     ]
   },
@@ -1424,7 +1307,7 @@
     "region": "Pallipalayam;Namakkal",
     "errors": [
       {
-        "url": "http://magizhtv.phoenixcreations.online/magizhtv/magizhtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://magizhtv.phoenixcreations.online/magizhtv/magizhtv/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -1437,7 +1320,7 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "http://maatv.phoenixcreations.online/maatv/maatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://maatv.phoenixcreations.online/maatv/maatv/index.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -1450,7 +1333,7 @@
     "region": "Chennai",
     "errors": [
       {
-        "url": "https://stream.sscloud7.in/live/livepcv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.sscloud7.in/live/livepcv/index.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -1463,7 +1346,7 @@
     "region": "Alangulam;Tenkasi",
     "errors": [
       {
-        "url": "https://server.sscloud7.in/live/malartv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://server.sscloud7.in/live/malartv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1476,21 +1359,8 @@
     "region": "Kanyakumari",
     "errors": [
       {
-        "url": "https://rtmp.applelive.in/boystv/boystv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://rtmp.applelive.in/boystv/boystv/index.m3u8",
         "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "251",
-    "name_eng": "King TV Alangulam",
-    "tvg_name_ta": "கிங் டிவி (ஆலங்குளம்)",
-    "group_title": "PLC",
-    "region": "Alangulam;Tenkasi",
-    "errors": [
-      {
-        "url": "https://server.sscloud7.in/kingtv/kingtv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 503"
       }
     ]
   },
@@ -1502,7 +1372,20 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://live.sscloud7.in/stmtv/srithangamalaimurugantv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.sscloud7.in/stmtv/srithangamalaimurugantv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "255",
+    "name_eng": "KM Television",
+    "tvg_name_ta": "KM டெலிவிஷன்",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://stream.ashokadigital.net/KMTELEVISION/kmtelevision/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1515,7 +1398,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.ashokadigital.net/kmmusic/kmmusic/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.ashokadigital.net/kmmusic/kmmusic/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1528,7 +1411,7 @@
     "region": "Alangulam;Tenkasi",
     "errors": [
       {
-        "url": "https://server.sscloud7.in/live/velavantv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://server.sscloud7.in/live/velavantv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1541,7 +1424,7 @@
     "region": "Karur",
     "errors": [
       {
-        "url": "https://view.rcserver.in/tmp_hls10/jayamtvkarur/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.rcserver.in/tmp_hls10/jayamtvkarur/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1554,7 +1437,7 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://view.rcserver.in/tmp_hls15/jeyasubbumovies/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.rcserver.in/tmp_hls15/jeyasubbumovies/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1567,7 +1450,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://view.rcserver.in/tmp_hls14/tntv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.rcserver.in/tmp_hls14/tntv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1580,7 +1463,7 @@
     "region": "Karur",
     "errors": [
       {
-        "url": "https://view.rcserver.in/tmp_hls20/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.rcserver.in/tmp_hls20/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1593,7 +1476,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://view.rcserver.in/tmp_hls22/qmaxtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.rcserver.in/tmp_hls22/qmaxtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1606,7 +1489,7 @@
     "region": "Hosur",
     "errors": [
       {
-        "url": "https://view.apserver.in/tmp_hls2/thiraitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.apserver.in/tmp_hls2/thiraitv/index.m3u8",
         "reason": "The read operation timed out"
       }
     ]
@@ -1619,7 +1502,7 @@
     "region": "Hosur",
     "errors": [
       {
-        "url": "https://view.apserver.in/tmp_hls1/thiraitvplus/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.apserver.in/tmp_hls1/thiraitvplus/index.m3u8",
         "reason": "The read operation timed out"
       }
     ]
@@ -1632,7 +1515,7 @@
     "region": "Bhavani;Erode",
     "errors": [
       {
-        "url": "https://stream.apcloud.in/leaftv/leaftvhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.apcloud.in/leaftv/leaftvhd/index.m3u8",
         "reason": "HTTP 503"
       }
     ]
@@ -1645,8 +1528,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/taitaltv/live/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/taitaltv/live/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -1658,8 +1541,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/taitaltv/livetv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/taitaltv/livetv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -1671,7 +1554,7 @@
     "region": "Sankarankovil;Tenkasi",
     "errors": [
       {
-        "url": "https://server.sscloud7.in/live/bharathitv/index.mpd?origin=github.com/amazeyourself",
+        "url": "https://server.sscloud7.in/live/bharathitv/index.mpd",
         "reason": "HTTP 404"
       }
     ]
@@ -1684,7 +1567,7 @@
     "region": "Sankarankovil;Tenkasi",
     "errors": [
       {
-        "url": "https://live1.sscloud7.com/live/bharathithiraiulagam/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live1.sscloud7.com/live/bharathithiraiulagam/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1697,7 +1580,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://ajaytv.sscloud7.in/live/ajaytv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://ajaytv.sscloud7.in/live/ajaytv/index.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -1710,7 +1593,7 @@
     "region": "Kalakkad;Tirunelveli",
     "errors": [
       {
-        "url": "https://server.sscloud7.in/live/ayyatv/index.mpd?origin=github.com/amazeyourself",
+        "url": "https://server.sscloud7.in/live/ayyatv/index.mpd",
         "reason": "HTTP 503"
       }
     ]
@@ -1723,7 +1606,7 @@
     "region": "Kalakkad;Tirunelveli",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/samuthirapandi/ayyavaikundartv/index.mpd?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/samuthirapandi/ayyavaikundartv/index.mpd",
         "reason": "HTTP 503"
       }
     ]
@@ -1736,7 +1619,7 @@
     "region": "Kalakkad;Tirunelveli",
     "errors": [
       {
-        "url": "https://stream.rojatv.cloud/AYYAVAIKUNDARTV/onecloud/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.rojatv.cloud/AYYAVAIKUNDARTV/onecloud/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1749,7 +1632,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://amigofx.com:1936/easontv/easontv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://amigofx.com:1936/easontv/easontv/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1762,7 +1645,20 @@
     "region": "Alangulam;Tenkasi",
     "errors": [
       {
-        "url": "http://senthurtv.phoenixcreations.online/senthurtv/senthurtv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://senthurtv.phoenixcreations.online/senthurtv/senthurtv/playlist.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "286",
+    "name_eng": "Sri Velavan TV",
+    "tvg_name_ta": "ஸ்ரீ வேலவன் டிவி",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://rtmp.applelive.in/velavantv/srivelavantvultrahd/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1775,8 +1671,8 @@
     "region": "Cuddalore",
     "errors": [
       {
-        "url": "https://stream.ashokadigital.net/voicetv/voicetvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.ashokadigital.net/voicetv/voicetvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -1788,7 +1684,7 @@
     "region": "Kanyakumari",
     "errors": [
       {
-        "url": "https://live.applelive.in/enthirantv/enthirantv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.applelive.in/enthirantv/enthirantv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1801,7 +1697,7 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/robotv/robotv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://applelive.in/robotv/robotv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1814,8 +1710,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://server.sscloud7.in/live/malligai/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
+        "url": "https://server.sscloud7.in/live/malligai/index.mpd",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -1827,7 +1723,7 @@
     "region": "Kanchipuram",
     "errors": [
       {
-        "url": "http://103.78.164.62:8090/MMCLASSIC/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://103.78.164.62:8090/MMCLASSIC/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1840,7 +1736,7 @@
     "region": "Kanchipuram",
     "errors": [
       {
-        "url": "http://103.78.164.62:8090/QTVHD/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://103.78.164.62:8090/QTVHD/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1853,8 +1749,8 @@
     "region": "Kanchipuram",
     "errors": [
       {
-        "url": "https://app.ashokadigital.net/app/71b64f7b/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://app.ashokadigital.net/app/71b64f7b/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -1866,7 +1762,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.apcloud.in/chentv/chentvhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.apcloud.in/chentv/chentvhd/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1879,7 +1775,7 @@
     "region": "Ranipet",
     "errors": [
       {
-        "url": "https://ipcloud.live/kingtv/kingtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://ipcloud.live/kingtv/kingtv/index.m3u8",
         "reason": "HTTP 503"
       }
     ]
@@ -1892,8 +1788,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/yatra/yatratv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/yatra/yatratv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -1905,7 +1801,7 @@
     "region": "Rasipuram;Salem",
     "errors": [
       {
-        "url": "https://notvstream.in/nrstv/nrstv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://notvstream.in/nrstv/nrstv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1918,7 +1814,7 @@
     "region": "Tiruppur",
     "errors": [
       {
-        "url": "https://notvstream.in/tirupurvoicetv/tirupurvoicetv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://notvstream.in/tirupurvoicetv/tirupurvoicetv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1931,7 +1827,7 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "https://server.sscloud7.in/live/mayuritvtvl/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://server.sscloud7.in/live/mayuritvtvl/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1944,7 +1840,7 @@
     "region": "Kumbakonam",
     "errors": [
       {
-        "url": "https://live.singamcloud.in/gtv/gtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.singamcloud.in/gtv/gtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1957,7 +1853,7 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://play.applelive.in/hls/garudantv.m3u8?origin=github.com/amazeyourself",
+        "url": "https://play.applelive.in/hls/garudantv.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
       }
     ]
@@ -1970,7 +1866,7 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "http://live.brightmeltech.in/rajatv/rajatv.m3u8?origin=github.com/amazeyourself",
+        "url": "http://live.brightmeltech.in/rajatv/rajatv.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1983,7 +1879,7 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/vtv/vtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://applelive.in/vtv/vtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1996,8 +1892,8 @@
     "region": "Tenkasi",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/maxtv/maxtvtenkasi/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/maxtv/maxtvtenkasi/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2009,7 +1905,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/NOTV/AARTHITV/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/NOTV/AARTHITV/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2022,7 +1918,7 @@
     "region": "Kanchipuram",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/NOTV/KANCHITV/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/NOTV/KANCHITV/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2035,7 +1931,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://app.ashokadigital.net/app/7fff5003/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://app.ashokadigital.net/app/7fff5003/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2048,7 +1944,7 @@
     "region": "Usilampatti;Madurai",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/karnan/bharathitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/karnan/bharathitv/index.m3u8",
         "reason": "HTTP 403"
       }
     ]
@@ -2061,8 +1957,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/karnan/Nationaltv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/karnan/Nationaltv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2074,8 +1970,8 @@
     "region": "Paramakudi;Ramanathapuram",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/karnan/gtv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/karnan/gtv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2087,33 +1983,7 @@
     "region": "Pattukkottai;Thanjavur",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/karnan/vanaviltv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
-      }
-    ]
-  },
-  {
-    "id": "335",
-    "name_eng": "Vajra TV",
-    "tvg_name_ta": "வஜ்ரா டிவி",
-    "group_title": "PLC;VK Digital Platform",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "https://mmtv.stream.onecloudlive.in/mmtv/vajramtv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "337",
-    "name_eng": "Vajram TV",
-    "tvg_name_ta": "வஜ்ரம் டிவி",
-    "group_title": "PLC;VK Digital Platform",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "https://mmtv.stream.onecloudlive.in/mmtv/vajratv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/karnan/vanaviltv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2126,7 +1996,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://siii.mystreams.in/vtv/vtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://siii.mystreams.in/vtv/vtv/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -2139,7 +2009,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://siii.mystreams.in/live/vmusictv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://siii.mystreams.in/live/vmusictv/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -2152,7 +2022,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://siii.mystreams.in/live/vbhakthi/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://siii.mystreams.in/live/vbhakthi/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -2165,7 +2035,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://air.rojatv.cloud/hanshitha/tv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://air.rojatv.cloud/hanshitha/tv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2178,8 +2048,8 @@
     "region": "Trichy",
     "errors": [
       {
-        "url": "https://stream.iplive.xyz/mtv/mtvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.iplive.xyz/mtv/mtvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2191,7 +2061,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.sscloud7.in/live/maishatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.sscloud7.in/live/maishatv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2204,8 +2074,8 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/dolphintv/dolphintv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://applelive.in/dolphintv/dolphintv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2217,7 +2087,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/NOTV/ASOSACHENNAI/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/NOTV/ASOSACHENNAI/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2230,7 +2100,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/DINESH/PT2/index.m3u8?origin=github.com/amazeyourself&token=YAAL",
+        "url": "https://3.proxy.nellaiiptv.com/DINESH/PT2/index.m3u8?token=YAAL",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2243,7 +2113,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/DINESH/PT/index.m3u8?origin=github.com/amazeyourself&token=YAAL",
+        "url": "https://3.proxy.nellaiiptv.com/DINESH/PT/index.m3u8?token=YAAL",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2256,7 +2126,7 @@
     "region": "Udangudi;Thoothukudi",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/NOTV/IWORLDHD/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/NOTV/IWORLDHD/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2269,21 +2139,8 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "http://bamatv.phoenixcreations.online/bamatv/bama/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://bamatv.phoenixcreations.online/bamatv/bama/playlist.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
-      }
-    ]
-  },
-  {
-    "id": "358",
-    "name_eng": "Smart Sri",
-    "tvg_name_ta": "ஸ்மார்ட் ஸ்ரீ டிவி",
-    "group_title": "PLC",
-    "region": "Virudhunagar",
-    "errors": [
-      {
-        "url": "https://mumbai-edge.smartplaytv.in/smartsri/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -2295,7 +2152,7 @@
     "region": "Chennai",
     "errors": [
       {
-        "url": "https://stream.singamcloud.in/jjeyam/jjeyam/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.singamcloud.in/jjeyam/jjeyam/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2308,8 +2165,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.singamcloud.in/jeyamplus/jeyamplus/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.singamcloud.in/jeyamplus/jeyamplus/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2321,7 +2178,24 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "https://singamcloud.in/tharanitvtvl/tharanitvtvl/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://singamcloud.in/tharanitvtvl/tharanitvtvl/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "366",
+    "name_eng": "KRN TV",
+    "tvg_name_ta": "KRN டிவி",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://stream.onecloudlive.in/krntv/krntvhd/index.m3u8",
+        "reason": "HTTP 503"
+      },
+      {
+        "url": "https://stream.rojatv.cloud/KRNTVHD/onecloud/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2334,8 +2208,8 @@
     "region": "Vellore",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/aktvhd/aktv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/aktvhd/aktv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2347,7 +2221,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://mkpcloud.publicvm.com:1935/mkptv/myStream/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://mkpcloud.publicvm.com:1935/mkptv/myStream/playlist.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -2360,8 +2234,8 @@
     "region": "Sholavandan;Madurai",
     "errors": [
       {
-        "url": "https://ipcloud.live/solaitv/solaihd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/solaitv/solaihd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2373,7 +2247,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/salamtv/salamtvhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/salamtv/salamtvhd/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2386,7 +2260,7 @@
     "region": "Valliyur;Tirunelveli",
     "errors": [
       {
-        "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8?origin=github.com/amazeyourself",
+        "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -2399,7 +2273,7 @@
     "region": "Valliyur;Tirunelveli",
     "errors": [
       {
-        "url": "https://stream.sscloud7.com/live/mahimaitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.sscloud7.com/live/mahimaitv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2412,8 +2286,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://applelive.in/crstv/crstv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://applelive.in/crstv/crstv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2425,7 +2299,7 @@
     "region": "Kanyakumari",
     "errors": [
       {
-        "url": "https://play.applelive.in/hls/nanjilnathamtv.m3u8?origin=github.com/amazeyourself",
+        "url": "https://play.applelive.in/hls/nanjilnathamtv.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
       }
     ]
@@ -2438,8 +2312,8 @@
     "region": "Marthandam;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/jesustv/jesustv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://applelive.in/jesustv/jesustv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2451,7 +2325,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://live.brightmeltech.in/jkingtv/jkingtv.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.brightmeltech.in/jkingtv/jkingtv.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2464,8 +2338,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://ipcloud.live/novamani/kingofglorytv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/novamani/kingofglorytv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2477,8 +2351,8 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "https://app.xstream.onecloudlive.in/jtktv/jtktvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://app.xstream.onecloudlive.in/jtktv/jtktvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2490,8 +2364,8 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/winvisiontv/winvisiontv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://applelive.in/winvisiontv/winvisiontv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2503,33 +2377,7 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/gcv/gcv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
-      }
-    ]
-  },
-  {
-    "id": "409",
-    "name_eng": "PCN Channel",
-    "tvg_name_ta": "PCN சேனல்",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "411",
-    "name_eng": "Top TV Thuraiyur",
-    "tvg_name_ta": "டாப் டிவி (துறையூர்)",
-    "group_title": "PLC",
-    "region": "Thuraiyur;Trichy",
-    "errors": [
-      {
-        "url": "https://stream.onecloudlive.in/toptv/toptvhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://applelive.in/gcv/gcv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2542,7 +2390,7 @@
     "region": "Thuraiyur;Trichy",
     "errors": [
       {
-        "url": "https://stream.rojatv.cloud/TOPTV/onecloud/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.rojatv.cloud/TOPTV/onecloud/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2555,7 +2403,7 @@
     "region": "Chennai",
     "errors": [
       {
-        "url": "https://annainew.livebox.co.in/annaitamilhls/live.m3u8?origin=github.com/amazeyourself",
+        "url": "https://annainew.livebox.co.in/annaitamilhls/live.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2568,7 +2416,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://srnet-bmlive-net.proxy.nellaiiptv.com/isaisaral/mystream/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://srnet-bmlive-net.proxy.nellaiiptv.com/isaisaral/mystream/playlist.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2581,7 +2429,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://srnet-bmlive-net.proxy.nellaiiptv.com/srmusic/myStream/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://srnet-bmlive-net.proxy.nellaiiptv.com/srmusic/myStream/playlist.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2594,7 +2442,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://arulstream.in:1935/ArulTv/live/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://arulstream.in:1935/ArulTv/live/playlist.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2607,7 +2455,7 @@
     "region": "Kanchipuram",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/NOTV/KANCHIMEDIA/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/NOTV/KANCHIMEDIA/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2620,7 +2468,20 @@
     "region": "Anjugramam;Kanyakumari",
     "errors": [
       {
-        "url": "https://web.applelive.in/bhagavathtv/bhagavathtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://web.applelive.in/bhagavathtv/bhagavathtv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "425",
+    "name_eng": "Global TV",
+    "tvg_name_ta": "குளோபல் டிவி",
+    "group_title": "PLC",
+    "region": "Nagercoil;Kanyakumari",
+    "errors": [
+      {
+        "url": "https://applelive.in/globaltv/globaltv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2633,7 +2494,7 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/penguinhd/penguinhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://applelive.in/penguinhd/penguinhd/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2646,7 +2507,7 @@
     "region": "Alangulam;Tenkasi",
     "errors": [
       {
-        "url": "https://live1.sscloud7.in/live/ayyatv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live1.sscloud7.in/live/ayyatv/playlist.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -2659,7 +2520,7 @@
     "region": "Canada",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/ANALAI_MOVIE/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/ANALAI_MOVIE/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2672,7 +2533,7 @@
     "region": "Canada",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/MONTAMIL_CINEMA/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/MONTAMIL_CINEMA/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -2685,20 +2546,7 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/jesusalivetv/jesusalivetv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "439",
-    "name_eng": "Royal TV",
-    "tvg_name_ta": "ராயல் டிவி (நாகர்கோவில்)",
-    "group_title": "PLC",
-    "region": "Nagercoil;Kanyakumari",
-    "errors": [
-      {
-        "url": "https://applelive.in/royaltv/royaltv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://applelive.in/jesusalivetv/jesusalivetv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2711,8 +2559,8 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/ayyatv/ayyatv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://applelive.in/ayyatv/ayyatv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2724,7 +2572,7 @@
     "region": "Tenkasi",
     "errors": [
       {
-        "url": "http://subash.phoenixcreations.online/subash/subash/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://subash.phoenixcreations.online/subash/subash/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -2737,7 +2585,7 @@
     "region": "Valliyur;Tirunelveli",
     "errors": [
       {
-        "url": "https://surya.suriyantv.in/hls/app/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://surya.suriyantv.in/hls/app/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -2750,7 +2598,7 @@
     "region": "Thoothukudi",
     "errors": [
       {
-        "url": "http://annaitv.phoenixcreations.online/annai/annaitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://annaitv.phoenixcreations.online/annai/annaitv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2763,7 +2611,7 @@
     "region": "Thoothukudi",
     "errors": [
       {
-        "url": "http://gold24.phoenixcreations.online/gold24/gold24/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://gold24.phoenixcreations.online/gold24/gold24/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -2776,7 +2624,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://pontv.phoenixcreations.online/pontv/pon/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://pontv.phoenixcreations.online/pontv/pon/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2789,7 +2637,7 @@
     "region": "Valliyur;Tirunelveli",
     "errors": [
       {
-        "url": "http://kakatv.phoenixcreations.online/kakatv/kaka/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://kakatv.phoenixcreations.online/kakatv/kaka/index.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -2802,7 +2650,7 @@
     "region": "Valliyur;Tirunelveli",
     "errors": [
       {
-        "url": "http://kannatv.phoenixcreations.online/kannatv/kanna/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://kannatv.phoenixcreations.online/kannatv/kanna/index.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
       }
     ]
@@ -2815,7 +2663,7 @@
     "region": "Alangulam;Surandai;Sankarankovil;Tenkasi",
     "errors": [
       {
-        "url": "https://joshuatv-hs1.tamilstream.in/joshuatv/joshuatv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://joshuatv-hs1.tamilstream.in/joshuatv/joshuatv/playlist.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -2828,8 +2676,8 @@
     "region": "Alangulam;Surandai;Sankarankovil;Tenkasi",
     "errors": [
       {
-        "url": "http://joshuatv-live.phoenixcreations.online/joshuatv/live/playlist.m3u8?origin=github.com/amazeyourself",
-        "reason": "timed out"
+        "url": "http://joshuatv-live.phoenixcreations.online/joshuatv/live/playlist.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2841,7 +2689,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.sscloud7.in/live/paasamalartv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.sscloud7.in/live/paasamalartv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2854,7 +2702,7 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/karthick/vimaltv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/karthick/vimaltv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2867,8 +2715,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/karthick/deivegaolitv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/karthick/deivegaolitv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -2880,7 +2728,7 @@
     "region": "Alangulam;Tenkasi",
     "errors": [
       {
-        "url": "https://live1.sscloud7.in/live/mariyevazhgatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live1.sscloud7.in/live/mariyevazhgatv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2893,21 +2741,8 @@
     "region": "Alangulam;Tenkasi",
     "errors": [
       {
-        "url": "https://live1.sscloud7.in/live/arputhamtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live1.sscloud7.in/live/arputhamtv/index.m3u8",
         "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "462",
-    "name_eng": "Selva Tamil TV",
-    "tvg_name_ta": "செல்வ தமிழ் டிவி",
-    "group_title": "PLC",
-    "region": "Alangulam;Tenkasi",
-    "errors": [
-      {
-        "url": "https://stream.sscloud7.in/live/selvatamiltv/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
       }
     ]
   },
@@ -2919,7 +2754,7 @@
     "region": "Karur",
     "errors": [
       {
-        "url": "https://view.rcserver.in/tmp_hls23/kaalaitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.rcserver.in/tmp_hls23/kaalaitv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2932,7 +2767,7 @@
     "region": "Karur",
     "errors": [
       {
-        "url": "https://view.rcserver.in/tmp_hls24/sktv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.rcserver.in/tmp_hls24/sktv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2945,25 +2780,8 @@
     "region": "Karur",
     "errors": [
       {
-        "url": "https://view.rcserver.in/tmp_hls18/skmusic/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.rcserver.in/tmp_hls18/skmusic/index.m3u8",
         "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "470",
-    "name_eng": "MR TV",
-    "tvg_name_ta": "MR டிவி",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "https://rtmp.bmlive.net/bms/bms/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 404"
-      },
-      {
-        "url": "https://live.apcloud.in/mrtv/mrtvhd/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
       }
     ]
   },
@@ -2975,7 +2793,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://rtmp.bmlive.net/bms/ahatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://rtmp.bmlive.net/bms/ahatv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2988,7 +2806,7 @@
     "region": "Anjugramam;Kanyakumari",
     "errors": [
       {
-        "url": "https://web.applelive.in/anisatv/anisatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://web.applelive.in/anisatv/anisatv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3001,7 +2819,7 @@
     "region": "Chennai",
     "errors": [
       {
-        "url": "https://sanplayout.xyz/live2/crayonztv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://sanplayout.xyz/live2/crayonztv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3014,7 +2832,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://rtmp.bmlive.net/stream/skmedia/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://rtmp.bmlive.net/stream/skmedia/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3027,7 +2845,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/mullaitvhd/thirumalai/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/mullaitvhd/thirumalai/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3040,8 +2858,8 @@
     "region": "Tiruchendur;Thoothukudi",
     "errors": [
       {
-        "url": "https://ipcloud.live/saharatv/saharatvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://ipcloud.live/saharatv/saharatvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -3053,7 +2871,7 @@
     "region": "Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/islamicchannel/islamicchannel/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://applelive.in/islamicchannel/islamicchannel/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3066,8 +2884,21 @@
     "region": "Salem",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/sriarjuntv/sriarjun/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/sriarjuntv/sriarjun/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "493",
+    "name_eng": "Magalir TV",
+    "tvg_name_ta": "மகளிர் டிவி",
+    "group_title": "Lifestyle",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://ipcloud.live/ctn/magalir/index.m3u8",
+        "reason": "HTTP 503"
       }
     ]
   },
@@ -3079,7 +2910,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.sscloud7.in/live/ddtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.sscloud7.in/live/ddtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3092,8 +2923,21 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://server1.thewebworld.in:3797/stream/play.m3u8?origin=github.com/amazeyourself",
+        "url": "https://server1.thewebworld.in:3797/stream/play.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
+      }
+    ]
+  },
+  {
+    "id": "499",
+    "name_eng": "R TV",
+    "tvg_name_ta": "R டிவி",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://ipcloud.live/rtv/rtvstream/index.m3u8",
+        "reason": "HTTP 503"
       }
     ]
   },
@@ -3105,7 +2949,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/NOTV/NEWS80/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/NOTV/NEWS80/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3118,7 +2962,7 @@
     "region": "Tenkasi",
     "errors": [
       {
-        "url": "https://rktv-hs1.tamilstream.in/rktv/tenkasi/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://rktv-hs1.tamilstream.in/rktv/tenkasi/playlist.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -3131,7 +2975,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://sstv-ott.tamilstream.in/sstv/sstv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://sstv-ott.tamilstream.in/sstv/sstv/playlist.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -3144,21 +2988,8 @@
     "region": "Valliyur;Tirunelveli",
     "errors": [
       {
-        "url": "http://rajatv.phoenixcreations.online/rajatv/raja/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://rajatv.phoenixcreations.online/rajatv/raja/playlist.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
-      }
-    ]
-  },
-  {
-    "id": "509",
-    "name_eng": "MM TV Valliyur",
-    "tvg_name_ta": "MM டிவி (வள்ளியூர்)",
-    "group_title": "PLC",
-    "region": "Valliyur;Tirunelveli",
-    "errors": [
-      {
-        "url": "http://mmtv.phoenixcreations.online/mmtv/mm/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
       }
     ]
   },
@@ -3170,7 +3001,7 @@
     "region": "Nilgiris",
     "errors": [
       {
-        "url": "https://stream6.livebox.co.in/manasutvhls/live.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream6.livebox.co.in/manasutvhls/live.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3183,7 +3014,7 @@
     "region": "Sivaganga",
     "errors": [
       {
-        "url": "http://nilatvsg.stream.mystreams.in/live/nilatvsg/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://nilatvsg.stream.mystreams.in/live/nilatvsg/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3196,7 +3027,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://jowhtv.phoenixcreations.online/jowhtv/jowh/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://jowhtv.phoenixcreations.online/jowhtv/jowh/index.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
       }
     ]
@@ -3209,7 +3040,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://rtmp.bmlive.net/bms/bmtv/stream.m3u8?origin=github.com/amazeyourself",
+        "url": "https://rtmp.bmlive.net/bms/bmtv/stream.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3222,21 +3053,8 @@
     "region": "Polur;Tiruvannamalai",
     "errors": [
       {
-        "url": "https://live.singamcloud.in/jayamtv/jayamki/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.singamcloud.in/jayamtv/jayamki/index.m3u8",
         "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "519",
-    "name_eng": "Mathan TV",
-    "tvg_name_ta": "மதன் டிவி",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "https://ipcloud.live/mathantv/mathantv/index.mpd?origin=github.com/amazeyourself",
-        "reason": "Not #EXTM3U or MPEG-TS"
       }
     ]
   },
@@ -3248,8 +3066,21 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://applelive.in/eagletv/eagletv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://applelive.in/eagletv/eagletv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "525",
+    "name_eng": "Omm TV Nagercoil",
+    "tvg_name_ta": "ஓம் டிவி (நாகர்கோவில்)",
+    "group_title": "Hindu Devotional",
+    "region": "Nagercoil;Kanyakumari",
+    "errors": [
+      {
+        "url": "https://web.applelive.in/ommtv/ommtv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -3261,7 +3092,7 @@
     "region": "Nagercoil;Kanyakumari",
     "errors": [
       {
-        "url": "https://web.applelive.in/stream/kktv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://web.applelive.in/stream/kktv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3274,7 +3105,7 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/righttv/live/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/righttv/live/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3287,7 +3118,7 @@
     "region": "Ariyalur",
     "errors": [
       {
-        "url": "https://app.ashokadigital.net/app/0fca457c/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://app.ashokadigital.net/app/0fca457c/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3300,7 +3131,7 @@
     "region": "Chidambaram;Cuddalore",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/atntv/atnhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.onecloudlive.in/atntv/atnhd/index.m3u8",
         "reason": "HTTP 403"
       }
     ]
@@ -3313,7 +3144,7 @@
     "region": "Nilgiris",
     "errors": [
       {
-        "url": "https://rojatv.cloud/nbtv/nbtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://rojatv.cloud/nbtv/nbtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3326,7 +3157,7 @@
     "region": "Trichy",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/NOTV/VTV1/index.m3u8?origin=github.com/amazeyourself&token=GTR",
+        "url": "https://3.proxy.nellaiiptv.com/NOTV/VTV1/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3339,7 +3170,7 @@
     "region": "Trichy",
     "errors": [
       {
-        "url": "https://real-vk.proxy.nellaiiptv.com/VTV/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://real-vk.proxy.nellaiiptv.com/VTV/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3352,7 +3183,7 @@
     "region": "Shoolagiri;Krishnagiri",
     "errors": [
       {
-        "url": "https://ipcloud.live/vip/viptv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://ipcloud.live/vip/viptv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3365,7 +3196,7 @@
     "region": "Canada",
     "errors": [
       {
-        "url": "https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8",
         "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ss"
       }
     ]
@@ -3378,7 +3209,7 @@
     "region": "Canada",
     "errors": [
       {
-        "url": "https://live20.bozztv.com/giatv/giatv-Sooriyantv/Sooriyantv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live20.bozztv.com/giatv/giatv-Sooriyantv/Sooriyantv/playlist.m3u8",
         "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ss"
       }
     ]
@@ -3391,7 +3222,7 @@
     "region": "United Kingdom",
     "errors": [
       {
-        "url": "https://ap02.iqplay.tv:8082/hls/thailive/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://ap02.iqplay.tv:8082/hls/thailive/playlist.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3404,7 +3235,7 @@
     "region": "Canada",
     "errors": [
       {
-        "url": "https://ca.streamjo.com/live/samugam.m3u8?origin=github.com/amazeyourself",
+        "url": "https://ca.streamjo.com/live/samugam.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3417,7 +3248,7 @@
     "region": "United Kingdom",
     "errors": [
       {
-        "url": "https://tcclbtc.iptelevision.live/btc/video.m3u8?origin=github.com/amazeyourself",
+        "url": "https://tcclbtc.iptelevision.live/btc/video.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -3430,7 +3261,7 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://ktismaservers.in:3545/live/jctvlive.m3u8?origin=github.com/amazeyourself",
+        "url": "https://ktismaservers.in:3545/live/jctvlive.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3443,8 +3274,8 @@
     "region": "Canada",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -3456,7 +3287,7 @@
     "region": "Canada",
     "errors": [
       {
-        "url": "https://stream.rojatv.cloud/ME24TAMIL/onecloud/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.rojatv.cloud/ME24TAMIL/onecloud/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3469,7 +3300,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://transcoding.livebox.co.in/Yeshuahls/live.m3u8?origin=github.com/amazeyourself",
+        "url": "https://transcoding.livebox.co.in/Yeshuahls/live.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -3482,8 +3313,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://app.xstream.onecloudlive.in/abinayatv/abinayatv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://app.xstream.onecloudlive.in/abinayatv/abinayatv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -3495,7 +3326,7 @@
     "region": "Sri Lanka",
     "errors": [
       {
-        "url": "https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8",
         "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ss"
       }
     ]
@@ -3508,21 +3339,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://srvx.nellaiiptv.com/restream/4yw4r6/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://srvx.nellaiiptv.com/restream/4yw4r6/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
-      }
-    ]
-  },
-  {
-    "id": "587",
-    "name_eng": "Jayam TV Trichy",
-    "tvg_name_ta": "ஜெயம் டிவி (திருச்சி)",
-    "group_title": "PLC",
-    "region": "Trichy",
-    "errors": [
-      {
-        "url": "https://live.onecloudlive.in/jmhd/jmtv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
       }
     ]
   },
@@ -3534,7 +3352,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.ipcloud.live/kathirtvhd/livestream/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.ipcloud.live/kathirtvhd/livestream/index.m3u8",
         "reason": "HTTP 503"
       }
     ]
@@ -3547,7 +3365,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://dharnitv.phoenixcreations.online/dharnitv/dharni/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://dharnitv.phoenixcreations.online/dharnitv/dharni/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3560,7 +3378,7 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://vezhamugam.stream.nellaiiptv.com/vezhamugam/live/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://vezhamugam.stream.nellaiiptv.com/vezhamugam/live/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3573,21 +3391,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://live.primestream.in/prime/music/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.primestream.in/prime/music/index.m3u8",
         "reason": "HTTP 400"
-      }
-    ]
-  },
-  {
-    "id": "594",
-    "name_eng": "Deepam TV",
-    "tvg_name_ta": "தீபம் டிவி",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "http://deepam.7starcloud.com:1935/live/deepamtv/live.m3u8?origin=github.com/amazeyourself",
-        "reason": "HTTP 404"
       }
     ]
   },
@@ -3599,7 +3404,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://devatv.sscloud7.in/live/devatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://devatv.sscloud7.in/live/devatv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3612,7 +3417,7 @@
     "region": "Kanyakumari",
     "errors": [
       {
-        "url": "https://live.applelive.in/boobsh/boobsh/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.applelive.in/boobsh/boobsh/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3625,7 +3430,7 @@
     "region": "Chennai",
     "errors": [
       {
-        "url": "http://jothi.inet.moe/jothitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://jothi.inet.moe/jothitv/index.m3u8",
         "reason": "HTTP 400"
       }
     ]
@@ -3638,8 +3443,8 @@
     "region": "Thanjavur",
     "errors": [
       {
-        "url": "https://stream.ipcloud.live/appletv/appletv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.ipcloud.live/appletv/appletv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -3651,7 +3456,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://view.rcserver.in/tmp_hls32/banyantv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.rcserver.in/tmp_hls32/banyantv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3664,7 +3469,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://sanplayout.xyz/live2/a1medianews/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://sanplayout.xyz/live2/a1medianews/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3677,7 +3482,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://samson.streamerr.co:8081/tvt/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://samson.streamerr.co:8081/tvt/index.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
       }
     ]
@@ -3690,7 +3495,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://hlsstream.olidigital.in/cholatv/cholatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://hlsstream.olidigital.in/cholatv/cholatv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3703,7 +3508,7 @@
     "region": "Canada",
     "errors": [
       {
-        "url": "https://amigofx.com:1936/tv360/tv360/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://amigofx.com:1936/tv360/tv360/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3716,7 +3521,7 @@
     "region": "Surandai;Tenkasi",
     "errors": [
       {
-        "url": "https://stream.iplive.xyz/limetv/limetvchannel/index.mpd?origin=github.com/amazeyourself",
+        "url": "https://stream.iplive.xyz/limetv/limetvchannel/index.mpd",
         "reason": "The read operation timed out"
       }
     ]
@@ -3729,7 +3534,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.apcloud.in/jettvhd/jettv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.apcloud.in/jettvhd/jettv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3742,7 +3547,7 @@
     "region": "Madurai",
     "errors": [
       {
-        "url": "https://app.xstream.onecloudlive.in/maduraiarasi/livestream/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://app.xstream.onecloudlive.in/maduraiarasi/livestream/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3755,7 +3560,7 @@
     "region": "Europe",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/DINESH/EURO/index.m3u8?origin=github.com/amazeyourself&token=YAAL",
+        "url": "https://3.proxy.nellaiiptv.com/DINESH/EURO/index.m3u8?token=YAAL",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3768,7 +3573,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/DINESH/NRJTV/index.m3u8?origin=github.com/amazeyourself&token=YAAL",
+        "url": "https://3.proxy.nellaiiptv.com/DINESH/NRJTV/index.m3u8?token=YAAL",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3781,7 +3586,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/DINESH/PJTV/index.m3u8?origin=github.com/amazeyourself&token=YAAL",
+        "url": "https://3.proxy.nellaiiptv.com/DINESH/PJTV/index.m3u8?token=YAAL",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3794,7 +3599,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://2.proxy.nellaiiptv.com/EyeMedia/EyeTV/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://2.proxy.nellaiiptv.com/EyeMedia/EyeTV/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3807,7 +3612,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://2.proxy.nellaiiptv.com/EyeMedia/music/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://2.proxy.nellaiiptv.com/EyeMedia/music/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3820,7 +3625,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://2.proxy.nellaiiptv.com/EyeMedia/comedy/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://2.proxy.nellaiiptv.com/EyeMedia/comedy/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3833,7 +3638,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://belantv.phoenixcreations.online/belantv/belan/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://belantv.phoenixcreations.online/belantv/belan/playlist.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -3846,7 +3651,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://veltv.phoenixcreations.online/veltv/vel/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://veltv.phoenixcreations.online/veltv/vel/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3859,7 +3664,7 @@
     "region": "Thoothukudi",
     "errors": [
       {
-        "url": "http://kingstv.phoenixcreations.online/kingstv/kings/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://kingstv.phoenixcreations.online/kingstv/kings/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3872,7 +3677,7 @@
     "region": "Karur",
     "errors": [
       {
-        "url": "http://bigiltv.phoenixcreations.online/bigiltv/bigiltv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://bigiltv.phoenixcreations.online/bigiltv/bigiltv/playlist.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -3885,7 +3690,7 @@
     "region": "Karur",
     "errors": [
       {
-        "url": "http://vetritv.phoenixcreations.online/vetritv/vetritv/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://vetritv.phoenixcreations.online/vetritv/vetritv/playlist.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -3898,7 +3703,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://view.apserver.in/tmp_hls6/srisakthitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://view.apserver.in/tmp_hls6/srisakthitv/index.m3u8",
         "reason": "The read operation timed out"
       }
     ]
@@ -3911,7 +3716,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://real-vk.proxy.nellaiiptv.com/PDPTV/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://real-vk.proxy.nellaiiptv.com/PDPTV/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3924,7 +3729,7 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "http://srvvii.nellaiiptv.com:8033/iptv.com/live/smstv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://srvvii.nellaiiptv.com:8033/iptv.com/live/smstv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3937,7 +3742,7 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "http://sharktv.stream.mystreams.in/sharktv/sharktv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://sharktv.stream.mystreams.in/sharktv/sharktv/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -3950,8 +3755,8 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "http://srvvii.nellaiiptv.com:8033/app-restream/b3nd9s-naveentv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "timed out"
+        "url": "http://srvvii.nellaiiptv.com:8033/app-restream/b3nd9s-naveentv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -3963,7 +3768,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://real-vk.proxy.nellaiiptv.com/SRIVARAHITV/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://real-vk.proxy.nellaiiptv.com/SRIVARAHITV/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3976,7 +3781,7 @@
     "region": "Chennai",
     "errors": [
       {
-        "url": "https://real-vk.proxy.nellaiiptv.com/TELEMAX/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://real-vk.proxy.nellaiiptv.com/TELEMAX/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3989,7 +3794,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://real-vk.proxy.nellaiiptv.com/DIAMONDTV/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://real-vk.proxy.nellaiiptv.com/DIAMONDTV/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4002,7 +3807,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://real-vk.proxy.nellaiiptv.com/DIAMONDTALKIES/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://real-vk.proxy.nellaiiptv.com/DIAMONDTALKIES/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4015,7 +3820,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://real-vk.proxy.nellaiiptv.com/DIAMONDMUSIC/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://real-vk.proxy.nellaiiptv.com/DIAMONDMUSIC/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4028,7 +3833,7 @@
     "region": "Uthangarai;Krishnagiri",
     "errors": [
       {
-        "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/hd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/hd/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4041,7 +3846,7 @@
     "region": "Uthangarai;Krishnagiri",
     "errors": [
       {
-        "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/movies/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/movies/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4054,7 +3859,7 @@
     "region": "Uthangarai;Krishnagiri",
     "errors": [
       {
-        "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/music/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/music/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4067,7 +3872,7 @@
     "region": "Uthangarai;Krishnagiri",
     "errors": [
       {
-        "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/hollywood/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/hollywood/playlist.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4080,8 +3885,8 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "http://srvvii.nellaiiptv.com:8033/app-restream/00e073-pdptv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "timed out"
+        "url": "http://srvvii.nellaiiptv.com:8033/app-restream/00e073-pdptv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4093,8 +3898,8 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "http://srvvii.nellaiiptv.com:8033/app-restream/113d709-aruntv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "timed out"
+        "url": "http://srvvii.nellaiiptv.com:8033/app-restream/113d709-aruntv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4106,7 +3911,20 @@
     "region": "Tirunelveli",
     "errors": [
       {
-        "url": "https://deva1.nellaiiptv.com/live/itv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://deva1.nellaiiptv.com/live/itv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "661",
+    "name_eng": "Lourdes TV",
+    "tvg_name_ta": "லூர்ட்ஸ் டிவி",
+    "group_title": "Christian Devotional",
+    "region": "Puducherry",
+    "errors": [
+      {
+        "url": "http://srvvii.nellaiiptv.com:8033/app-restream/u2m3so-lourdestv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4119,7 +3937,7 @@
     "region": "Coimbatore",
     "errors": [
       {
-        "url": "https://sunsmart.ipcloud.live/sunsmarttv/sunsmarttv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://sunsmart.ipcloud.live/sunsmarttv/sunsmarttv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4132,7 +3950,7 @@
     "region": "Coimbatore",
     "errors": [
       {
-        "url": "https://real-vk.proxy.nellaiiptv.com/SUNSMARTTV/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://real-vk.proxy.nellaiiptv.com/SUNSMARTTV/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4145,8 +3963,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/krishnatv/krishnatvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/krishnatv/krishnatvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4158,7 +3976,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://real-vk.proxy.nellaiiptv.com/SAKTHITV/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://real-vk.proxy.nellaiiptv.com/SAKTHITV/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4171,20 +3989,7 @@
     "region": "Tenkasi",
     "errors": [
       {
-        "url": "https://live.onecloudlive.in/luckytvtk/luckytv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
-      }
-    ]
-  },
-  {
-    "id": "671",
-    "name_eng": "ANJ TV",
-    "tvg_name_ta": "ANJ டிவி",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "https://rtmp.notvstream.in/anj/anjtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live.onecloudlive.in/luckytvtk/luckytv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4197,8 +4002,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://rstv.stream.onecloudlive.in/rstv/rstvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://rstv.stream.onecloudlive.in/rstv/rstvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4210,8 +4015,8 @@
     "region": "Sathankulam;Thoothukudi",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/skytvhd/skytvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/skytvhd/skytvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4223,7 +4028,7 @@
     "region": "Puducherry",
     "errors": [
       {
-        "url": "https://srvx.nellaiiptv.com/restream/ew3x61/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://srvx.nellaiiptv.com/restream/ew3x61/index.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -4236,8 +4041,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://app.xstream.onecloudlive.in/akaramtvhd/akaram/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://app.xstream.onecloudlive.in/akaramtvhd/akaram/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4249,7 +4054,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://pugal.phoenixcreations.online/pugaltv/pugal/playlist.m3u8?origin=github.com/amazeyourself",
+        "url": "http://pugal.phoenixcreations.online/pugaltv/pugal/playlist.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4262,7 +4067,7 @@
     "region": "Mayiladuthurai",
     "errors": [
       {
-        "url": "http://103.186.231.25:8080/hls/mayiltv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://103.186.231.25:8080/hls/mayiltv/index.m3u8",
         "reason": "HTTP 500"
       }
     ]
@@ -4275,7 +4080,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://hlsstream.olidigital.in/sgbtv/sgbtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://hlsstream.olidigital.in/sgbtv/sgbtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4288,7 +4093,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://sarah-7starcloud-com.proxy.nellaiiptv.com/live/sarahtv/live.m3u8?origin=github.com/amazeyourself",
+        "url": "https://sarah-7starcloud-com.proxy.nellaiiptv.com/live/sarahtv/live.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4301,8 +4106,21 @@
     "region": "Sri Lanka",
     "errors": [
       {
-        "url": "https://lanka.vaanam24.com:3712/hybrid/play.m3u8?origin=github.com/amazeyourself",
+        "url": "https://lanka.vaanam24.com:3712/hybrid/play.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
+      }
+    ]
+  },
+  {
+    "id": "690",
+    "name_eng": "Abnaz TV",
+    "tvg_name_ta": "அப்நாஸ் டிவி",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://live.toponlinetv.com/abnaztv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4314,8 +4132,8 @@
     "region": "Tiruvarur",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/knrtv/knrtvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/knrtv/knrtvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4327,7 +4145,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://3.proxy.nellaiiptv.com/DINESH/YUGAM/index.m3u8?origin=github.com/amazeyourself&token=YAAL",
+        "url": "https://3.proxy.nellaiiptv.com/DINESH/YUGAM/index.m3u8?token=YAAL",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4340,11 +4158,11 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.iplive.xyz/smmedia/tbctv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.iplive.xyz/smmedia/tbctv/index.m3u8",
+        "reason": "HTTP 404"
       },
       {
-        "url": "https://rtmphub.in/hls/tbctv/live/xprdxTPK2QYuR75DHVNuoK9GbQqFuGTr/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://rtmphub.in/hls/tbctv/live/xprdxTPK2QYuR75DHVNuoK9GbQqFuGTr/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4357,8 +4175,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.onecloudlive.in/cctv/cctvhd/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://stream.onecloudlive.in/cctv/cctvhd/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4370,7 +4188,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://lanka.vaanam24.com:3682/hybrid/play.m3u8?origin=github.com/amazeyourself",
+        "url": "https://lanka.vaanam24.com:3682/hybrid/play.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
       }
     ]
@@ -4383,7 +4201,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://icm.iptv.pics/live/icmtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://icm.iptv.pics/live/icmtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4396,8 +4214,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://agashamtv.stream.ipcloud.live/agashamtv/livestream/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://agashamtv.stream.ipcloud.live/agashamtv/livestream/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4409,8 +4227,34 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://app.ashokadigital.net/app/5926fcd7/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://app.ashokadigital.net/app/5926fcd7/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "707",
+    "name_eng": "Nila TV Ranipet",
+    "tvg_name_ta": "நிலா டிவி (ராணிப்பேட்டை)",
+    "group_title": "PLC",
+    "region": "Ranipet",
+    "errors": [
+      {
+        "url": "https://live.onecloudlive.in/palaartv/nilatv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "709",
+    "name_eng": "Aalayam TV",
+    "tvg_name_ta": "ஆலயம் டிவி",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://5dd3981940faa.streamlock.net/aalayamtv/aalayamtv/playlist.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4422,7 +4266,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://hlsstream.olidigital.in/adhiralaitv/adhiralaitv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://hlsstream.olidigital.in/adhiralaitv/adhiralaitv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4435,7 +4279,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://iptv.iptelevision.live/smadantv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://iptv.iptelevision.live/smadantv/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4448,8 +4292,8 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://srvvii.nellaiiptv.com:8033/app-restream/nilatv-sas/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "timed out"
+        "url": "http://srvvii.nellaiiptv.com:8033/app-restream/nilatv-sas/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4461,7 +4305,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://live-stream.in/archanatv/archanatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live-stream.in/archanatv/archanatv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4474,7 +4318,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://app.ashokadigital.net/app/341dfe1b/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://app.ashokadigital.net/app/341dfe1b/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4487,7 +4331,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://app.ashokadigital.net/app/d7dbeab6/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://app.ashokadigital.net/app/d7dbeab6/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4500,7 +4344,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://app.ashokadigital.net/app/ea6afbb7/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://app.ashokadigital.net/app/ea6afbb7/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4513,7 +4357,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://live-stream.in/punithantv/punithantv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://live-stream.in/punithantv/punithantv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4526,7 +4370,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://rtmp.applelive.in/kingdomtv/kingdomtv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://rtmp.applelive.in/kingdomtv/kingdomtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4539,7 +4383,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.apcloud.in/SriVELAVANTVULTRAHD/srivelavantv/video.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.apcloud.in/SriVELAVANTVULTRAHD/srivelavantv/video.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4552,7 +4396,20 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://srv-i.maduraiiptv.in/live/ayyappatv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://srv-i.maduraiiptv.in/live/ayyappatv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "725",
+    "name_eng": "Deiveegam TV",
+    "tvg_name_ta": "தெய்வீகம் டிவி",
+    "group_title": "Hindu Devotional",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://live3.onecloudlive.in/deiveegam/deiveegamtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4565,8 +4422,8 @@
     "region": "Karur",
     "errors": [
       {
-        "url": "https://live.onecloudlive.in/amn/amntv/index.m3u8?origin=github.com/amazeyourself",
-        "reason": "The read operation timed out"
+        "url": "https://live.onecloudlive.in/amn/amntv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4578,7 +4435,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://edge-tpr-01.tamilstreams.com/app/ucntv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://edge-tpr-01.tamilstreams.com/app/ucntv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4591,7 +4448,7 @@
     "region": "Coimbatore",
     "errors": [
       {
-        "url": "https://stream.apcloud.in/nekatv/nekatvhd/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.apcloud.in/nekatv/nekatvhd/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4604,7 +4461,7 @@
     "region": "Coimbatore",
     "errors": [
       {
-        "url": "https://shinetv.ipcloud.live/shinetv/shinetv/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://shinetv.ipcloud.live/shinetv/shinetv/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -4617,7 +4474,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "http://svchannel.live.mystreams.in/live/svchannel/index.m3u8?origin=github.com/amazeyourself",
+        "url": "http://svchannel.live.mystreams.in/live/svchannel/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4630,7 +4487,7 @@
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://stream.apcloud.in/manishatv/manishatvstream/index.m3u8?origin=github.com/amazeyourself",
+        "url": "https://stream.apcloud.in/manishatv/manishatvstream/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -4657,7 +4514,7 @@
     "errors": [
       {
         "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
-        "reason": "The read operation timed out"
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4670,7 +4527,7 @@
     "errors": [
       {
         "url": "https://stream.onecloudlive.in/nvision/nvisionmusic/index.m3u8",
-        "reason": "The read operation timed out"
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4865,7 +4722,7 @@
     "errors": [
       {
         "url": "https://mumbai-edge.smartplaytv.in/namcity2/index.m3u8",
-        "reason": "<urlopen error timed out>"
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -4917,7 +4774,7 @@
     "errors": [
       {
         "url": "https://mumbai-edge.smartplaytv.in/Siri/index.m3u8",
-        "reason": "<urlopen error timed out>"
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -5091,19 +4948,6 @@
     ]
   },
   {
-    "id": "797",
-    "name_eng": "Republic Kannada",
-    "tvg_name_ta": "ರಿಪಬ್ಲಿಕ್ ಕನ್ನಡ",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8",
-        "reason": "<urlopen error timed out>"
-      }
-    ]
-  },
-  {
     "id": "799",
     "name_eng": "Gubbi TV Kannada",
     "tvg_name_ta": "ಗುಬ್ಬಿ TV ಕನ್ನಡ",
@@ -5125,7 +4969,7 @@
     "errors": [
       {
         "url": "https://vvsolutions-server12.in/acngold_16/video.m3u8",
-        "reason": "The read operation timed out"
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -5190,7 +5034,7 @@
     "errors": [
       {
         "url": "https://stream.ashokadigital.net/cititv/cititvhd/index.m3u8",
-        "reason": "The read operation timed out"
+        "reason": "HTTP 404"
       }
     ]
   },
