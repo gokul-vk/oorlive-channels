@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """
-OorLive Automated MPEG-TS Live Checker & Backup URL Manager.
-- Supports name_eng, tvg_name_ta, state, language, group_title, region, status
-- Zero external dependencies (Python 3.10+ stdlib only)
-- Verifies real 188-byte MPEG-TS sync packets (0x47) and fMP4 segments
-- Merges duplicate channels into primary URL + backupUrls
-- Automatically promotes working backup URL if primary stream fails
-- Detects HD/FHD/SD quality from HLS Master Playlists
+OorLive Automated MPEG-TS & MPEG-DASH Live Checker + Backup URL Manager.
+- Strips tracking '?origin=github.com/...' while preserving stream tokens
+- Verifies real 188-byte MPEG-TS sync packets (0x47), fMP4, and MPEG-DASH (.mpd)
+- 15s timeout with automatic retry for slow Indian servers & relaxed TLS fallback
+- Supports exclude.txt and force_keep.txt (for India-only geo-blocked streams)
+- Merges duplicate channels into primary URL + backupUrls and auto-promotes backups
 """
 
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -17,6 +16,7 @@ import json
 import os
 from pathlib import Path
 import re
+import socket
 import ssl
 import urllib.error
 import urllib.parse
@@ -25,12 +25,13 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[1]
 RAW_PATH = ROOT / os.getenv("RAW_CHANNELS_PATH", "sources/channels_raw.json")
 EXCLUDE_PATH = ROOT / os.getenv("EXCLUDE_PATH", "exclude.txt")
+FORCE_KEEP_PATH = ROOT / os.getenv("FORCE_KEEP_PATH", "force_keep.txt")
 OUT_CHANNELS = ROOT / os.getenv("OUT_CHANNELS_PATH", "channels.json")
 OUT_DEAD = ROOT / os.getenv("OUT_DEAD_PATH", "dead_channels.json")
 OUT_STATUS = ROOT / os.getenv("OUT_STATUS_PATH", "status.json")
 
-TIMEOUT = float(os.getenv("CHECK_TIMEOUT", "7"))
-WORKERS = int(os.getenv("CHECK_WORKERS", "24"))
+TIMEOUT = float(os.getenv("CHECK_TIMEOUT", "15"))
+WORKERS = int(os.getenv("CHECK_WORKERS", "32"))
 MIN_GOOD = int(os.getenv("MIN_GOOD_CHANNELS", "10"))
 ALLOW_INSECURE_SSL = os.getenv("ALLOW_INSECURE_SSL", "true").lower() in ("1", "true", "yes")
 
@@ -43,6 +44,37 @@ SSL_STRICT = ssl.create_default_context()
 SSL_RELAXED = ssl.create_default_context()
 SSL_RELAXED.check_hostname = False
 SSL_RELAXED.verify_mode = ssl.CERT_NONE
+try:
+    SSL_RELAXED.set_ciphers("DEFAULT:@SECLEVEL=1")
+except ssl.SSLError:
+    pass
+
+
+def clean_url(url: str) -> str:
+    """Remove tracking '?origin=github.com/...' while preserving tokens and other params."""
+    if not isinstance(url, str):
+        return ""
+    raw = url.strip()
+    if not raw:
+        return ""
+    try:
+        parsed = urllib.parse.urlsplit(raw)
+        if not parsed.query:
+            return raw
+        params = urllib.parse.parse_qsl(parsed.query, keep_blank_values=True)
+        filtered = [
+            (k, v)
+            for k, v in params
+            if not (k.lower() == "origin" and "github.com" in v.lower())
+        ]
+        if len(filtered) == len(params):
+            return raw
+        new_query = urllib.parse.urlencode(filtered, doseq=True)
+        return urllib.parse.urlunsplit(
+            (parsed.scheme, parsed.netloc, parsed.path, new_query, parsed.fragment)
+        )
+    except ValueError:
+        return raw
 
 
 def safe_url(url: str) -> bool:
@@ -71,8 +103,8 @@ def safe_url(url: str) -> bool:
         return False
 
 
-def fetch_bytes(url: str, max_bytes: int = 131072) -> tuple[bytes, str]:
-    """Fetch bytes safely with redirect validation and optional SSL fallback for local cable servers."""
+def fetch_bytes(url: str, max_bytes: int = 131072, retries: int = 1) -> tuple[bytes, str]:
+    """Fetch bytes safely with redirect validation, retry on timeout/5xx, and SSL fallback."""
     if not safe_url(url):
         raise ValueError("Unsafe URL")
 
@@ -86,12 +118,34 @@ def fetch_bytes(url: str, max_bytes: int = 131072) -> tuple[bytes, str]:
                 raise ValueError(f"HTTP {resp.status}")
             return resp.read(max_bytes), final_url
 
-    try:
-        return _open(SSL_STRICT)
-    except urllib.error.URLError as err:
-        if ALLOW_INSECURE_SSL and isinstance(err.reason, ssl.SSLError):
-            return _open(SSL_RELAXED)
-        raise
+    last_err = None
+    for attempt in range(retries + 1):
+        try:
+            return _open(SSL_STRICT)
+        except urllib.error.HTTPError as err:
+            last_err = err
+            if err.code in (500, 502, 503, 504) and attempt < retries:
+                continue
+            raise
+        except urllib.error.URLError as err:
+            last_err = err
+            if ALLOW_INSECURE_SSL and isinstance(err.reason, ssl.SSLError):
+                try:
+                    return _open(SSL_RELAXED)
+                except Exception as ssl_err:
+                    last_err = ssl_err
+                    if attempt < retries and isinstance(ssl_err, (TimeoutError, socket.timeout)):
+                        continue
+                    raise ssl_err
+            if isinstance(err.reason, (TimeoutError, socket.timeout)) and attempt < retries:
+                continue
+            raise
+        except (TimeoutError, socket.timeout) as err:
+            last_err = err
+            if attempt < retries:
+                continue
+            raise
+    raise last_err
 
 
 def valid_mpeg_ts(data: bytes) -> bool:
@@ -193,22 +247,33 @@ def extract_segments(manifest: str, base_url: str) -> tuple[list[str], bool]:
 
 def inspect_stream(url: str, channel_name: str = "") -> tuple[bool, str, str]:
     """
-    Check if a stream URL actually delivers live MPEG-TS or fMP4 media bytes.
+    Check if a stream URL delivers live MPEG-TS, fMP4, or valid MPEG-DASH (.mpd).
     Returns: (is_live, quality_label, reason)
     """
     try:
-        raw, final_url = fetch_bytes(url, max_bytes=131072)
+        raw, final_url = fetch_bytes(url, max_bytes=131072, retries=1)
     except urllib.error.HTTPError as e:
         return False, "LIVE", f"HTTP {e.code}"
     except Exception as e:
         return False, "LIVE", str(e)[:80]
 
     text = raw.decode("utf-8-sig", errors="replace").lstrip()
+
+    # Case 1: MPEG-DASH (.mpd) XML manifest
+    if re.search(r"<MPD\b", text[:2048], re.I):
+        if re.search(r"<(Period|AdaptationSet|Representation)\b", text, re.I):
+            heights = [int(h) for h in re.findall(r'\bheight=["\'](\d+)["\']', text, re.I)]
+            max_h = max(heights) if heights else 0
+            return True, resolution_label(max_h, channel_name), "OK (MPEG-DASH)"
+        return False, "LIVE", "Invalid MPD manifest"
+
+    # Case 2: Direct raw MPEG-TS stream (non-HLS)
     if not text.startswith("#EXTM3U"):
         if valid_mpeg_ts(raw):
             return True, resolution_label(0, channel_name), "OK (Direct TS)"
-        return False, "LIVE", "Not #EXTM3U or MPEG-TS"
+        return False, "LIVE", "Not #EXTM3U, MPD or MPEG-TS"
 
+    # Case 3: HLS Master or Media Playlist
     max_height = 0
     if "#EXT-X-STREAM-INF:" in text:
         variant_urls, max_height = parse_master_variants(text, final_url)
@@ -225,7 +290,7 @@ def inspect_stream(url: str, channel_name: str = "") -> tuple[bool, str, str]:
             if v_url == final_url:
                 media_text, media_base = text, final_url
             else:
-                v_raw, media_base = fetch_bytes(v_url, max_bytes=131072)
+                v_raw, media_base = fetch_bytes(v_url, max_bytes=131072, retries=1)
                 media_text = v_raw.decode("utf-8-sig", errors="replace").lstrip()
 
             segments, is_fmp4 = extract_segments(media_text, media_base)
@@ -235,7 +300,7 @@ def inspect_stream(url: str, channel_name: str = "") -> tuple[bool, str, str]:
 
             for seg in segments:
                 try:
-                    seg_bytes, _ = fetch_bytes(seg, max_bytes=1316)
+                    seg_bytes, _ = fetch_bytes(seg, max_bytes=1316, retries=0)
                     if is_fmp4 and valid_fmp4(seg_bytes):
                         return True, quality, "OK (fMP4)"
                     if valid_mpeg_ts(seg_bytes):
@@ -253,17 +318,23 @@ def inspect_stream(url: str, channel_name: str = "") -> tuple[bool, str, str]:
     return False, quality, last_reason
 
 
-def load_exclusions() -> set[str]:
+def load_rules(path: Path, allow_domain: bool = False) -> set[str]:
     rules = set()
-    if not EXCLUDE_PATH.exists():
+    if not path.exists():
         return rules
-    for raw in EXCLUDE_PATH.read_text(encoding="utf-8").splitlines():
+    valid_prefixes = ("id:", "name:", "url:", "domain:") if allow_domain else ("id:", "name:", "url:")
+    for raw in path.read_text(encoding="utf-8").splitlines():
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
-        if not line.lower().startswith(("id:", "name:", "url:")):
-            raise ValueError(f"Invalid exclude rule: {line}")
-        rules.add(line.casefold())
+        low = line.casefold()
+        if not low.startswith(valid_prefixes):
+            raise ValueError(f"Invalid rule in {path.name}: {line}")
+        rules.add(low)
+        if low.startswith("url:"):
+            cleaned = clean_url(line[4:])
+            if cleaned:
+                rules.add(f"url:{cleaned}".casefold())
     return rules
 
 
@@ -291,7 +362,7 @@ def detect_url_key(item: dict) -> str:
 
 
 def normalize_and_merge(raw_list: list[dict], exclusions: set[str]) -> list[dict]:
-    """Filter excluded items and merge duplicate channels into backupUrls."""
+    """Strip tracking origin params, filter excluded items, and merge duplicates into backupUrls."""
     merged = {}
     order_keys = []
 
@@ -317,8 +388,8 @@ def normalize_and_merge(raw_list: list[dict], exclusions: set[str]) -> list[dict
             continue
 
         candidate_urls = []
-        for u in [primary_url] + list(existing_backups):
-            u = str(u or "").strip()
+        for raw_u in [primary_url] + list(existing_backups):
+            u = clean_url(str(raw_u or ""))
             if u and safe_url(u) and f"url:{u}".casefold() not in exclusions:
                 if u not in candidate_urls:
                     candidate_urls.append(u)
@@ -346,6 +417,32 @@ def normalize_and_merge(raw_list: list[dict], exclusions: set[str]) -> list[dict
                 merged[group_key]["tvg_name_ta"] = name_ta
 
     return [merged[k] for k in order_keys]
+
+
+def is_force_kept(entry: dict, rules: set[str]) -> bool:
+    """Return True if channel matches force_keep.txt (e.g., India-only geo-blocked stream)."""
+    if not rules:
+        return False
+    cid = str(entry.get("id") or "").strip()
+    name = get_channel_name(entry)
+    name_ta = str(entry.get("tvg_name_ta") or "").strip()
+    if cid and f"id:{cid}".casefold() in rules:
+        return True
+    if name and f"name:{name}".casefold() in rules:
+        return True
+    if name_ta and f"name:{name_ta}".casefold() in rules:
+        return True
+    for u in entry.get("_candidates", []):
+        if f"url:{u}".casefold() in rules:
+            return True
+        host = (urllib.parse.urlsplit(u).hostname or "").lower().rstrip(".")
+        if host:
+            for r in rules:
+                if r.startswith("domain:"):
+                    dom = r[7:].strip().lstrip(".")
+                    if dom and host.endswith(dom):
+                        return True
+    return False
 
 
 def check_channel_entry(entry: dict) -> dict:
@@ -392,9 +489,10 @@ def main():
     else:
         raise ValueError("Unsupported JSON format")
 
-    exclusions = load_exclusions()
+    exclusions = load_rules(EXCLUDE_PATH, allow_domain=False)
+    force_keep_rules = load_rules(FORCE_KEEP_PATH, allow_domain=True)
     candidates = normalize_and_merge(raw_list, exclusions)
-    print(f"Checking {len(candidates)} unique channels with {WORKERS} workers...", flush=True)
+    print(f"Checking {len(candidates)} unique channels with {WORKERS} workers (timeout={TIMEOUT}s)...", flush=True)
 
     results = [None] * len(candidates)
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:
@@ -415,11 +513,12 @@ def main():
     dead_channels = []
     promoted_backups = 0
     total_backup_links = 0
+    force_kept_count = 0
 
     for res in results:
         entry = dict(res["entry"])
         url_key = entry.pop("_url_key")
-        entry.pop("_candidates", None)
+        candidates_list = entry.pop("_candidates", [])
 
         working = res["working"]
         if working:
@@ -435,6 +534,14 @@ def main():
             entry["status"] = "active"
             entry["active"] = True
             live_channels.append(entry)
+        elif is_force_kept(res["entry"], force_keep_rules) and candidates_list:
+            force_kept_count += 1
+            entry[url_key] = candidates_list[0]
+            entry["backupUrls"] = candidates_list[1:]
+            entry["quality"] = resolution_label(0, get_channel_name(entry))
+            entry["status"] = "active"
+            entry["active"] = True
+            live_channels.append(entry)
         else:
             dead_channels.append({
                 "id": entry.get("id", ""),
@@ -446,8 +553,8 @@ def main():
             })
 
     print(
-        f"Done: {len(live_channels)} LIVE, {len(dead_channels)} DEAD, "
-        f"{promoted_backups} backups promoted.",
+        f"Done: {len(live_channels)} LIVE ({force_kept_count} force-kept), "
+        f"{len(dead_channels)} DEAD, {promoted_backups} backups promoted.",
         flush=True,
     )
 
@@ -476,6 +583,7 @@ def main():
         "updated_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
         "total_checked": len(candidates),
         "live_channels": len(live_channels),
+        "force_kept_channels": force_kept_count,
         "dead_channels": len(dead_channels),
         "promoted_backups": promoted_backups,
         "working_backup_links": total_backup_links,
