@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-17T12:22:00.929539+00:00",
+  "updated_utc": "2026-12-17T21:47:58.928009+00:00",
   "total_checked": 806,
-  "live_channels": 427,
+  "live_channels": 403,
   "force_kept_channels": 3,
-  "dead_channels": 379,
-  "promoted_backups": 2,
+  "dead_channels": 403,
+  "promoted_backups": 1,
   "working_backup_links": 2
 }
