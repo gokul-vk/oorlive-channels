@@ -9,6 +9,7 @@ on:
     paths:
       - 'sources/channels_raw.json'
       - 'exclude.txt'
+      - 'force_keep.txt'
       - 'scripts/check_channels.py'
   workflow_dispatch: # தேவைப்படும்போது கைமுறையாக இயக்க
 
@@ -19,7 +20,7 @@ concurrency:
 jobs:
   verify-streams:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     permissions:
       contents: write
 
@@ -32,10 +33,10 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run MPEG-TS & Backup URL Checker
+      - name: Run MPEG-TS, DASH & Backup URL Checker
         env:
-          CHECK_TIMEOUT: '7'
-          CHECK_WORKERS: '24'
+          CHECK_TIMEOUT: '15'
+          CHECK_WORKERS: '32'
           MIN_GOOD_CHANNELS: '10'
           ALLOW_INSECURE_SSL: 'true'
         run: python3 scripts/check_channels.py
