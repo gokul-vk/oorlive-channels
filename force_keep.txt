@@ -1,0 +1,11 @@
+# இந்தியாவில் மட்டும் ஓடும் Geo-block சேனல்களை இங்கே சேர்க்கவும்.
+# பயன்படுத்தக்கூடிய வடிவங்கள்: id:, name:, url:, domain:
+# தேவைப்படும் வரியின் முன்னால் உள்ள '#' குறியீட்டை மட்டும் நீக்கவும்.
+
+# Tata Play (HTTP 403 Geo-block): NTC TV, Ultimate TV, Dharsan TV
+domain:tataplay.akamaized.net
+
+# உங்கள் மொபைலில் ஓடுவதை உறுதிசெய்த பிறகு மட்டும் கீழே உள்ளவற்றின் '#' நீக்கவும்:
+# domain:mumbai-edge.smartplaytv.in
+# domain:proxy.nellaiiptv.com
+# id:812
