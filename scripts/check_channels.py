@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """
-OorLive Automated MPEG-TS & MPEG-DASH Live Checker + Backup URL Manager.
+OorLive Strict Live Stream Validator (HLS + MPEG-DASH + Direct TS).
 - Strips tracking '?origin=github.com/...' while preserving stream tokens
-- Verifies real 188-byte MPEG-TS sync packets (0x47), fMP4, and MPEG-DASH (.mpd)
-- 15s timeout with automatic retry for slow Indian servers & relaxed TLS fallback
-- Supports exclude.txt and force_keep.txt (for India-only geo-blocked streams)
-- Merges duplicate channels into primary URL + backupUrls and auto-promotes backups
+- Rejects ended VOD playlists (#EXT-X-ENDLIST) and frozen/stale playlists via 2-pass sequence check
+- Downloads up to 384 KB per segment and enforces minimum transfer speed & latency limits
+- Uses ffprobe to verify playable Android video codecs (H.264/HEVC/VP8/VP9/AV1) & real resolution
+- Rejects DRM-protected/static MPEG-DASH (.mpd) streams and invalid SSL certificates (configurable)
+- Supports exclude.txt, force_keep.txt, duplicate merging into backupUrls, and detailed status stats
 """
 
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import datetime as dt
 import hashlib
@@ -16,8 +18,11 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import socket
 import ssl
+import subprocess
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -30,13 +35,23 @@ OUT_CHANNELS = ROOT / os.getenv("OUT_CHANNELS_PATH", "channels.json")
 OUT_DEAD = ROOT / os.getenv("OUT_DEAD_PATH", "dead_channels.json")
 OUT_STATUS = ROOT / os.getenv("OUT_STATUS_PATH", "status.json")
 
-TIMEOUT = float(os.getenv("CHECK_TIMEOUT", "15"))
+TIMEOUT = float(os.getenv("CHECK_TIMEOUT", "8"))
 WORKERS = int(os.getenv("CHECK_WORKERS", "32"))
 MIN_GOOD = int(os.getenv("MIN_GOOD_CHANNELS", "10"))
-ALLOW_INSECURE_SSL = os.getenv("ALLOW_INSECURE_SSL", "true").lower() in ("1", "true", "yes")
+ALLOW_INSECURE_SSL = os.getenv("ALLOW_INSECURE_SSL", "false").lower() in ("1", "true", "yes")
+STRICT_LIVE_CHECK = os.getenv("STRICT_LIVE_CHECK", "true").lower() in ("1", "true", "yes")
+USE_FFPROBE = os.getenv("USE_FFPROBE", "true").lower() in ("1", "true", "yes")
+
+SAMPLE_BYTES = int(os.getenv("SAMPLE_BYTES", "393216"))  # 384 KB sample for speed + ffprobe
+MIN_SEGMENT_BYTES = 8192                                 # Reject tiny/corrupt < 8 KB segments
+MIN_SPEED_KBPS = float(os.getenv("MIN_SPEED_KBPS", "80"))  # Minimum 80 KB/s (~640 kbps)
+MAX_SEGMENT_TIME = float(os.getenv("MAX_SEGMENT_TIME", "7.5"))
+
+FFPROBE_BIN = shutil.which("ffprobe")
+SUPPORTED_VIDEO_CODECS = {"h264", "hevc", "h265", "vp8", "vp9", "av1", "mpeg4"}
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Linux; Android 13; TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "User-Agent": "Mozilla/5.0 (Linux; Android 13; TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
     "Accept": "*/*",
 }
 
@@ -51,7 +66,7 @@ except ssl.SSLError:
 
 
 def clean_url(url: str) -> str:
-    """Remove tracking '?origin=github.com/...' while preserving tokens and other params."""
+    """Remove tracking '?origin=github.com/...' while preserving stream tokens."""
     if not isinstance(url, str):
         return ""
     raw = url.strip()
@@ -103,20 +118,37 @@ def safe_url(url: str) -> bool:
         return False
 
 
-def fetch_bytes(url: str, max_bytes: int = 131072, retries: int = 1) -> tuple[bytes, str]:
-    """Fetch bytes safely with redirect validation, retry on timeout/5xx, and SSL fallback."""
+def fetch_bytes(
+    url: str,
+    max_bytes: int = 131072,
+    retries: int = 1,
+    no_cache: bool = False,
+) -> tuple[bytes, str, float, float]:
+    """
+    Fetch bytes safely with timing metrics.
+    Returns: (data, final_url, total_elapsed_sec, body_read_sec)
+    """
     if not safe_url(url):
         raise ValueError("Unsafe URL")
 
+    req_headers = dict(HEADERS)
+    if no_cache:
+        req_headers["Cache-Control"] = "no-cache"
+        req_headers["Pragma"] = "no-cache"
+
     def _open(ctx):
-        req = urllib.request.Request(url, headers=HEADERS)
+        t0 = time.monotonic()
+        req = urllib.request.Request(url, headers=req_headers)
         with urllib.request.urlopen(req, timeout=TIMEOUT, context=ctx) as resp:
             final_url = resp.geturl()
             if not safe_url(final_url):
                 raise ValueError("Unsafe redirect target")
             if resp.status not in (200, 206):
                 raise ValueError(f"HTTP {resp.status}")
-            return resp.read(max_bytes), final_url
+            t_headers = time.monotonic()
+            data = resp.read(max_bytes)
+            t_end = time.monotonic()
+            return data, final_url, (t_end - t0), max(t_end - t_headers, 0.01)
 
     last_err = None
     for attempt in range(retries + 1):
@@ -129,14 +161,16 @@ def fetch_bytes(url: str, max_bytes: int = 131072, retries: int = 1) -> tuple[by
             raise
         except urllib.error.URLError as err:
             last_err = err
-            if ALLOW_INSECURE_SSL and isinstance(err.reason, ssl.SSLError):
-                try:
-                    return _open(SSL_RELAXED)
-                except Exception as ssl_err:
-                    last_err = ssl_err
-                    if attempt < retries and isinstance(ssl_err, (TimeoutError, socket.timeout)):
-                        continue
-                    raise ssl_err
+            if isinstance(err.reason, ssl.SSLError):
+                if ALLOW_INSECURE_SSL:
+                    try:
+                        return _open(SSL_RELAXED)
+                    except Exception as ssl_err:
+                        last_err = ssl_err
+                        if attempt < retries and isinstance(ssl_err, (TimeoutError, socket.timeout)):
+                            continue
+                        raise ssl_err
+                raise ssl.SSLError(f"SSL certificate error: {err.reason}")
             if isinstance(err.reason, (TimeoutError, socket.timeout)) and attempt < retries:
                 continue
             raise
@@ -160,7 +194,7 @@ def valid_mpeg_ts(data: bytes) -> bool:
 
 
 def valid_fmp4(data: bytes) -> bool:
-    """Verify fMP4/CMAF box headers for modern Media3 ExoPlayer HLS streams."""
+    """Verify fMP4/CMAF box headers for Media3 ExoPlayer HLS streams."""
     head = data[:64]
     return any(sig in head for sig in (b"ftyp", b"moof", b"styp", b"sidx"))
 
@@ -185,6 +219,126 @@ def resolution_label(height: int, fallback_name: str = "") -> str:
             return "SD"
         return val
     return "LIVE"
+
+
+def check_segment_speed(seg_bytes: bytes, total_sec: float, read_sec: float) -> tuple[bool, str]:
+    """Ensure the stream delivers enough data fast enough to avoid buffering loops in Android."""
+    size = len(seg_bytes)
+    if size < MIN_SEGMENT_BYTES:
+        return False, f"Tiny/corrupt segment ({size} bytes)"
+    if total_sec > MAX_SEGMENT_TIME:
+        return False, f"Slow server (response {total_sec:.1f}s > {MAX_SEGMENT_TIME:.1f}s)"
+
+    size_kb = size / 1024.0
+    if size >= 131072:  # >= 128 KB: measure full effective throughput
+        speed_kbps = size_kb / max(total_sec, 0.05)
+    else:               # Smaller complete segment: measure body transfer throughput
+        speed_kbps = size_kb / max(read_sec, 0.05)
+
+    if speed_kbps < MIN_SPEED_KBPS:
+        return False, f"Slow server ({speed_kbps:.0f} KB/s < {MIN_SPEED_KBPS:.0f} KB/s)"
+    return True, f"{speed_kbps:.0f} KB/s"
+
+
+def evaluate_ffprobe_streams(streams: list[dict], allow_zero_dim: bool = False) -> tuple[bool, int, str]:
+    """Validate that ffprobe detected a playable Android video stream."""
+    video_streams = [s for s in streams if s.get("codec_type") == "video"]
+    if not video_streams:
+        return False, 0, "No video track (ffprobe)"
+
+    max_height = 0
+    best_codec = ""
+    unsupported_codecs = []
+
+    for vs in video_streams:
+        codec = str(vs.get("codec_name") or "").lower().strip()
+        width = int(vs.get("width") or 0)
+        height = int(vs.get("height") or 0)
+        if codec not in SUPPORTED_VIDEO_CODECS:
+            if codec:
+                unsupported_codecs.append(codec)
+            continue
+        if width > 0 and height > 0:
+            if height > max_height:
+                max_height = height
+                best_codec = codec
+        elif allow_zero_dim and not best_codec:
+            best_codec = codec
+
+    if best_codec:
+        return True, max_height, f"OK ({best_codec})"
+    if unsupported_codecs:
+        return False, 0, f"Unsupported codec ({','.join(sorted(set(unsupported_codecs)))})"
+    return False, 0, "Unreadable video frame (ffprobe 0x0)"
+
+
+def probe_bytes_with_ffprobe(media_bytes: bytes, allow_zero_dim: bool = False) -> tuple[bool, int, str]:
+    """Run ffprobe locally on downloaded media bytes via stdin (fast, zero extra network I/O)."""
+    if not USE_FFPROBE or not FFPROBE_BIN:
+        return True, 0, "OK (no ffprobe)"
+
+    cmd = [
+        FFPROBE_BIN,
+        "-hide_banner",
+        "-v", "error",
+        "-analyzeduration", "3000000",
+        "-probesize", "1000000",
+        "-show_entries", "stream=codec_type,codec_name,width,height",
+        "-of", "json",
+        "-i", "pipe:0",
+    ]
+    try:
+        proc = subprocess.run(
+            cmd,
+            input=media_bytes,
+            capture_output=True,
+            timeout=6,
+            check=False,
+        )
+        if not proc.stdout:
+            return False, 0, "Corrupt media packet (ffprobe)"
+        info = json.loads(proc.stdout.decode("utf-8", errors="replace"))
+        return evaluate_ffprobe_streams(info.get("streams") or [], allow_zero_dim=allow_zero_dim)
+    except subprocess.TimeoutExpired:
+        return False, 0, "ffprobe timeout"
+    except Exception as e:
+        return False, 0, f"ffprobe error: {str(e)[:40]}"
+
+
+def probe_url_with_ffprobe(url: str) -> tuple[bool, int, str]:
+    """Run ffprobe directly on an MPEG-DASH (.mpd) URL to verify real segment playback."""
+    if not USE_FFPROBE or not FFPROBE_BIN:
+        return True, 0, "OK (MPD without ffprobe)"
+
+    cmd = [
+        FFPROBE_BIN,
+        "-hide_banner",
+        "-v", "error",
+        "-user_agent", HEADERS["User-Agent"],
+        "-rw_timeout", str(int(TIMEOUT * 1_000_000)),
+        "-analyzeduration", "4000000",
+        "-probesize", "1000000",
+        "-show_entries", "stream=codec_type,codec_name,width,height",
+        "-of", "json",
+        "-i", url,
+    ]
+    try:
+        proc = subprocess.run(
+            cmd,
+            capture_output=True,
+            timeout=max(10, int(TIMEOUT) + 4),
+            check=False,
+        )
+        if not proc.stdout:
+            err_tail = (proc.stderr or b"").decode("utf-8", errors="replace").strip().splitlines()
+            short_err = err_tail[-1][:60] if err_tail else "MPD segments unreadable"
+            return False, 0, f"MPD probe failed: {short_err}"
+        info = json.loads(proc.stdout.decode("utf-8", errors="replace"))
+        return evaluate_ffprobe_streams(info.get("streams") or [], allow_zero_dim=False)
+    except subprocess.TimeoutExpired:
+        return False, 0, "MPD ffprobe timeout"
+    except Exception as e:
+        return False, 0, f"MPD probe error: {str(e)[:40]}"
 
 
 def parse_master_variants(manifest: str, base_url: str) -> tuple[list[str], int]:
@@ -221,15 +375,51 @@ def parse_master_variants(manifest: str, base_url: str) -> tuple[list[str], int]
     return [v[-1] for v in variants[:3]], max_height
 
 
-def extract_segments(manifest: str, base_url: str) -> tuple[list[str], bool]:
-    """Extract near-tail segment URLs from a media playlist without requiring .ts extension."""
-    if "#EXT-X-TARGETDURATION:" not in manifest or "#EXTINF:" not in manifest:
-        return [], False
+def parse_media_playlist(manifest: str, base_url: str) -> dict:
+    """Parse HLS media playlist for live sequence, target duration, DRM keys, fMP4 init, and segments."""
+    info = {
+        "valid": False,
+        "reason": "Invalid media playlist",
+        "ended": False,
+        "encrypted": False,
+        "is_fmp4": False,
+        "init_url": "",
+        "target_duration": 6,
+        "media_sequence": -1,
+        "segments": [],
+        "last_segment": "",
+    }
 
-    is_fmp4 = "#EXT-X-MAP:" in manifest
+    if "#EXT-X-ENDLIST" in manifest:
+        info["ended"] = True
+        info["reason"] = "VOD/Ended (#EXT-X-ENDLIST)"
+        return info
+
+    if "#EXT-X-TARGETDURATION:" not in manifest or "#EXTINF:" not in manifest:
+        info["reason"] = "Empty or malformed playlist"
+        return info
+
+    td_m = re.search(r"#EXT-X-TARGETDURATION:(\d+)", manifest)
+    if td_m:
+        info["target_duration"] = max(2, int(td_m.group(1)))
+
+    seq_m = re.search(r"#EXT-X-MEDIA-SEQUENCE:(\d+)", manifest)
+    if seq_m:
+        info["media_sequence"] = int(seq_m.group(1))
+
     for line in manifest.splitlines():
-        if line.startswith("#EXT-X-KEY:") and not re.search(r"METHOD=NONE\b", line, re.I):
-            return [], False  # Skip DRM/AES-encrypted streams
+        s = line.strip()
+        if s.startswith("#EXT-X-KEY:") and not re.search(r"METHOD=NONE\b", s, re.I):
+            info["encrypted"] = True
+            info["reason"] = "Encrypted/DRM HLS stream"
+            return info
+        if s.startswith("#EXT-X-MAP:"):
+            info["is_fmp4"] = True
+            uri_m = re.search(r'URI="([^"]+)"', s)
+            if uri_m:
+                init_u = urllib.parse.urljoin(base_url, uri_m.group(1))
+                if safe_url(init_u):
+                    info["init_url"] = init_u
 
     lines = [ln.strip() for ln in manifest.splitlines() if ln.strip()]
     segments = []
@@ -241,81 +431,171 @@ def extract_segments(manifest: str, base_url: str) -> tuple[list[str], bool]:
                 if safe_url(seg_url):
                     segments.append(seg_url)
 
-    candidates = segments[-3:-1] or segments[-1:]
-    return candidates, is_fmp4
+    if not segments:
+        info["reason"] = "No segment URLs in playlist"
+        return info
+
+    info["valid"] = True
+    info["segments"] = segments[-2:]  # Test near-tail live segments
+    info["last_segment"] = segments[-1]
+    return info
 
 
 def inspect_stream(url: str, channel_name: str = "") -> tuple[bool, str, str]:
     """
-    Check if a stream URL delivers live MPEG-TS, fMP4, or valid MPEG-DASH (.mpd).
+    Strictly verify that a stream is actively live, fast enough, unencrypted, and playable on Android.
     Returns: (is_live, quality_label, reason)
     """
     try:
-        raw, final_url = fetch_bytes(url, max_bytes=131072, retries=1)
+        raw, final_url, total_sec, read_sec = fetch_bytes(url, max_bytes=SAMPLE_BYTES, retries=1, no_cache=True)
     except urllib.error.HTTPError as e:
         return False, "LIVE", f"HTTP {e.code}"
+    except ssl.SSLError as e:
+        return False, "LIVE", str(e)[:80]
     except Exception as e:
         return False, "LIVE", str(e)[:80]
 
     text = raw.decode("utf-8-sig", errors="replace").lstrip()
 
-    # Case 1: MPEG-DASH (.mpd) XML manifest
+    # Case 1: MPEG-DASH (.mpd)
     if re.search(r"<MPD\b", text[:2048], re.I):
-        if re.search(r"<(Period|AdaptationSet|Representation)\b", text, re.I):
-            heights = [int(h) for h in re.findall(r'\bheight=["\'](\d+)["\']', text, re.I)]
-            max_h = max(heights) if heights else 0
-            return True, resolution_label(max_h, channel_name), "OK (MPEG-DASH)"
-        return False, "LIVE", "Invalid MPD manifest"
+        if re.search(r"<ContentProtection\b|widevine|playready", text, re.I):
+            return False, "LIVE", "DRM protected MPD"
+        if re.search(r'\btype=["\']static["\']', text[:2048], re.I):
+            return False, "LIVE", "Static VOD MPD"
+        if not re.search(r"<(Period|AdaptationSet|Representation)\b", text, re.I):
+            return False, "LIVE", "Invalid MPD manifest"
+
+        ok_probe, probed_h, probe_reason = probe_url_with_ffprobe(final_url)
+        if not ok_probe:
+            return False, "LIVE", probe_reason
+        heights = [int(h) for h in re.findall(r'\bheight=["\'](\d+)["\']', text, re.I)]
+        best_h = probed_h or (max(heights) if heights else 0)
+        return True, resolution_label(best_h, channel_name), f"OK (MPEG-DASH / {probe_reason})"
 
     # Case 2: Direct raw MPEG-TS stream (non-HLS)
     if not text.startswith("#EXTM3U"):
-        if valid_mpeg_ts(raw):
-            return True, resolution_label(0, channel_name), "OK (Direct TS)"
-        return False, "LIVE", "Not #EXTM3U, MPD or MPEG-TS"
+        if not valid_mpeg_ts(raw):
+            return False, "LIVE", "Not #EXTM3U, MPD or MPEG-TS"
+        ok_spd, spd_msg = check_segment_speed(raw, total_sec, read_sec)
+        if not ok_spd:
+            return False, "LIVE", spd_msg
+        ok_probe, probed_h, probe_reason = probe_bytes_with_ffprobe(raw, allow_zero_dim=True)
+        if not ok_probe:
+            return False, "LIVE", probe_reason
+        return True, resolution_label(probed_h, channel_name), f"OK (Direct TS, {spd_msg})"
 
     # Case 3: HLS Master or Media Playlist
     max_height = 0
     if "#EXT-X-STREAM-INF:" in text:
         variant_urls, max_height = parse_master_variants(text, final_url)
         if not variant_urls:
-            return False, "LIVE", "No playable variants"
+            return False, "LIVE", "No playable HLS variants"
     else:
         variant_urls = [final_url]
-
-    quality = resolution_label(max_height, channel_name)
 
     last_reason = "No valid segments"
     for v_url in variant_urls:
         try:
+            t_poll1 = time.monotonic()
             if v_url == final_url:
                 media_text, media_base = text, final_url
             else:
-                v_raw, media_base = fetch_bytes(v_url, max_bytes=131072, retries=1)
+                v_raw, media_base, _, _ = fetch_bytes(v_url, max_bytes=131072, retries=1, no_cache=True)
                 media_text = v_raw.decode("utf-8-sig", errors="replace").lstrip()
 
-            segments, is_fmp4 = extract_segments(media_text, media_base)
-            if not segments:
-                last_reason = "Empty or encrypted playlist"
+            pl1 = parse_media_playlist(media_text, media_base)
+            if not pl1["valid"]:
+                last_reason = pl1["reason"]
                 continue
 
-            for seg in segments:
+            # Fetch optional fMP4 init segment once
+            init_bytes = b""
+            if pl1["is_fmp4"] and pl1["init_url"]:
                 try:
-                    seg_bytes, _ = fetch_bytes(seg, max_bytes=1316, retries=0)
-                    if is_fmp4 and valid_fmp4(seg_bytes):
-                        return True, quality, "OK (fMP4)"
-                    if valid_mpeg_ts(seg_bytes):
-                        return True, quality, "OK (MPEG-TS)"
-                    last_reason = "Invalid segment bytes"
+                    init_bytes, _, _, _ = fetch_bytes(pl1["init_url"], max_bytes=65536, retries=0)
+                except Exception:
+                    init_bytes = b""
+
+            seg_ok = False
+            probed_height = 0
+            spd_info = ""
+
+            for seg in pl1["segments"]:
+                try:
+                    seg_bytes, _, seg_total, seg_read = fetch_bytes(seg, max_bytes=SAMPLE_BYTES, retries=0)
+                    if pl1["is_fmp4"]:
+                        if not (valid_fmp4(seg_bytes) or valid_fmp4(init_bytes)):
+                            last_reason = "Invalid fMP4 segment bytes"
+                            continue
+                    elif not valid_mpeg_ts(seg_bytes):
+                        last_reason = "Invalid MPEG-TS bytes"
+                        continue
+
+                    ok_spd, spd_msg = check_segment_speed(seg_bytes, seg_total, seg_read)
+                    if not ok_spd:
+                        last_reason = spd_msg
+                        continue
+
+                    probe_payload = (init_bytes + seg_bytes) if pl1["is_fmp4"] else seg_bytes
+                    ok_probe, p_height, probe_reason = probe_bytes_with_ffprobe(probe_payload)
+                    if not ok_probe:
+                        last_reason = probe_reason
+                        continue
+
+                    seg_ok = True
+                    probed_height = p_height
+                    spd_info = spd_msg
+                    break
                 except urllib.error.HTTPError as e:
                     last_reason = f"Segment HTTP {e.code}"
+                except ssl.SSLError as e:
+                    last_reason = str(e)[:80]
                 except Exception as e:
                     last_reason = f"Segment error: {str(e)[:50]}"
+
+            if not seg_ok:
+                continue
+
+            # Pass 2: Strict Live Sequence Verification (catches frozen/stale playlists)
+            if STRICT_LIVE_CHECK:
+                wait_sec = max(5.0, min(float(pl1["target_duration"]) + 2.0, 12.0))
+                remaining = wait_sec - (time.monotonic() - t_poll1)
+                if remaining > 0:
+                    time.sleep(remaining)
+
+                try:
+                    v_raw2, media_base2, _, _ = fetch_bytes(media_base, max_bytes=131072, retries=0, no_cache=True)
+                    media_text2 = v_raw2.decode("utf-8-sig", errors="replace").lstrip()
+                    pl2 = parse_media_playlist(media_text2, media_base2)
+                    if not pl2["valid"]:
+                        last_reason = pl2["reason"]
+                        continue
+
+                    seq_advanced = (
+                        pl1["media_sequence"] >= 0
+                        and pl2["media_sequence"] > pl1["media_sequence"]
+                    )
+                    seg_changed = pl2["last_segment"] != pl1["last_segment"]
+                    if not seq_advanced and not seg_changed:
+                        last_reason = f"Frozen/Stale playlist (unchanged after {wait_sec:.0f}s)"
+                        continue
+                except Exception as e:
+                    last_reason = f"Recheck error: {str(e)[:50]}"
+                    continue
+
+            final_height = probed_height or max_height
+            quality = resolution_label(final_height, channel_name)
+            return True, quality, f"OK (LIVE, {spd_info})"
+
         except urllib.error.HTTPError as e:
             last_reason = f"Variant HTTP {e.code}"
+        except ssl.SSLError as e:
+            last_reason = str(e)[:80]
         except Exception as e:
             last_reason = f"Variant error: {str(e)[:50]}"
 
-    return False, quality, last_reason
+    return False, resolution_label(max_height, channel_name), last_reason
 
 
 def load_rules(path: Path, allow_domain: bool = False) -> set[str]:
@@ -445,13 +725,43 @@ def is_force_kept(entry: dict, rules: set[str]) -> bool:
     return False
 
 
+def bucket_reason(reason: str) -> str:
+    """Group error text into readable summary categories for status.json."""
+    low = reason.lower()
+    if "frozen/stale" in low:
+        return "Frozen/Stale playlist"
+    if "slow server" in low:
+        return "Slow server"
+    if "vod/ended" in low or "static vod" in low:
+        return "VOD/Ended stream"
+    if "drm" in low or "encrypted" in low:
+        return "DRM/Encrypted"
+    if "ffprobe" in low or "codec" in low or "video track" in low:
+        return "Invalid video/codec (ffprobe)"
+    if "ssl" in low or "tls" in low or "certificate" in low:
+        return "SSL error"
+    if "timed out" in low or "timeout" in low:
+        return "Timeout"
+    if "http 404" in low:
+        return "HTTP 404"
+    if "http 403" in low:
+        return "HTTP 403"
+    if "http 400" in low:
+        return "HTTP 400"
+    if "http 5" in low:
+        return "HTTP 5xx"
+    if "name or service" in low or "connection refused" in low or "unreachable" in low:
+        return "DNS/Connection refused"
+    return "Other"
+
+
 def check_channel_entry(entry: dict) -> dict:
     """Test primary + backup URLs for one channel and promote working backup if needed."""
     name = get_channel_name(entry)
     candidates = entry["_candidates"]
     working = []
     errors = []
-    detected_quality = str(entry.get("quality") or "LIVE")
+    detected_quality = "LIVE"
 
     for idx, url in enumerate(candidates):
         ok, quality, reason = inspect_stream(url, name)
@@ -492,7 +802,13 @@ def main():
     exclusions = load_rules(EXCLUDE_PATH, allow_domain=False)
     force_keep_rules = load_rules(FORCE_KEEP_PATH, allow_domain=True)
     candidates = normalize_and_merge(raw_list, exclusions)
-    print(f"Checking {len(candidates)} unique channels with {WORKERS} workers (timeout={TIMEOUT}s)...", flush=True)
+
+    print(
+        f"Strict checking {len(candidates)} channels | workers={WORKERS} | timeout={TIMEOUT}s | "
+        f"min_speed={MIN_SPEED_KBPS}KB/s | live_recheck={STRICT_LIVE_CHECK} | "
+        f"ffprobe={bool(USE_FFPROBE and FFPROBE_BIN)} | insecure_ssl={ALLOW_INSECURE_SSL}",
+        flush=True,
+    )
 
     results = [None] * len(candidates)
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:
@@ -511,6 +827,7 @@ def main():
 
     live_channels = []
     dead_channels = []
+    reason_counts = Counter()
     promoted_backups = 0
     total_backup_links = 0
     force_kept_count = 0
@@ -543,6 +860,8 @@ def main():
             entry["active"] = True
             live_channels.append(entry)
         else:
+            first_reason = res["errors"][0]["reason"] if res["errors"] else "Unknown"
+            reason_counts[bucket_reason(first_reason)] += 1
             dead_channels.append({
                 "id": entry.get("id", ""),
                 "name_eng": entry.get("name_eng") or get_channel_name(entry),
@@ -587,6 +906,10 @@ def main():
         "dead_channels": len(dead_channels),
         "promoted_backups": promoted_backups,
         "working_backup_links": total_backup_links,
+        "ffprobe_enabled": bool(USE_FFPROBE and FFPROBE_BIN),
+        "strict_live_check": STRICT_LIVE_CHECK,
+        "allow_insecure_ssl": ALLOW_INSECURE_SSL,
+        "rejection_summary": dict(reason_counts.most_common()),
     }
     OUT_STATUS.write_text(json.dumps(status, indent=2) + "\n", encoding="utf-8")
 
