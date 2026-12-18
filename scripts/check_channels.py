@@ -18,7 +18,6 @@ from pathlib import Path
 # =========================================================
 INPUT_RAW_FILE = Path("channels_raw.json")
 DUPLICATES_FILE = Path("duplicates.json")
-
 OUTPUT_LIVE_JSON = Path("channels.json")
 OUTPUT_SLOW_JSON = Path("channels_slow_network.json")
 OUTPUT_SPEED_JSON = Path("channels_speed_network.json")
