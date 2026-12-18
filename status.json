@@ -1,15 +1,15 @@
 {
-  "updated_at_ist": "2026-12-18 11:41:50 PM IST",
-  "updated_at_utc": "2026-12-18 18:11:50 UTC",
+  "updated_at_ist": "2026-12-19 03:05:18 AM IST",
+  "updated_at_utc": "2026-12-18 21:35:18 UTC",
   "schedule": "Every 3 hours",
   "ffprobe_enabled": true,
   "checked_total": 1041,
-  "live": 413,
-  "slow_network_live": 52,
-  "speed_network_live": 361,
-  "dead": 628,
+  "live": 392,
+  "slow_network_live": 53,
+  "speed_network_live": 339,
+  "dead": 649,
   "duplicates_separated": 624,
-  "duration_seconds": 191.3,
+  "duration_seconds": 208.6,
   "files_updated": true,
   "files": {
     "live_all": "channels.json",
@@ -19,49 +19,49 @@
     "status": "status.json"
   },
   "channel_id_ranges": {
-    "Tamil": "#1 - #372",
-    "Telugu": "#373 - #374",
-    "Malayalam": "#375 - #379",
-    "Kannada": "#380 - #397",
-    "Hindi": "#398 - #400",
-    "English": "#401 - #413"
+    "Tamil": "#1 - #355",
+    "Telugu": "#356 - #357",
+    "Malayalam": "#358 - #362",
+    "Kannada": "#363 - #379",
+    "Hindi": "#380 - #380",
+    "English": "#381 - #392"
   },
   "by_language": {
     "Tamil": {
-      "total": 960,
-      "live": 372,
-      "dead": 588,
-      "slow_network": 45,
-      "speed_network": 327,
-      "with_district": 265,
-      "general": 107
+      "total": 961,
+      "live": 355,
+      "dead": 606,
+      "slow_network": 48,
+      "speed_network": 307,
+      "with_district": 252,
+      "general": 103
     },
     "Hindi": {
       "total": 3,
-      "live": 2,
-      "dead": 1,
+      "live": 1,
+      "dead": 2,
       "slow_network": 0,
-      "speed_network": 2,
-      "with_district": 2,
+      "speed_network": 1,
+      "with_district": 1,
       "general": 0
     },
     "Telugu": {
       "total": 2,
       "live": 2,
       "dead": 0,
-      "slow_network": 1,
-      "speed_network": 1,
+      "slow_network": 0,
+      "speed_network": 2,
       "with_district": 2,
       "general": 0
     },
     "Kannada": {
       "total": 47,
-      "live": 18,
-      "dead": 29,
-      "slow_network": 2,
-      "speed_network": 16,
-      "with_district": 4,
-      "general": 14
+      "live": 17,
+      "dead": 30,
+      "slow_network": 0,
+      "speed_network": 17,
+      "with_district": 2,
+      "general": 15
     },
     "Malayalam": {
       "total": 13,
@@ -74,25 +74,24 @@
     },
     "English": {
       "total": 15,
-      "live": 13,
-      "dead": 2,
+      "live": 12,
+      "dead": 3,
       "slow_network": 5,
-      "speed_network": 8,
+      "speed_network": 7,
       "with_district": 0,
-      "general": 13
+      "general": 12
     }
   },
   "dead_reasons": {
-    "http_404": 391,
-    "http_400": 66,
-    "timeout": 58,
-    "http_403": 40,
-    "dns_not_found": 28,
-    "http_503": 18,
-    "connection_error": 12,
+    "http_404": 413,
+    "timeout": 76,
+    "http_400": 61,
+    "http_403": 34,
+    "dns_not_found": 29,
+    "connection_error": 13,
     "http_500": 10,
+    "http_503": 9,
     "rtmp_dead": 3,
-    "no_media_segments": 1,
     "http_504": 1
   }
 }
