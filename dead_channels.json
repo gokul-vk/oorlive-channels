@@ -1,18 +1,5 @@
 [
   {
-    "id": "7",
-    "name_eng": "Anandham TV",
-    "tvg_name_ta": "ஆனந்தம் டிவி (தென்காசி)",
-    "group_title": "PLC",
-    "region": "Tenkasi",
-    "errors": [
-      {
-        "url": "https://server.sscloud7.in/live/anandhamtv/index.mpd",
-        "reason": "The read operation timed out"
-      }
-    ]
-  },
-  {
     "id": "18",
     "name_eng": "Aaryaa TV (Cloud7)",
     "tvg_name_ta": "ஆர்யா டிவி (Cloud7)",
@@ -39,15 +26,15 @@
     ]
   },
   {
-    "id": "28",
-    "name_eng": "Raga TV",
-    "tvg_name_ta": "ராகா டிவி",
-    "group_title": "PLC",
-    "region": "Unknown",
+    "id": "23",
+    "name_eng": "Nijam TV",
+    "tvg_name_ta": "நிஜம் டிவி",
+    "group_title": "Christian Devotional",
+    "region": "Valliyur;Tirunelveli",
     "errors": [
       {
-        "url": "https://live.onecloudlive.in/ragatv/ragatvhd/index.m3u8",
-        "reason": "HTTP 404"
+        "url": "https://nijamtv.nijamtv.org/live/nijamtv/index.m3u8",
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -104,14 +91,14 @@
     ]
   },
   {
-    "id": "41",
-    "name_eng": "Tunes 6 Music",
-    "tvg_name_ta": "டியூன்ஸ் 6 மியூசிக்",
-    "group_title": "Music",
+    "id": "40",
+    "name_eng": "Dtv",
+    "tvg_name_ta": "D டிவி (கோவை)",
+    "group_title": "PLC",
     "region": "Coimbatore",
     "errors": [
       {
-        "url": "https://stream.d6-pro.com/Tunes6music/live/video.m3u8",
+        "url": "https://stream.d6-pro.com/dtv/live/video.m3u8",
         "reason": "Segment HTTP 404"
       }
     ]
@@ -130,6 +117,19 @@
     ]
   },
   {
+    "id": "48",
+    "name_eng": "GEM TV",
+    "tvg_name_ta": "ஜெம் டிவி",
+    "group_title": "News",
+    "region": "State-wide",
+    "errors": [
+      {
+        "url": "http://gem.inet.moe/live/gemtv/index.m3u8",
+        "reason": "<urlopen error timed out>"
+      }
+    ]
+  },
+  {
     "id": "52",
     "name_eng": "Succes TV Tamil",
     "tvg_name_ta": "சக்சஸ் டிவி தமிழ்",
@@ -138,19 +138,6 @@
     "errors": [
       {
         "url": "https://stream.onecloudlive.in/successtv/successtvhd/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "56",
-    "name_eng": "Riya TV",
-    "tvg_name_ta": "ரியா டிவி",
-    "group_title": "PLC",
-    "region": "Kanyakumari",
-    "errors": [
-      {
-        "url": "https://applelive.in/riyatv/riyatv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -325,19 +312,6 @@
     ]
   },
   {
-    "id": "76",
-    "name_eng": "Isai TV",
-    "tvg_name_ta": "இசை டிவி",
-    "group_title": "Music",
-    "region": "Ramanathapuram",
-    "errors": [
-      {
-        "url": "https://server.sscloud7.in/isaihd/isaihd/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
     "id": "79",
     "name_eng": "Udhayam TV",
     "tvg_name_ta": "உதயம் டிவி (போச்சம்பள்ளி)",
@@ -373,6 +347,19 @@
       {
         "url": "http://jptv.sscloud7.in/live/jptv/video.m3u8",
         "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "90",
+    "name_eng": "Aaron TV",
+    "tvg_name_ta": "ஆரோன் டிவி",
+    "group_title": "PLC",
+    "region": "Sambavarvadakarai",
+    "errors": [
+      {
+        "url": "http://stream.onecloudlive.in/sachintv/aarontvhd/index.m3u8",
+        "reason": "HTTP 503"
       }
     ]
   },
@@ -546,6 +533,45 @@
     ]
   },
   {
+    "id": "119",
+    "name_eng": "3 Star TV",
+    "tvg_name_ta": "3 ஸ்டார் டிவி",
+    "group_title": "PLC",
+    "region": "Chennai",
+    "errors": [
+      {
+        "url": "https://stream.onecloudlive.in/threestartv/threestarhd/index.mpd",
+        "reason": "HTTP 403"
+      }
+    ]
+  },
+  {
+    "id": "126",
+    "name_eng": "Channel Spice",
+    "tvg_name_ta": "சேனல் ஸ்பைஸ்",
+    "group_title": "PLC",
+    "region": "Theni",
+    "errors": [
+      {
+        "url": "https://stream.onecloudlive.in/spicetv/spicetv/index.m3u8",
+        "reason": "HTTP 503"
+      }
+    ]
+  },
+  {
+    "id": "127",
+    "name_eng": "Channel Spice [MPD]",
+    "tvg_name_ta": "சேனல் ஸ்பைஸ் [MPD]",
+    "group_title": "PLC",
+    "region": "Theni",
+    "errors": [
+      {
+        "url": "https://stream.onecloudlive.in/spicetv/spicetv/index.mpd",
+        "reason": "HTTP 503"
+      }
+    ]
+  },
+  {
     "id": "128",
     "name_eng": "Urchagam TV",
     "tvg_name_ta": "உற்சாகம் டிவி",
@@ -567,45 +593,6 @@
     "errors": [
       {
         "url": "https://cdn1.rojatv.cloud/kumaran/tv/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "131",
-    "name_eng": "Ganesh TV",
-    "tvg_name_ta": "கணேஷ் டிவி",
-    "group_title": "PLC",
-    "region": "Srivilliputhur;Virudhunagar",
-    "errors": [
-      {
-        "url": "https://hls.thendraltv.in/ganeshtv_ade49abb/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "135",
-    "name_eng": "Rainbow TV",
-    "tvg_name_ta": "ரெயின்போ டிவி",
-    "group_title": "PLC",
-    "region": "Erode",
-    "errors": [
-      {
-        "url": "https://live.cloudvu.in/rainbowtv/ssdslive/playlist.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "136",
-    "name_eng": "Rainbow TV [CloudStream4K]",
-    "tvg_name_ta": "ரெயின்போ டிவி",
-    "group_title": "PLC",
-    "region": "Erode",
-    "errors": [
-      {
-        "url": "https://cloudstream4k.com/rainbowtv/ssdslive/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -702,19 +689,6 @@
     ]
   },
   {
-    "id": "147",
-    "name_eng": "Durai TV",
-    "tvg_name_ta": "துரை டிவி",
-    "group_title": "PLC",
-    "region": "Alangulam;Tenkasi",
-    "errors": [
-      {
-        "url": "https://ipcloud.live/duraitv/live/index.m3u8",
-        "reason": "HTTP 403"
-      }
-    ]
-  },
-  {
     "id": "148",
     "name_eng": "Durai TV [IPLive]",
     "tvg_name_ta": "துரை டிவி [IPLive]",
@@ -736,7 +710,7 @@
     "errors": [
       {
         "url": "https://stream.onecloudlive.in/duraitv/classic/index.m3u8",
-        "reason": "HTTP 503"
+        "reason": "HTTP 403"
       }
     ]
   },
@@ -749,19 +723,6 @@
     "errors": [
       {
         "url": "https://applelive.in/appletv/appletvklm/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "157",
-    "name_eng": "JC TV",
-    "tvg_name_ta": "JC டிவி (கன்னியாகுமரி)",
-    "group_title": "PLC",
-    "region": "Kanyakumari",
-    "errors": [
-      {
-        "url": "https://applelive.in/jctv/jctv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -832,19 +793,6 @@
     ]
   },
   {
-    "id": "168",
-    "name_eng": "Thirumalai TV",
-    "tvg_name_ta": "திருமலை டிவி (கரூர்)",
-    "group_title": "PLC",
-    "region": "Karur",
-    "errors": [
-      {
-        "url": "https://notvstream.in/thirumalaitv/thirumalaitv/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
     "id": "172",
     "name_eng": "Hitech TV",
     "tvg_name_ta": "ஹைடெக் டிவி",
@@ -853,32 +801,6 @@
     "errors": [
       {
         "url": "https://notvstream.in/hitechtv/hitechtv/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "174",
-    "name_eng": "Leo TV",
-    "tvg_name_ta": "லியோ டிவி",
-    "group_title": "PLC",
-    "region": "Kadainallur;Tenkasi",
-    "errors": [
-      {
-        "url": "https://ipcloud.live/leotv/leotvhd/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "175",
-    "name_eng": "Leo TV [IPLive]",
-    "tvg_name_ta": "லியோ டிவி",
-    "group_title": "PLC",
-    "region": "Kadainallur;Tenkasi",
-    "errors": [
-      {
-        "url": "https://stream.iplive.xyz/hls/leotv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -975,6 +897,19 @@
     ]
   },
   {
+    "id": "191",
+    "name_eng": "Jeiyan TV",
+    "tvg_name_ta": "ஜெயன் டிவி",
+    "group_title": "PLC",
+    "region": "Trichy",
+    "errors": [
+      {
+        "url": "https://stream.onecloudlive.in/jeyantv/jeyantv/index.m3u8",
+        "reason": "HTTP 403"
+      }
+    ]
+  },
+  {
     "id": "196",
     "name_eng": "Velan TV",
     "tvg_name_ta": "வேலன் டிவி (காஞ்சிபுரம்)",
@@ -996,6 +931,19 @@
     "errors": [
       {
         "url": "https://ipcloud.live/jrptv/bala/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "200",
+    "name_eng": "Adhiyamaan TV",
+    "tvg_name_ta": "அதியமான் டிவி",
+    "group_title": "PLC",
+    "region": "Salem",
+    "errors": [
+      {
+        "url": "https://hd.singamcloud.in/adhiyamamtv/adhiyamamtv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -1274,6 +1222,19 @@
     ]
   },
   {
+    "id": "243",
+    "name_eng": "SS TV Nagercoil",
+    "tvg_name_ta": "SS டிவி (நாகர்கோவில்)",
+    "group_title": "PLC",
+    "region": "Nagercoil;Kanyakumari",
+    "errors": [
+      {
+        "url": "https://server.sscloud7.in/live/sshd/playlist.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
     "id": "244",
     "name_eng": "PCV Channel",
     "tvg_name_ta": "PCV சேனல்",
@@ -1534,19 +1495,6 @@
     ]
   },
   {
-    "id": "280",
-    "name_eng": "Ayya Vaikuntar TV [1Cloud]",
-    "tvg_name_ta": "அய்யா வைகுண்டர் டிவி [1Cloud]",
-    "group_title": "Hindu Devotional",
-    "region": "Kalakkad;Tirunelveli",
-    "errors": [
-      {
-        "url": "https://stream.onecloudlive.in/samuthirapandi/ayyavaikundartv/index.mpd",
-        "reason": "HTTP 503"
-      }
-    ]
-  },
-  {
     "id": "281",
     "name_eng": "Ayya Vaikuntar TV [RojaTV]",
     "tvg_name_ta": "அய்யா வைகுண்டர் டிவி [RojaTV]",
@@ -1647,6 +1595,19 @@
       {
         "url": "https://app.ashokadigital.net/app/71b64f7b/index.m3u8",
         "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "306",
+    "name_eng": "Mei Alai TV",
+    "tvg_name_ta": "மெய் அலை டிவி",
+    "group_title": "PLC",
+    "region": "Karur",
+    "errors": [
+      {
+        "url": "https://meialai.iptelevishion.com/meialai/2/index.m3u8",
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -1950,6 +1911,19 @@
     ]
   },
   {
+    "id": "349",
+    "name_eng": "Jeyam TV",
+    "tvg_name_ta": "ஜெயம் டிவி",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://live.sscloud7.in/live/jeyamtv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
     "id": "352",
     "name_eng": "Dolphin TV",
     "tvg_name_ta": "டால்பின் டிவி (நாகர்கோவில்)",
@@ -2054,6 +2028,23 @@
     ]
   },
   {
+    "id": "366",
+    "name_eng": "KRN TV",
+    "tvg_name_ta": "KRN டிவி",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://stream.onecloudlive.in/krntv/krntvhd/index.m3u8",
+        "reason": "HTTP 503"
+      },
+      {
+        "url": "https://stream.rojatv.cloud/KRNTVHD/onecloud/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
     "id": "370",
     "name_eng": "AK TV",
     "tvg_name_ta": "AK டிவி",
@@ -2093,6 +2084,19 @@
     ]
   },
   {
+    "id": "375",
+    "name_eng": "Mallai TV",
+    "tvg_name_ta": "மல்லை டிவி",
+    "group_title": "PLC",
+    "region": "Mamallapuram",
+    "errors": [
+      {
+        "url": "https://rojatv.cloud/mallaitv/mallaitv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
     "id": "380",
     "name_eng": "Mahimai TV [IPTelevision]",
     "tvg_name_ta": "மகிமை டிவி [IPTelevision]",
@@ -2101,7 +2105,7 @@
     "errors": [
       {
         "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-        "reason": "HTTP 400"
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -2132,19 +2136,6 @@
     ]
   },
   {
-    "id": "388",
-    "name_eng": "Shammah TV",
-    "tvg_name_ta": "ஷம்மா டிவி",
-    "group_title": "Christian Devotional",
-    "region": "Karungal;Kanyakumari",
-    "errors": [
-      {
-        "url": "https://applelive.in/shammahtv/shammahtv/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
     "id": "391",
     "name_eng": "Jesus TV",
     "tvg_name_ta": "ஜீசஸ் டிவி",
@@ -2153,6 +2144,23 @@
     "errors": [
       {
         "url": "https://applelive.in/jesustv/jesustv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "393",
+    "name_eng": "Sharon TV",
+    "tvg_name_ta": "ஷரோன் டிவி",
+    "group_title": "Christian Devotional",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://sscloud7.com/live/sharontv/index.m3u8",
+        "reason": "HTTP 404"
+      },
+      {
+        "url": "https://rtmp.bmlive.net/bms/sharontv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2197,15 +2205,15 @@
     ]
   },
   {
-    "id": "404",
-    "name_eng": "Win Vision TV",
-    "tvg_name_ta": "வின் விஷன் டிவி",
+    "id": "406",
+    "name_eng": "Cross TV",
+    "tvg_name_ta": "கிராஸ் டிவி",
     "group_title": "Christian Devotional",
-    "region": "Nagercoil;Kanyakumari",
+    "region": "Unknown",
     "errors": [
       {
-        "url": "https://applelive.in/winvisiontv/winvisiontv/index.m3u8",
-        "reason": "HTTP 404"
+        "url": "https://ytv.iptv.pics/hls/cross_src/index.m3u8",
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -2218,6 +2226,19 @@
     "errors": [
       {
         "url": "https://applelive.in/gcv/gcv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "408",
+    "name_eng": "Jeyam Television",
+    "tvg_name_ta": "ஜெயம் டெலிவிஷன்",
+    "group_title": "Christian Devotional",
+    "region": "Chennai",
+    "errors": [
+      {
+        "url": "https://jeyamtv.livebox.co.in/JeyamTelevisionhls/JeyamTelevision.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2301,19 +2322,6 @@
     ]
   },
   {
-    "id": "423",
-    "name_eng": "AVS TV",
-    "tvg_name_ta": "AVS டிவி",
-    "group_title": "PLC",
-    "region": "Nagercoil;Kanyakumari",
-    "errors": [
-      {
-        "url": "https://applelive.in/avstv/avstv/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
     "id": "424",
     "name_eng": "Bhagavath TV",
     "tvg_name_ta": "பகவத் டிவி",
@@ -2387,6 +2395,19 @@
     "errors": [
       {
         "url": "https://applelive.in/jesusalivetv/jesusalivetv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "439",
+    "name_eng": "Royal TV",
+    "tvg_name_ta": "ராயல் டிவி (நாகர்கோவில்)",
+    "group_title": "PLC",
+    "region": "Nagercoil;Kanyakumari",
+    "errors": [
+      {
+        "url": "https://applelive.in/royaltv/royaltv/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -2522,6 +2543,19 @@
     ]
   },
   {
+    "id": "457",
+    "name_eng": "Karthick TV",
+    "tvg_name_ta": "கார்த்திக் டிவி",
+    "group_title": "PLC",
+    "region": "Tirunelveli",
+    "errors": [
+      {
+        "url": "https://ipcloud.live/karthick/karthicktvhd/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
     "id": "458",
     "name_eng": "Vimal TV",
     "tvg_name_ta": "விமல் டிவி",
@@ -2570,6 +2604,19 @@
       {
         "url": "https://live1.sscloud7.in/live/arputhamtv/index.m3u8",
         "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "465",
+    "name_eng": "Ark TV",
+    "tvg_name_ta": "ஆர்க் டிவி",
+    "group_title": "Christian Devotional",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://ark.inet.moe/ark/index.m3u8",
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -2639,6 +2686,19 @@
     ]
   },
   {
+    "id": "477",
+    "name_eng": "Koodal TV",
+    "tvg_name_ta": "கூடல் டிவி",
+    "group_title": "PLC",
+    "region": "Kanyakumari",
+    "errors": [
+      {
+        "url": "https://web.applelive.in/koodaltv/koodaltv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
     "id": "478",
     "name_eng": "Crayonz TV",
     "tvg_name_ta": "கிரேயான்ஸ் டிவி",
@@ -2691,6 +2751,19 @@
     ]
   },
   {
+    "id": "482",
+    "name_eng": "Tamil Pirai TV",
+    "tvg_name_ta": "தமிழ் பிறை டிவி",
+    "group_title": "Islamic Devotional",
+    "region": "Chennai",
+    "errors": [
+      {
+        "url": "https://kayal.inet.moe/kayal/kayaltv/index.m3u8",
+        "reason": "<urlopen error timed out>"
+      }
+    ]
+  },
+  {
     "id": "483",
     "name_eng": "Islamic Channel",
     "tvg_name_ta": "இஸ்லாமிக் சேனல்",
@@ -2700,6 +2773,19 @@
       {
         "url": "https://applelive.in/islamicchannel/islamicchannel/index.m3u8",
         "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "486",
+    "name_eng": "Arputhar Yesu TV",
+    "tvg_name_ta": "அற்புதர் இயேசு டிவி",
+    "group_title": "Christian Devotional",
+    "region": "Chennai",
+    "errors": [
+      {
+        "url": "https://arputharyesutv.arputharyesutv.com/live/md/index.m3u8",
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -2765,19 +2851,6 @@
       {
         "url": "https://3.proxy.nellaiiptv.com/NOTV/NEWS80/index.m3u8?token=GTR",
         "reason": "<urlopen error timed out>"
-      }
-    ]
-  },
-  {
-    "id": "503",
-    "name_eng": "Thentamil TV",
-    "tvg_name_ta": "தேன் தமிழ் டிவி",
-    "group_title": "PLC;TACTV Platform",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "http://thentv.stream.onecloudlive.in/thentv/thentvhd/index.m3u8",
-        "reason": "HTTP 404"
       }
     ]
   },
@@ -2873,6 +2946,19 @@
     ]
   },
   {
+    "id": "519",
+    "name_eng": "Mathan TV",
+    "tvg_name_ta": "மதன் டிவி",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://ipcloud.live/mathantv/mathantv/index.mpd",
+        "reason": "HTTP 403"
+      }
+    ]
+  },
+  {
     "id": "523",
     "name_eng": "Eagle TV Nagercoil",
     "tvg_name_ta": "ஈகல் டிவி (நாகர்கோவில்)",
@@ -2933,7 +3019,20 @@
     "errors": [
       {
         "url": "https://stream.ashokadigital.net/thendraltv/thendraltv/index.m3u8",
-        "reason": "HTTP 503"
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "533",
+    "name_eng": "Ratchagar TV",
+    "tvg_name_ta": "இரட்சகர் டிவி",
+    "group_title": "Christian Devotional",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "http://ratchagartv.phoenixcreations.online/ratchagartv/ratchagar/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -3016,15 +3115,15 @@
     ]
   },
   {
-    "id": "554",
-    "name_eng": "Arighni TV",
-    "tvg_name_ta": "அறிகினி டிவி",
-    "group_title": "PLC;Unknown Platform",
-    "region": "Unknown",
+    "id": "552",
+    "name_eng": "Joy TV",
+    "tvg_name_ta": "ஜாய் டிவி",
+    "group_title": "Christian Devotional",
+    "region": "Chennai",
     "errors": [
       {
-        "url": "https://dmtv.iptv.pics/live/dmtv/index.m3u8",
-        "reason": "HTTP 404"
+        "url": "https://joy.inet.moe/live/joytv/index.m3u8",
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -3063,6 +3162,32 @@
     "errors": [
       {
         "url": "https://ap02.iqplay.tv:8082/hls/thailive/playlist.m3u8",
+        "reason": "<urlopen error timed out>"
+      }
+    ]
+  },
+  {
+    "id": "563",
+    "name_eng": "Samugam Media",
+    "tvg_name_ta": "சமூகம் மீடியா",
+    "group_title": "International",
+    "region": "Canada",
+    "errors": [
+      {
+        "url": "https://ca.streamjo.com/live/samugam.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "565",
+    "name_eng": "Britain Tamil Bhakthi",
+    "tvg_name_ta": "பிரிட்டன் தமிழ் பக்தி",
+    "group_title": "International;Hindu Devotional;TCCL Platform",
+    "region": "United Kingdom",
+    "errors": [
+      {
+        "url": "http://btc.inet.moe/live/btctv/index.m3u8",
         "reason": "<urlopen error timed out>"
       }
     ]
@@ -3129,6 +3254,19 @@
       {
         "url": "https://transcoding.livebox.co.in/Yeshuahls/live.m3u8",
         "reason": "<urlopen error [Errno -2] Name or service not known>"
+      }
+    ]
+  },
+  {
+    "id": "572",
+    "name_eng": "TWOC TV",
+    "tvg_name_ta": "தி வர்ட் ஆப் கிரைஸ்ட் டிவி",
+    "group_title": "Christian Devotional",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://rtmp.applelive.in/twoctv/twoctv/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -3237,19 +3375,6 @@
     ]
   },
   {
-    "id": "599",
-    "name_eng": "Sai TV Tenkasi",
-    "tvg_name_ta": "சாய் டிவி (தென்காசி)",
-    "group_title": "PLC",
-    "region": "Tenkasi",
-    "errors": [
-      {
-        "url": "http://saitv.sscloud7.in/live/livesaitv/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
     "id": "603",
     "name_eng": "Aruljothi TV",
     "tvg_name_ta": "அருள்ஜோதி தொலைக்காட்சி",
@@ -3258,7 +3383,7 @@
     "errors": [
       {
         "url": "http://jothi.inet.moe/jothitv/index.m3u8",
-        "reason": "HTTP 400"
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -3284,6 +3409,36 @@
     "errors": [
       {
         "url": "https://view.rcserver.in/tmp_hls32/banyantv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "608",
+    "name_eng": "Idhayam TV",
+    "tvg_name_ta": "இதயம் டிவி",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://sanplayout.xyz/live2/idhayamtv/index.m3u8",
+        "reason": "HTTP 404"
+      },
+      {
+        "url": "https://tvstream.cloudlive24.com/live/c882af65-7145-4e9b-9fc0-bffede00e640.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "609",
+    "name_eng": "Idhayam Kids",
+    "tvg_name_ta": "இதயம் கிட்ஸ்",
+    "group_title": "Kids",
+    "region": "Unknown",
+    "errors": [
+      {
+        "url": "https://sanplayout.xyz/live2/idhayamkidz/index.m3u8",
         "reason": "HTTP 404"
       }
     ]
@@ -3324,6 +3479,19 @@
       {
         "url": "https://samson.streamerr.co:8081/tvt/index.m3u8",
         "reason": "<urlopen error [Errno 111] Connection refused>"
+      }
+    ]
+  },
+  {
+    "id": "621",
+    "name_eng": "S Media Puducherry",
+    "tvg_name_ta": "S மீடியா (புதுச்சேரி)",
+    "group_title": "PLC",
+    "region": "Puducherry",
+    "errors": [
+      {
+        "url": "http://ptuf.ridsys.in/riptv/live/S_MEDIA/index.m3u8",
+        "reason": "HTTP 404"
       }
     ]
   },
@@ -3887,32 +4055,6 @@
     ]
   },
   {
-    "id": "682",
-    "name_eng": "Gurudevan TV",
-    "tvg_name_ta": "குரு-தேவன் டிவி",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "https://deva.nellaiiptv.com/Gurudevan/tv/index.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
-    "id": "685",
-    "name_eng": "Thogai TV",
-    "tvg_name_ta": "தோகை டிவி",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "https://thogaitv.stream.onecloudlive.in/thogaitv/12345678/index.m3u8",
-        "reason": "HTTP 503"
-      }
-    ]
-  },
-  {
     "id": "686",
     "name_eng": "SGB TV",
     "tvg_name_ta": "SGB டிவி",
@@ -4034,19 +4176,6 @@
     ]
   },
   {
-    "id": "700",
-    "name_eng": "Power Of Prayer TV",
-    "tvg_name_ta": "பவர் ஆப் பிரேயர் டிவி",
-    "group_title": "Christian Devotional",
-    "region": "Unknown",
-    "errors": [
-      {
-        "url": "http://210.18.191.60/hls/live.m3u8",
-        "reason": "HTTP 404"
-      }
-    ]
-  },
-  {
     "id": "701",
     "name_eng": "ICM TV",
     "tvg_name_ta": "ICM டிவி",
@@ -4055,7 +4184,7 @@
     "errors": [
       {
         "url": "http://icm.iptv.pics/live/icmtv/index.m3u8",
-        "reason": "HTTP 404"
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -4099,15 +4228,28 @@
     ]
   },
   {
-    "id": "709",
-    "name_eng": "Aalayam TV",
-    "tvg_name_ta": "ஆலயம் டிவி",
+    "id": "707",
+    "name_eng": "Nila TV Ranipet",
+    "tvg_name_ta": "நிலா டிவி (ராணிப்பேட்டை)",
+    "group_title": "PLC",
+    "region": "Ranipet",
+    "errors": [
+      {
+        "url": "https://live.onecloudlive.in/palaartv/nilatv/index.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
+    "id": "711",
+    "name_eng": "Gopuram TV",
+    "tvg_name_ta": "கோபுரம் டிவி",
     "group_title": "PLC",
     "region": "Unknown",
     "errors": [
       {
-        "url": "https://5dd3981940faa.streamlock.net/aalayamtv/aalayamtv/playlist.m3u8",
-        "reason": "HTTP 404"
+        "url": "https://gopuram.stream.onecloudlive.in/gopuram/gopuramhd/index.m3u8",
+        "reason": "HTTP 503"
       }
     ]
   },
@@ -4289,7 +4431,7 @@
     "errors": [
       {
         "url": "https://shinetv.ipcloud.live/shinetv/shinetv/index.m3u8",
-        "reason": "<urlopen error timed out>"
+        "reason": "<urlopen error [Errno 113] No route to host>"
       }
     ]
   },
@@ -4341,7 +4483,7 @@
     "errors": [
       {
         "url": "http://147.93.29.33:8888/theni/channel1/index.m3u8",
-        "reason": "HTTP 404"
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -4424,6 +4566,19 @@
     ]
   },
   {
+    "id": "751",
+    "name_eng": "KCL",
+    "tvg_name_ta": "കെസിഎൽ",
+    "group_title": "PLC",
+    "region": "Kozhikode",
+    "errors": [
+      {
+        "url": "https://kcltv.livebox.co.in/kclhls/live.m3u8",
+        "reason": "HTTP 404"
+      }
+    ]
+  },
+  {
     "id": "753",
     "name_eng": "V9 News",
     "tvg_name_ta": "വി9 ന്യൂസ്",
@@ -4471,7 +4626,7 @@
     "errors": [
       {
         "url": "https://sx.nellaiiptv.com/app-restream/4vw22q-keralagtpltv/index.m3u8",
-        "reason": "HTTP 404"
+        "reason": "<urlopen error timed out>"
       }
     ]
   },
@@ -4809,7 +4964,7 @@
     "errors": [
       {
         "url": "https://servers.castlerockin.com:5443/WebRTCApp/streams/nammatvshimoga.m3u8",
-        "reason": "Empty or encrypted playlist"
+        "reason": "HTTP 404"
       }
     ]
   },

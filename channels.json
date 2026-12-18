@@ -90,6 +90,21 @@
     "quality": "LIVE"
   },
   {
+    "id": "7",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "ஆனந்தம் டிவி (தென்காசி)",
+    "name_eng": "Anandham TV",
+    "group_title": "PLC",
+    "region": "Tenkasi",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1753975377_ANANTHAM%20TV%20LOGO.png",
+    "url": "https://server.sscloud7.in/live/anandhamtv/index.mpd",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "FHD"
+  },
+  {
     "id": "8",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -285,21 +300,6 @@
     "quality": "FHD"
   },
   {
-    "id": "23",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "நிஜம் டிவி",
-    "name_eng": "Nijam TV",
-    "group_title": "Christian Devotional",
-    "region": "Valliyur;Tirunelveli",
-    "logo": "https://tamiltvchannels.com/img/devotional/Nijam%20TV.png",
-    "url": "https://nijamtv.nijamtv.org/live/nijamtv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "HD"
-  },
-  {
     "id": "24",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -358,6 +358,21 @@
     "active": true,
     "backupUrls": [],
     "quality": "SD"
+  },
+  {
+    "id": "28",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "ராகா டிவி",
+    "name_eng": "Raga TV",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "logo": "https://i.ibb.co/KzSwyBN4/1000146992.jpg",
+    "url": "https://live.onecloudlive.in/ragatv/ragatvhd/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "HD"
   },
   {
     "id": "29",
@@ -465,15 +480,15 @@
     "quality": "SD"
   },
   {
-    "id": "40",
+    "id": "41",
     "state": "Tamil Nadu",
     "language": "Tamil",
-    "tvg_name_ta": "D டிவி (கோவை)",
-    "name_eng": "Dtv",
-    "group_title": "PLC",
+    "tvg_name_ta": "டியூன்ஸ் 6 மியூசிக்",
+    "name_eng": "Tunes 6 Music",
+    "group_title": "Music",
     "region": "Coimbatore",
-    "logo": "https://livetv.ashokadigital.net/upload/logo/1785171805_d%20tv%20logo%20(1).png",
-    "url": "https://stream.d6-pro.com/dtv/live/video.m3u8",
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Tunes_6.png",
+    "url": "https://stream.d6-pro.com/Tunes6music/live/video.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -553,21 +568,6 @@
     "active": true,
     "backupUrls": [],
     "quality": "FHD"
-  },
-  {
-    "id": "48",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "ஜெம் டிவி",
-    "name_eng": "GEM TV",
-    "group_title": "News",
-    "region": "State-wide",
-    "logo": "https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png",
-    "url": "http://gem.inet.moe/live/gemtv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
   },
   {
     "id": "49",
@@ -660,6 +660,21 @@
     "quality": "SD"
   },
   {
+    "id": "56",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "ரியா டிவி",
+    "name_eng": "Riya TV",
+    "group_title": "PLC",
+    "region": "Kanyakumari",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/RiyaTV.png",
+    "url": "https://applelive.in/riyatv/riyatv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "HD"
+  },
+  {
     "id": "57",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -748,6 +763,21 @@
     "active": true,
     "backupUrls": [],
     "quality": "HD"
+  },
+  {
+    "id": "76",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "இசை டிவி",
+    "name_eng": "Isai TV",
+    "group_title": "Music",
+    "region": "Ramanathapuram",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/IsaiTV.png",
+    "url": "https://server.sscloud7.in/isaihd/isaihd/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
   },
   {
     "id": "77",
@@ -894,21 +924,6 @@
     "region": "Sambavarvadakarai",
     "logo": "https://livetv.ashokadigital.net/upload/logo/1756798791_Logo_00341.png",
     "url": "https://stream.onecloudlive.in/strawberrytvhd/strawberryhd/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
-    "id": "90",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "ஆரோன் டிவி",
-    "name_eng": "Aaron TV",
-    "group_title": "PLC",
-    "region": "Sambavarvadakarai",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/AaronTV.png",
-    "url": "http://stream.onecloudlive.in/sachintv/aarontvhd/index.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -1140,21 +1155,6 @@
     "quality": "SD"
   },
   {
-    "id": "119",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "3 ஸ்டார் டிவி",
-    "name_eng": "3 Star TV",
-    "group_title": "PLC",
-    "region": "Chennai",
-    "logo": "https://livetv.ashokadigital.net/upload/logo/1746107173_3%20star%20logo%20png%20copy.png",
-    "url": "https://stream.onecloudlive.in/threestartv/threestarhd/index.mpd",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "FHD"
-  },
-  {
     "id": "120",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -1232,36 +1232,6 @@
     "quality": "HD"
   },
   {
-    "id": "126",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "சேனல் ஸ்பைஸ்",
-    "name_eng": "Channel Spice",
-    "group_title": "PLC",
-    "region": "Theni",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ChannelSpice.png",
-    "url": "https://stream.onecloudlive.in/spicetv/spicetv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
-    "id": "127",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "சேனல் ஸ்பைஸ் [MPD]",
-    "name_eng": "Channel Spice [MPD]",
-    "group_title": "PLC",
-    "region": "Theni",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ChannelSpice.png",
-    "url": "https://stream.onecloudlive.in/spicetv/spicetv/index.mpd",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
     "id": "130",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -1271,6 +1241,21 @@
     "region": "Srivilliputhur;Virudhunagar",
     "logo": "https://i.ibb.co/d4vx9vmM/1000157779.png",
     "url": "https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
+    "id": "131",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "கணேஷ் டிவி",
+    "name_eng": "Ganesh TV",
+    "group_title": "PLC",
+    "region": "Srivilliputhur;Virudhunagar",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1734974165_IMG-20241223-WA0162-removebg-preview.png",
+    "url": "https://hls.thendraltv.in/ganeshtv_ade49abb/index.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -1322,6 +1307,36 @@
     "quality": "FHD"
   },
   {
+    "id": "135",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "ரெயின்போ டிவி",
+    "name_eng": "Rainbow TV",
+    "group_title": "PLC",
+    "region": "Erode",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1731942805_RAINBOW%20TV.png",
+    "url": "https://live.cloudvu.in/rainbowtv/ssdslive/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
+    "id": "136",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "ரெயின்போ டிவி",
+    "name_eng": "Rainbow TV [CloudStream4K]",
+    "group_title": "PLC",
+    "region": "Erode",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1731942805_RAINBOW%20TV.png",
+    "url": "https://cloudstream4k.com/rainbowtv/ssdslive/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
     "id": "137",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -1361,6 +1376,21 @@
     "region": "Virudhunagar",
     "logo": "https://sscloud7.in/app/sscloud7/assets/tvchannels/phoenixtv-tvchannelavathar-phoenixtv1744985304.jpeg",
     "url": "http://whistletv2.stream.nellaiiptv.com/live/whistletv2/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
+    "id": "147",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "துரை டிவி",
+    "name_eng": "Durai TV",
+    "group_title": "PLC",
+    "region": "Alangulam;Tenkasi",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/DuraiTV.png",
+    "url": "https://ipcloud.live/duraitv/live/index.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -1444,6 +1474,21 @@
     "quality": "SD"
   },
   {
+    "id": "157",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "JC டிவி (கன்னியாகுமரி)",
+    "name_eng": "JC TV",
+    "group_title": "PLC",
+    "region": "Kanyakumari",
+    "logo": "https://tamiltvchannels.com/img/tamil%20local/JC%20TV%20star%202-01.png",
+    "url": "https://applelive.in/jctv/jctv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
     "id": "160",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -1519,6 +1564,21 @@
     "quality": "SD"
   },
   {
+    "id": "168",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "திருமலை டிவி (கரூர்)",
+    "name_eng": "Thirumalai TV",
+    "group_title": "PLC",
+    "region": "Karur",
+    "logo": "https://play-lh.googleusercontent.com/t6nqr53rVr6cvLKpluVQNVdTbkqsekjTaxKzOsL3xSJS4HHexNM0CNuF6cXMX09t-Q",
+    "url": "https://notvstream.in/thirumalaitv/thirumalaitv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
     "id": "169",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -1573,6 +1633,36 @@
     "region": "Erode",
     "logo": "https://livetv.ashokadigital.net/upload/logo/1733810867_ORANGE%20TV.png",
     "url": "https://notvstream.in/orangetv/orangetv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
+    "id": "174",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "லியோ டிவி",
+    "name_eng": "Leo TV",
+    "group_title": "PLC",
+    "region": "Kadainallur;Tenkasi",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1788335982_27f17779-7c3a-4305-b69f-0d2a89986df3-Photoroom.png",
+    "url": "https://ipcloud.live/leotv/leotvhd/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
+    "id": "175",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "லியோ டிவி",
+    "name_eng": "Leo TV [IPLive]",
+    "group_title": "PLC",
+    "region": "Kadainallur;Tenkasi",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1788335982_27f17779-7c3a-4305-b69f-0d2a89986df3-Photoroom.png",
+    "url": "https://stream.iplive.xyz/hls/leotv/index.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -1684,21 +1774,6 @@
     "quality": "HD"
   },
   {
-    "id": "191",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "ஜெயன் டிவி",
-    "name_eng": "Jeiyan TV",
-    "group_title": "PLC",
-    "region": "Trichy",
-    "logo": "https://livetv.ashokadigital.net/upload/logo/1741017559_Jeiyan%20Tv%20Trichy.png",
-    "url": "https://stream.onecloudlive.in/jeyantv/jeyantv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
     "id": "192",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -1783,21 +1858,6 @@
     "region": "Madurai",
     "logo": "https://livetv.ashokadigital.net/upload/logo/1739251156_JRP%20.png",
     "url": "https://ipcloud.live/jrptv/jrphd/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
-    "id": "200",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "அதியமான் டிவி",
-    "name_eng": "Adhiyamaan TV",
-    "group_title": "PLC",
-    "region": "Salem",
-    "logo": "https://livetv.ashokadigital.net/upload/logo/1732121692_White%20Logo%20copy.png",
-    "url": "https://hd.singamcloud.in/adhiyamamtv/adhiyamamtv/index.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -2119,21 +2179,6 @@
     "quality": "SD"
   },
   {
-    "id": "243",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "SS டிவி (நாகர்கோவில்)",
-    "name_eng": "SS TV Nagercoil",
-    "group_title": "PLC",
-    "region": "Nagercoil;Kanyakumari",
-    "logo": "https://sscloud7.in/rasinetwork/sshdlogo.png",
-    "url": "https://server.sscloud7.in/live/sshd/playlist.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "HD"
-  },
-  {
     "id": "246",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -2374,6 +2419,21 @@
     "quality": "HD"
   },
   {
+    "id": "280",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "அய்யா வைகுண்டர் டிவி [1Cloud]",
+    "name_eng": "Ayya Vaikuntar TV [1Cloud]",
+    "group_title": "Hindu Devotional",
+    "region": "Kalakkad;Tirunelveli",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/AyyaVaikundarTV.png",
+    "url": "https://stream.onecloudlive.in/samuthirapandi/ayyavaikundartv/index.mpd",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
     "id": "282",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -2506,7 +2566,7 @@
     "status": "active",
     "active": true,
     "backupUrls": [],
-    "quality": "SD"
+    "quality": "HD"
   },
   {
     "id": "293",
@@ -2627,21 +2687,6 @@
     "active": true,
     "backupUrls": [],
     "quality": "FHD"
-  },
-  {
-    "id": "306",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "மெய் அலை டிவி",
-    "name_eng": "Mei Alai TV",
-    "group_title": "PLC",
-    "region": "Karur",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/main/logos/MeiAlaiTV.png",
-    "url": "https://meialai.iptelevishion.com/meialai/2/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
   },
   {
     "id": "308",
@@ -2929,21 +2974,6 @@
     "quality": "SD"
   },
   {
-    "id": "349",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "ஜெயம் டிவி",
-    "name_eng": "Jeyam TV",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/JeyamTVTKC.png",
-    "url": "https://live.sscloud7.in/live/jeyamtv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
     "id": "350",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -3064,21 +3094,6 @@
     "quality": "SD"
   },
   {
-    "id": "366",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "KRN டிவி",
-    "name_eng": "KRN TV",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/KRNTV.png",
-    "url": "https://stream.onecloudlive.in/krntv/krntvhd/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
     "id": "368",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -3133,21 +3148,6 @@
     "region": "Coimbatore",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/JeyamPlusCBE.png",
     "url": "https://ipcloud.live/mmtv/jeyamplus/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
-    "id": "375",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "மல்லை டிவி",
-    "name_eng": "Mallai TV",
-    "group_title": "PLC",
-    "region": "Mamallapuram",
-    "logo": "https://i.ibb.co/QvTHJWhy/1000136573.jpg",
-    "url": "https://rojatv.cloud/mallaitv/mallaitv/index.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -3289,6 +3289,21 @@
     "quality": "LIVE"
   },
   {
+    "id": "388",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "ஷம்மா டிவி",
+    "name_eng": "Shammah TV",
+    "group_title": "Christian Devotional",
+    "region": "Karungal;Kanyakumari",
+    "logo": "https://tamiltvchannels.com/img/devotional/Shammah%20TV.png",
+    "url": "https://applelive.in/shammahtv/shammahtv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "FHD"
+  },
+  {
     "id": "389",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -3332,21 +3347,6 @@
     "active": true,
     "backupUrls": [],
     "quality": "SD"
-  },
-  {
-    "id": "393",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "ஷரோன் டிவி",
-    "name_eng": "Sharon TV",
-    "group_title": "Christian Devotional",
-    "region": "Unknown",
-    "logo": "https://tamiltvchannels.com/img/devotional/Sharon%20TV.png",
-    "url": "https://sscloud7.com/live/sharontv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "HD"
   },
   {
     "id": "394",
@@ -3454,6 +3454,21 @@
     "quality": "LIVE"
   },
   {
+    "id": "404",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "வின் விஷன் டிவி",
+    "name_eng": "Win Vision TV",
+    "group_title": "Christian Devotional",
+    "region": "Nagercoil;Kanyakumari",
+    "logo": "https://play-lh.googleusercontent.com/oLcWvLk_AuYS4gi-Qd6uJI70hE8uoCAR6_SitwLQWZpzy9NBvmaMBqo9uR7hPRwZ3RY",
+    "url": "https://applelive.in/winvisiontv/winvisiontv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
     "id": "405",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -3463,36 +3478,6 @@
     "region": "Unknown",
     "logo": "",
     "url": "https://iptvhls.inet.moe/hls/newchannel_src/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "LIVE"
-  },
-  {
-    "id": "406",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "கிராஸ் டிவி",
-    "name_eng": "Cross TV",
-    "group_title": "Christian Devotional",
-    "region": "Unknown",
-    "logo": "https://play-lh.googleusercontent.com/WogiHnNy_zWGvEkgFmKpeX5qHK-IBW6S7Q013WabPKOwCh0oU1ebmEL4gAi5MJRE0ek",
-    "url": "https://ytv.iptv.pics/hls/cross_src/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "LIVE"
-  },
-  {
-    "id": "408",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "ஜெயம் டெலிவிஷன்",
-    "name_eng": "Jeyam Television",
-    "group_title": "Christian Devotional",
-    "region": "Chennai",
-    "logo": "https://phoenixcreations.online/ott/joshuaott/uploads/1761222571_jeyam%20tv.png",
-    "url": "https://jeyamtv.livebox.co.in/JeyamTelevisionhls/JeyamTelevision.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -3617,6 +3602,21 @@
     "active": true,
     "backupUrls": [],
     "quality": "LIVE"
+  },
+  {
+    "id": "423",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "AVS டிவி",
+    "name_eng": "AVS TV",
+    "group_title": "PLC",
+    "region": "Nagercoil;Kanyakumari",
+    "logo": "https://i.ibb.co/FLp5TnL1/AVS.jpg",
+    "url": "https://applelive.in/avstv/avstv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
   },
   {
     "id": "425",
@@ -3754,21 +3754,6 @@
     "quality": "SD"
   },
   {
-    "id": "439",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "ராயல் டிவி (நாகர்கோவில்)",
-    "name_eng": "Royal TV",
-    "group_title": "PLC",
-    "region": "Nagercoil;Kanyakumari",
-    "logo": "https://play-lh.googleusercontent.com/H-oW2dh-fG7d1Rt7G_xLTaYJv_xGtn_bysg65zX-EBQhxavXMmRrbGUofbjSGTlENGPVxBIJ7Mi-dzTb7EEkng",
-    "url": "https://applelive.in/royaltv/royaltv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
     "id": "440",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -3874,21 +3859,6 @@
     "quality": "SD"
   },
   {
-    "id": "457",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "கார்த்திக் டிவி",
-    "name_eng": "Karthick TV",
-    "group_title": "PLC",
-    "region": "Tirunelveli",
-    "logo": "https://livetv.ashokadigital.net/upload/logo/1739547181_WhatsApp_Image_2025-02-14_at_8.50.29_PM__2_-removebg-preview.png",
-    "url": "https://ipcloud.live/karthick/karthicktvhd/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "HD"
-  },
-  {
     "id": "462",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -3932,21 +3902,6 @@
     "active": true,
     "backupUrls": [],
     "quality": "SD"
-  },
-  {
-    "id": "465",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "ஆர்க் டிவி",
-    "name_eng": "Ark TV",
-    "group_title": "Christian Devotional",
-    "region": "Unknown",
-    "logo": "https://livetv.ashokadigital.net/upload/logo/1784905126_WhatsApp%20Image%202026-07-24%20at%2020.08.51.jpeg",
-    "url": "https://ark.inet.moe/ark/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "HD"
   },
   {
     "id": "466",
@@ -4039,36 +3994,6 @@
     "quality": "SD"
   },
   {
-    "id": "477",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "கூடல் டிவி",
-    "name_eng": "Koodal TV",
-    "group_title": "PLC",
-    "region": "Kanyakumari",
-    "logo": "https://api.nellaiiptv.com/public/uploads/channel/logos/1773081403.webp",
-    "url": "https://web.applelive.in/koodaltv/koodaltv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
-    "id": "482",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "தமிழ் பிறை டிவி",
-    "name_eng": "Tamil Pirai TV",
-    "group_title": "Islamic Devotional",
-    "region": "Chennai",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/TamilPiraiTV.png",
-    "url": "https://kayal.inet.moe/kayal/kayaltv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
     "id": "484",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -4082,21 +4007,6 @@
     "active": true,
     "backupUrls": [],
     "quality": "SD"
-  },
-  {
-    "id": "486",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "அற்புதர் இயேசு டிவி",
-    "name_eng": "Arputhar Yesu TV",
-    "group_title": "Christian Devotional",
-    "region": "Chennai",
-    "logo": "https://arputharyesutv.net/wp-content/uploads/2022/07/AR-LOGO-PNG.png",
-    "url": "https://arputharyesutv.arputharyesutv.com/live/md/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "HD"
   },
   {
     "id": "487",
@@ -4264,6 +4174,21 @@
     "quality": "SD"
   },
   {
+    "id": "503",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "தேன் தமிழ் டிவி",
+    "name_eng": "Thentamil TV",
+    "group_title": "PLC;TACTV Platform",
+    "region": "Unknown",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ThentamilTV.png",
+    "url": "http://thentv.stream.onecloudlive.in/thentv/thentvhd/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
     "id": "504",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -4384,21 +4309,6 @@
     "quality": "FHD"
   },
   {
-    "id": "519",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "மதன் டிவி",
-    "name_eng": "Mathan TV",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/MathanTV.png",
-    "url": "https://ipcloud.live/mathantv/mathantv/index.mpd",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
     "id": "520",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -4513,21 +4423,6 @@
     "region": "Madurai",
     "logo": "https://api.maduraiiptv.in/public/uploads/channel/logos/1792312052.webp",
     "url": "https://srv-i.maduraiiptv.in/live/righttv-sd/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
-    "id": "533",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "இரட்சகர் டிவி",
-    "name_eng": "Ratchagar TV",
-    "group_title": "Christian Devotional",
-    "region": "Unknown",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/RatchagarTV.png",
-    "url": "http://ratchagartv.phoenixcreations.online/ratchagartv/ratchagar/index.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -4714,21 +4609,6 @@
     "quality": "SD"
   },
   {
-    "id": "552",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "ஜாய் டிவி",
-    "name_eng": "Joy TV",
-    "group_title": "Christian Devotional",
-    "region": "Chennai",
-    "logo": "https://joytvchennai.org/wp-content/uploads/2026/04/cropped-512.png",
-    "url": "https://joy.inet.moe/live/joytv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
     "id": "553",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -4742,6 +4622,21 @@
     "active": true,
     "backupUrls": [],
     "quality": "HD"
+  },
+  {
+    "id": "554",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "அறிகினி டிவி",
+    "name_eng": "Arighni TV",
+    "group_title": "PLC;Unknown Platform",
+    "region": "Unknown",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ArighniTV.png",
+    "url": "https://dmtv.iptv.pics/live/dmtv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
   },
   {
     "id": "555",
@@ -4819,21 +4714,6 @@
     "quality": "LIVE"
   },
   {
-    "id": "563",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "சமூகம் மீடியா",
-    "name_eng": "Samugam Media",
-    "group_title": "International",
-    "region": "Canada",
-    "logo": "https://yt3.googleusercontent.com/ytc/AIdro_meX_j-Fg6LcfbwLBDI8X1BlC3q_nD1Io5wVWriMgWVJA",
-    "url": "https://ca.streamjo.com/live/samugam.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "LIVE"
-  },
-  {
     "id": "564",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -4849,21 +4729,6 @@
     "quality": "LIVE"
   },
   {
-    "id": "565",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "பிரிட்டன் தமிழ் பக்தி",
-    "name_eng": "Britain Tamil Bhakthi",
-    "group_title": "International;Hindu Devotional;TCCL Platform",
-    "region": "United Kingdom",
-    "logo": "https://livetv.ashokadigital.net/upload/logo/1740571804_Britain%20Tamil-Logo%20Bhakthi.png",
-    "url": "http://btc.inet.moe/live/btctv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
-  },
-  {
     "id": "570",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -4877,21 +4742,6 @@
     "active": true,
     "backupUrls": [],
     "quality": "LIVE"
-  },
-  {
-    "id": "572",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "தி வர்ட் ஆப் கிரைஸ்ட் டிவி",
-    "name_eng": "TWOC TV",
-    "group_title": "Christian Devotional",
-    "region": "Unknown",
-    "logo": "https://play-lh.googleusercontent.com/XYKsBBKAjwJKGTBBGlvTvlah5o2kmTvO0P8MSxC5b4jb1El08QJY_9FQyoW5Novupd4",
-    "url": "https://rtmp.applelive.in/twoctv/twoctv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "HD"
   },
   {
     "id": "575",
@@ -5149,6 +4999,21 @@
     "quality": "SD"
   },
   {
+    "id": "599",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "சாய் டிவி (தென்காசி)",
+    "name_eng": "Sai TV Tenkasi",
+    "group_title": "PLC",
+    "region": "Tenkasi",
+    "logo": "https://play-lh.googleusercontent.com/FvkjCrWmYV__Sl4_7wf0ScZrrHcHfYlo3-6JmRn0NkxTXJ7IGHLoMLqa576xrHXMU-dc",
+    "url": "http://saitv.sscloud7.in/live/livesaitv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
     "id": "600",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -5207,36 +5072,6 @@
     "active": true,
     "backupUrls": [],
     "quality": "SD"
-  },
-  {
-    "id": "608",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "இதயம் டிவி",
-    "name_eng": "Idhayam TV",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "logo": "http://phoenixcreations.online/ott/jayamott/uploads/1778983521_WhatsApp%20Image%202026-05-17%20at%207.34.56%20AM.jpeg",
-    "url": "https://sanplayout.xyz/live2/idhayamtv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "LIVE"
-  },
-  {
-    "id": "609",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "இதயம் கிட்ஸ்",
-    "name_eng": "Idhayam Kids",
-    "group_title": "Kids",
-    "region": "Unknown",
-    "logo": "https://phoenixcreations.online/ott/jayamott/uploads/1778983676_WhatsApp%20Image%202026-05-17%20at%207.34.57%20AM.jpeg",
-    "url": "https://sanplayout.xyz/live2/idhayamkidz/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "LIVE"
   },
   {
     "id": "611",
@@ -5357,21 +5192,6 @@
     "active": true,
     "backupUrls": [],
     "quality": "HD"
-  },
-  {
-    "id": "621",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "S மீடியா (புதுச்சேரி)",
-    "name_eng": "S Media Puducherry",
-    "group_title": "PLC",
-    "region": "Puducherry",
-    "logo": "https://i.ibb.co/5Xv68ypB/29996.png",
-    "url": "http://ptuf.ridsys.in/riptv/live/S_MEDIA/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "LIVE"
   },
   {
     "id": "626",
@@ -5629,6 +5449,21 @@
     "quality": "FHD"
   },
   {
+    "id": "682",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "குரு-தேவன் டிவி",
+    "name_eng": "Gurudevan TV",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "logo": "https://api.nellaiiptv.com/public/uploads/channel/logos/1785339177.webp",
+    "url": "https://deva.nellaiiptv.com/Gurudevan/tv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
     "id": "683",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -5638,6 +5473,21 @@
     "region": "Unknown",
     "logo": "https://play-lh.googleusercontent.com/G-PgqZh_3VQ2HfqnBpctD1aQBfB0h8SuLpeB34j8iVS0axyUN80QB4ruyLIEO3qxEg2U55e45uCeYylWiC9s",
     "url": "http://balatv.phoenixcreations.online/balatv/bala/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "SD"
+  },
+  {
+    "id": "685",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "தோகை டிவி",
+    "name_eng": "Thogai TV",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1785217175_Thogai%20New%20Logo.png",
+    "url": "https://thogaitv.stream.onecloudlive.in/thogaitv/12345678/index.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -5689,6 +5539,21 @@
     "quality": "SD"
   },
   {
+    "id": "700",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "பவர் ஆப் பிரேயர் டிவி",
+    "name_eng": "Power Of Prayer TV",
+    "group_title": "Christian Devotional",
+    "region": "Unknown",
+    "logo": "https://play-lh.googleusercontent.com/95zEHpwwpIjcUc6jPO1Fm5tPaNCdbBiluf4WD9q9AybB0n7O3mOy8mgbPAFZfcOgpUZWIO-xS14vwUiDF3rBwg",
+    "url": "http://210.18.191.60/hls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "LIVE"
+  },
+  {
     "id": "705",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -5702,21 +5567,6 @@
     "active": true,
     "backupUrls": [],
     "quality": "FHD"
-  },
-  {
-    "id": "707",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "நிலா டிவி (ராணிப்பேட்டை)",
-    "name_eng": "Nila TV Ranipet",
-    "group_title": "PLC",
-    "region": "Ranipet",
-    "logo": "https://livetv.ashokadigital.net/upload/logo/1791256560_WhatsApp%20Image%202026-10-06%20at%208.31.50%20AM.jpeg",
-    "url": "https://live.onecloudlive.in/palaartv/nilatv/index.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "SD"
   },
   {
     "id": "708",
@@ -5734,6 +5584,21 @@
     "quality": "FHD"
   },
   {
+    "id": "709",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "ஆலயம் டிவி",
+    "name_eng": "Aalayam TV",
+    "group_title": "PLC",
+    "region": "Unknown",
+    "logo": "https://aalayamtv.com/assets/logo-BeGs2jVG.png",
+    "url": "https://5dd3981940faa.streamlock.net/aalayamtv/aalayamtv/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "backupUrls": [],
+    "quality": "FHD"
+  },
+  {
     "id": "710",
     "state": "Tamil Nadu",
     "language": "Tamil",
@@ -5743,21 +5608,6 @@
     "region": "Unknown",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/174aea992cde6ec64f48a7df2d1c5a2fd0281495/logos/AlphaTV.svg",
     "url": "https://bk7l2z5nlx53-hls-live.5centscdn.com/alpha/55f071ebe5152828fdcc330c765659ea.sdp/playlist.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "FHD"
-  },
-  {
-    "id": "711",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "கோபுரம் டிவி",
-    "name_eng": "Gopuram TV",
-    "group_title": "PLC",
-    "region": "Unknown",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/main/logos/GopuramTV.png",
-    "url": "https://gopuram.stream.onecloudlive.in/gopuram/gopuramhd/index.m3u8",
     "status": "active",
     "active": true,
     "backupUrls": [],
@@ -5987,21 +5837,6 @@
     "active": true,
     "backupUrls": [],
     "quality": "SD"
-  },
-  {
-    "id": "751",
-    "state": "Kerala",
-    "language": "Malayalam",
-    "tvg_name_ta": "കെസിഎൽ",
-    "name_eng": "KCL",
-    "group_title": "PLC",
-    "region": "Kozhikode",
-    "logo": "https://i.imgur.com/bkp9dIm.png",
-    "url": "https://kcltv.livebox.co.in/kclhls/live.m3u8",
-    "status": "active",
-    "active": true,
-    "backupUrls": [],
-    "quality": "LIVE"
   },
   {
     "id": "752",
