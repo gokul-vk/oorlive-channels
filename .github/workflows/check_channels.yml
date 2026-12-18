@@ -2,12 +2,13 @@ name: OorLive Sync & Channel Checker
 
 on:
   schedule:
-    - cron: '0 */6 * * *'   # 6 மணி நேரத்திற்கு ஒருமுறை தானாக ரன் ஆகும்
-  workflow_dispatch:         # தேவையானபோது Manual ஆக ரன் செய்யலாம்
+    - cron: '0 */3 * * *'   # ஒவ்வொரு 3 மணி நேரத்திற்கும் ஒருமுறை தானாக ரன் ஆகும்
+  workflow_dispatch:
   push:
     paths:
       - 'sources/all_paste.txt'
       - 'scripts/sync_sources.py'
+      - 'scripts/check_channels.py'
 
 permissions:
   contents: write
@@ -24,21 +25,23 @@ jobs:
         with:
           python-version: '3.11'
 
-      # உங்கள் பழைய yml-ல் pip install (requests, aiohttp போன்றவை) இருந்தால் அதை இங்கே வைக்கவும்
-      # - name: Install dependencies
-      #   run: pip install requests
+      - name: Ensure ffprobe (ffmpeg) is available
+        run: |
+          if ! command -v ffprobe &> /dev/null; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+          ffprobe -version | head -n 1
 
       - name: 1. Sync, Resolve Districts & Split by Language
         run: python scripts/sync_sources.py
 
-      - name: 2. Check Live Channels
+      - name: 2. Deep Check Live, Slow/Speed Network & Dead Channels
         run: python scripts/check_channels.py
 
       - name: 3. Commit & Push Updated Files
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add sources/channels_raw.json sources/duplicates.json sources/geo_cache.json sources/by_language/
           git add -A
-          git diff --staged --quiet || git commit -m "Auto-sync channels, resolve districts & update live status"
+          git diff --staged --quiet || git commit -m "Auto deep-check: update live, slow/speed network, dead & status"
           git push
