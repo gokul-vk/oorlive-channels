@@ -1,29 +1,20 @@
-name: OorLive Strict Live Channel Checker
+name: OorLive Sync & Channel Checker
 
 on:
   schedule:
-    - cron: '0 */3 * * *' # 3 மணி நேரத்திற்கு ஒருமுறை (தினமும் 8 முறை)
+    - cron: '0 */6 * * *'   # 6 மணி நேரத்திற்கு ஒருமுறை தானாக ரன் ஆகும்
+  workflow_dispatch:         # தேவையானபோது Manual ஆக ரன் செய்யலாம்
   push:
-    branches:
-      - main
     paths:
-      - 'sources/channels_raw.json'
-      - 'exclude.txt'
-      - 'force_keep.txt'
-      - 'scripts/check_channels.py'
-  workflow_dispatch: # தேவைப்படும்போது கைமுறையாக இயக்க
+      - 'sources/all_paste.txt'
+      - 'scripts/sync_sources.py'
 
-concurrency:
-  group: oorlive-channel-check
-  cancel-in-progress: true
+permissions:
+  contents: write
 
 jobs:
-  verify-streams:
+  sync-and-check:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
-    permissions:
-      contents: write
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -31,37 +22,23 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.11'
 
-      - name: Ensure ffprobe (FFmpeg) is installed
+      # உங்கள் பழைய yml-ல் pip install (requests, aiohttp போன்றவை) இருந்தால் அதை இங்கே வைக்கவும்
+      # - name: Install dependencies
+      #   run: pip install requests
+
+      - name: 1. Sync, Resolve Districts & Split by Language
+        run: python scripts/sync_sources.py
+
+      - name: 2. Check Live Channels
+        run: python scripts/check_channels.py
+
+      - name: 3. Commit & Push Updated Files
         run: |
-          if ! command -v ffprobe >/dev/null 2>&1; then
-            sudo apt-get update
-            sudo apt-get install -y --no-install-recommends ffmpeg
-          fi
-          ffprobe -version | head -n 1
-
-      - name: Run Strict Live, Speed & ffprobe Checker
-        env:
-          CHECK_TIMEOUT: '8'
-          CHECK_WORKERS: '32'
-          MIN_GOOD_CHANNELS: '10'
-          ALLOW_INSECURE_SSL: 'false'
-          STRICT_LIVE_CHECK: 'true'
-          USE_FFPROBE: 'true'
-          MIN_SPEED_KBPS: '80'
-          MAX_SEGMENT_TIME: '7.5'
-        run: python3 scripts/check_channels.py
-
-      - name: Commit updated channels.json if changed
-        run: |
-          git config --global user.name "OorLive Bot"
-          git config --global user.email "action@github.com"
-          git add channels.json dead_channels.json status.json
-          if git diff --staged --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "Strict auto-check channels ($(date -u '+%Y-%m-%d %H:%M UTC'))"
-            git pull --rebase origin main
-            git push origin main
-          fi
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add sources/channels_raw.json sources/duplicates.json sources/geo_cache.json sources/by_language/
+          git add -A
+          git diff --staged --quiet || git commit -m "Auto-sync channels, resolve districts & update live status"
+          git push
