@@ -16,8 +16,8 @@ from pathlib import Path
 # =========================================================
 # ஃபைல் பாதைகள் (நீங்கள் தரும் லிங்குக்கு ஏற்ப இங்கே பெயரை மாற்றலாம்)
 # =========================================================
-INPUT_RAW_FILE = Path("sources/channels_raw.json")
-DUPLICATES_FILE = Path("sources/duplicates.json")
+INPUT_RAW_FILE = Path("channels_raw.json")
+DUPLICATES_FILE = Path("duplicates.json")
 
 OUTPUT_LIVE_JSON = Path("channels.json")
 OUTPUT_SLOW_JSON = Path("channels_slow_network.json")
