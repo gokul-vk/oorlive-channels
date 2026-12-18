@@ -1,0 +1,102 @@
+{
+  "state-wide": {
+    "district": "Thane",
+    "state": "India",
+    "language": "Hindi"
+  },
+  "sambavarvadakarai": {
+    "district": "Tenkasi",
+    "state": "Tamil Nadu",
+    "language": "Tamil"
+  },
+  "australia": {
+    "district": "Mumbai",
+    "state": "India",
+    "language": "Hindi"
+  },
+  "kerala": {
+    "district": "",
+    "state": "",
+    "language": ""
+  },
+  "கேரளம்": {
+    "district": "",
+    "state": "",
+    "language": ""
+  },
+  "tactv": {
+    "district": "",
+    "state": "",
+    "language": ""
+  },
+  "karnataka": {
+    "district": "Kalaburagi",
+    "state": "Karnataka",
+    "language": "Kannada"
+  },
+  "mamallapuram": {
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "language": "Tamil"
+  },
+  "canada": {
+    "district": "",
+    "state": "",
+    "language": ""
+  },
+  "uinown": {
+    "district": "",
+    "state": "",
+    "language": ""
+  },
+  "guduvancheri": {
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "language": "Tamil"
+  },
+  "nilgris": {
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "language": "Tamil"
+  },
+  "கனடா": {
+    "district": "Lucknow",
+    "state": "India",
+    "language": "Hindi"
+  },
+  "united kingdom": {
+    "district": "",
+    "state": "",
+    "language": ""
+  },
+  "sri lanka": {
+    "district": "",
+    "state": "",
+    "language": ""
+  },
+  "europe": {
+    "district": "Puducherry",
+    "state": "Puducherry",
+    "language": "Tamil"
+  },
+  "vk digital": {
+    "district": "",
+    "state": "",
+    "language": ""
+  },
+  "vadakkanchery": {
+    "district": "Kannur",
+    "state": "Kerala",
+    "language": "Malayalam"
+  },
+  "karatagi": {
+    "district": "Koppal",
+    "state": "Karnataka",
+    "language": "Kannada"
+  },
+  "gangavathi": {
+    "district": "Koppal",
+    "state": "Karnataka",
+    "language": "Kannada"
+  }
+}
