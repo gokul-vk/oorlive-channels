@@ -44,7 +44,7 @@ LANGUAGE_SORT_ORDER = {
     "malayalam": 3,
     "kannada": 4,
     "hindi": 5,
-    "english": 6,
+    "international": 6,
 }
 
 UA_CHROME = (
