@@ -1,9 +1,25 @@
 {
-  "updated_utc": "2026-12-18T11:59:33.380593+00:00",
+  "updated_utc": "2026-12-18T14:59:23.123689+00:00",
   "total_checked": 806,
-  "live_channels": 416,
+  "live_channels": 396,
   "force_kept_channels": 3,
-  "dead_channels": 390,
+  "dead_channels": 410,
   "promoted_backups": 2,
-  "working_backup_links": 2
+  "working_backup_links": 2,
+  "ffprobe_enabled": false,
+  "strict_live_check": true,
+  "allow_insecure_ssl": true,
+  "rejection_summary": {
+    "HTTP 404": 250,
+    "Timeout": 58,
+    "DNS/Connection refused": 38,
+    "HTTP 5xx": 18,
+    "Frozen/Stale playlist": 16,
+    "HTTP 400": 15,
+    "HTTP 403": 8,
+    "SSL error": 3,
+    "Slow server": 2,
+    "VOD/Ended stream": 1,
+    "Other": 1
+  }
 }
