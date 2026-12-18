@@ -1,15 +1,15 @@
 {
-  "updated_at_ist": "2026-12-18 11:36:35 PM IST",
-  "updated_at_utc": "2026-12-18 18:06:35 UTC",
+  "updated_at_ist": "2026-12-18 11:41:50 PM IST",
+  "updated_at_utc": "2026-12-18 18:11:50 UTC",
   "schedule": "Every 3 hours",
   "ffprobe_enabled": true,
-  "checked_total": 871,
-  "live": 396,
-  "slow_network_live": 47,
-  "speed_network_live": 349,
-  "dead": 475,
-  "duplicates_separated": 606,
-  "duration_seconds": 181.7,
+  "checked_total": 1041,
+  "live": 413,
+  "slow_network_live": 52,
+  "speed_network_live": 361,
+  "dead": 628,
+  "duplicates_separated": 624,
+  "duration_seconds": 191.3,
   "files_updated": true,
   "files": {
     "live_all": "channels.json",
@@ -19,22 +19,22 @@
     "status": "status.json"
   },
   "channel_id_ranges": {
-    "Tamil": "#1 - #356",
-    "Telugu": "#357 - #358",
-    "Malayalam": "#359 - #363",
-    "Kannada": "#364 - #381",
-    "Hindi": "#382 - #383",
-    "English": "#384 - #396"
+    "Tamil": "#1 - #372",
+    "Telugu": "#373 - #374",
+    "Malayalam": "#375 - #379",
+    "Kannada": "#380 - #397",
+    "Hindi": "#398 - #400",
+    "English": "#401 - #413"
   },
   "by_language": {
     "Tamil": {
-      "total": 791,
-      "live": 356,
-      "dead": 435,
-      "slow_network": 39,
-      "speed_network": 317,
-      "with_district": 261,
-      "general": 95
+      "total": 960,
+      "live": 372,
+      "dead": 588,
+      "slow_network": 45,
+      "speed_network": 327,
+      "with_district": 265,
+      "general": 107
     },
     "Hindi": {
       "total": 3,
@@ -76,22 +76,23 @@
       "total": 15,
       "live": 13,
       "dead": 2,
-      "slow_network": 4,
-      "speed_network": 9,
+      "slow_network": 5,
+      "speed_network": 8,
       "with_district": 0,
       "general": 13
     }
   },
   "dead_reasons": {
-    "http_404": 332,
-    "timeout": 55,
+    "http_404": 391,
+    "http_400": 66,
+    "timeout": 58,
+    "http_403": 40,
     "dns_not_found": 28,
-    "http_503": 20,
-    "http_400": 16,
+    "http_503": 18,
     "connection_error": 12,
-    "http_403": 7,
+    "http_500": 10,
     "rtmp_dead": 3,
-    "http_500": 1,
-    "no_media_segments": 1
+    "no_media_segments": 1,
+    "http_504": 1
   }
 }
