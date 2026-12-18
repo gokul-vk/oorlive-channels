@@ -7,10 +7,10 @@ from pathlib import Path
 from urllib.parse import urlparse, parse_qsl, urlencode, urlunparse
 
 INPUT_FILE = Path("sources/all_paste.txt")
-GEO_CACHE_FILE = Path("sources/geo_cache.json")
-OUTPUT_MERGED = Path("sources/channels_raw.json")
-OUTPUT_DUPLICATES = Path("sources/duplicates.json")
-OUTPUT_BY_LANG_DIR = Path("sources/by_language")
+GEO_CACHE_FILE = Path("geo_cache.json")
+OUTPUT_MERGED = Path("channels_raw.json")
+OUTPUT_DUPLICATES = Path("duplicates.json")
+OUTPUT_BY_LANG_DIR = Path("by_language")
 
 # மாவட்டம் இல்லாத பொதுச் சேனல்களுக்கான பெயர் ("General" அல்லது "பொது")
 GENERAL_REGION_LABEL = "General"
