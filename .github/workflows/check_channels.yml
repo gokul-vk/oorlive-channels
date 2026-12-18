@@ -1,8 +1,8 @@
-name: OorLive MPEG-TS Channel Checker
+name: OorLive Strict Live Channel Checker
 
 on:
   schedule:
-    - cron: '0 */6 * * *' # 6 மணி நேரத்திற்கு ஒருமுறை (தினமும் 4 முறை)
+    - cron: '0 */3 * * *' # 3 மணி நேரத்திற்கு ஒருமுறை (தினமும் 8 முறை)
   push:
     branches:
       - main
@@ -33,12 +33,24 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run MPEG-TS, DASH & Backup URL Checker
+      - name: Ensure ffprobe (FFmpeg) is installed
+        run: |
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffprobe -version | head -n 1
+
+      - name: Run Strict Live, Speed & ffprobe Checker
         env:
-          CHECK_TIMEOUT: '15'
+          CHECK_TIMEOUT: '8'
           CHECK_WORKERS: '32'
           MIN_GOOD_CHANNELS: '10'
-          ALLOW_INSECURE_SSL: 'true'
+          ALLOW_INSECURE_SSL: 'false'
+          STRICT_LIVE_CHECK: 'true'
+          USE_FFPROBE: 'true'
+          MIN_SPEED_KBPS: '80'
+          MAX_SEGMENT_TIME: '7.5'
         run: python3 scripts/check_channels.py
 
       - name: Commit updated channels.json if changed
@@ -49,7 +61,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Auto-check channels ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            git commit -m "Strict auto-check channels ($(date -u '+%Y-%m-%d %H:%M UTC'))"
             git pull --rebase origin main
             git push origin main
           fi
