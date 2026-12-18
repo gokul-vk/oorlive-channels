@@ -1605,12 +1605,12 @@
     "kept_url": "https://ipcloud.live/shalinitv/shalinitv/index.m3u8"
   },
   {
-    "state": "India",
-    "language": "Hindi",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
     "tvg_name_ta": "டிவி",
     "name_eng": "JJ News Tamil",
     "group_title": "International;News",
-    "region": "Australia;Mumbai",
+    "region": "General",
     "logo": "",
     "url": "https://hlsstream.olidigital.in/jjtvnewstamil/jjtvnewstamil/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
