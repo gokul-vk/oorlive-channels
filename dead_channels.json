@@ -13,7 +13,7 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
     "id": "2",
@@ -29,7 +29,7 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
     "id": "3",
@@ -43,9 +43,9 @@
     "url": "https://3.proxy.nellaiiptv.com/ANALAI_MOVIE/index.m3u8?token=GTR",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
     "id": "4",
@@ -59,9 +59,9 @@
     "url": "https://3.proxy.nellaiiptv.com/MONTAMIL_CINEMA/index.m3u8?token=GTR",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
     "id": "5",
@@ -77,7 +77,7 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
     "id": "6",
@@ -93,7 +93,7 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
     "id": "7",
@@ -109,10 +109,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
     "id": "8",
+    "state": "Canada",
+    "language": "Tamil",
+    "tvg_name_ta": "சமூகம் மீடியா",
+    "name_eng": "Samugam Media",
+    "group_title": "International",
+    "region": "Canada",
+    "logo": "https://yt3.googleusercontent.com/ytc/AIdro_meX_j-Fg6LcfbwLBDI8X1BlC3q_nD1Io5wVWriMgWVJA",
+    "url": "https://ca.streamjo.com/live/samugam.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "9",
     "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "தமிழ் டிவி",
@@ -125,10 +141,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "9",
+    "id": "10",
     "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "தமிழாரம் டிவி",
@@ -141,10 +157,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "10",
+    "id": "11",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தருண் மூவிஸ்",
@@ -157,10 +173,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "11",
+    "id": "12",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -173,10 +189,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "12",
+    "id": "13",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அருள்ஜோதி தொலைக்காட்சி",
@@ -188,11 +204,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "13",
+    "id": "14",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அருள்ஜோதி தொலைக்காட்சி",
@@ -204,11 +220,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "14",
+    "id": "15",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -220,11 +236,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "15",
+    "id": "16",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -237,10 +253,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "16",
+    "id": "17",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -252,11 +268,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "17",
+    "id": "18",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டெலிமேக்ஸ் தமிழ்",
@@ -267,12 +283,12 @@
     "url": "https://real-vk.proxy.nellaiiptv.com/TELEMAX/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "18",
+    "id": "19",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "நக்குபேட்டா டிவி",
@@ -285,10 +301,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "19",
+    "id": "20",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "D பக்தி",
@@ -301,10 +317,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "20",
+    "id": "21",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "D டிவி (கோவை)",
@@ -317,10 +333,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "21",
+    "id": "22",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "K Channel",
+    "group_title": "PLC",
+    "region": "Coimbatore",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1733334938_IMG-20241204-WA0141.jpg",
+    "url": "https://live.brightmeltech.in/kchannel/kchannel.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "23",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "நேகா டிவி",
@@ -333,10 +365,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "22",
+    "id": "24",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ரோஜா லைப்ஸ்டைல்",
@@ -349,10 +381,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "23",
+    "id": "25",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஷைன் டிவி",
@@ -364,11 +396,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "24",
+    "id": "26",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சன் ஸ்மார்ட் டிவி",
@@ -381,10 +413,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "25",
+    "id": "27",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சன் ஸ்மார்ட் டிவி",
@@ -395,12 +427,12 @@
     "url": "https://real-vk.proxy.nellaiiptv.com/SUNSMARTTV/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "26",
+    "id": "28",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டியூன்ஸ் 6 மியூசிக்",
@@ -413,10 +445,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "27",
+    "id": "29",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "அறம் டிவி (மேட்டுப்பாளையம்)",
+    "name_eng": "Aramm TV",
+    "group_title": "PLC",
+    "region": "Mettupalayam;Coimbatore",
+    "logo": "https://phoenixcreations.online/ott/jayamott/uploads/1775657199_WhatsApp%20Image%202026-04-08%20at%207.01.09%20PM%20(1).jpeg",
+    "url": "https://singamcloud.in/arammtv/arammtv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "30",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -429,10 +477,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "28",
+    "id": "31",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "MSN டிவி",
@@ -445,10 +493,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "29",
+    "id": "32",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -461,10 +509,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "30",
+    "id": "33",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சக்தி டிவி (கடலூர்)",
@@ -476,11 +524,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "31",
+    "id": "34",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -493,10 +541,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "32",
+    "id": "35",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆதவன் தமிழ் டிவி",
@@ -509,10 +557,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "33",
+    "id": "36",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -525,10 +573,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "34",
+    "id": "37",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "M டிவி (கொடைக்கானல்)",
@@ -539,12 +587,12 @@
     "url": "https://ipcloud.live/mtv/menhd/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "35",
+    "id": "38",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -557,10 +605,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "36",
+    "id": "39",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -572,11 +620,43 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_503",
-    "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 4,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "37",
+    "id": "40",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "Namathu Sangamam TV",
+    "group_title": "PLC",
+    "region": "Bhavani;Erode",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1747992529_namathu%20%20SANGAMAM%20TV.png",
+    "url": "http://yours.7starcloud.com:1935/live/nmtv/playlist.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "41",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "Yours TV",
+    "group_title": "PLC",
+    "region": "Bhavani;Erode",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1748079240_YOURS%20TV.png",
+    "url": "http://yours.7starcloud.com:1935/live/yourstv/playlist.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "42",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆர்யா டிவி (Cloud7)",
@@ -588,11 +668,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "38",
+    "id": "43",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "லோட்டஸ் டிவி",
@@ -605,10 +685,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "39",
+    "id": "44",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "முல்லை டிவி",
@@ -620,11 +700,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_503",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "40",
+    "id": "45",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ரெயின்போ டிவி",
@@ -637,10 +717,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "41",
+    "id": "46",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -653,10 +733,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "42",
+    "id": "47",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -669,10 +749,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "43",
+    "id": "48",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -685,10 +765,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "44",
+    "id": "49",
     "state": "Europe",
     "language": "Tamil",
     "tvg_name_ta": "யூரோ தமிழ்",
@@ -699,12 +779,12 @@
     "url": "https://3.proxy.nellaiiptv.com/DINESH/EURO/index.m3u8?token=YAAL",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "45",
+    "id": "50",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -717,10 +797,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "46",
+    "id": "51",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தர்ஷன் டிவி",
@@ -732,11 +812,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "47",
+    "id": "52",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -749,10 +829,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "48",
+    "id": "53",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -763,12 +843,12 @@
     "url": "https://3.proxy.nellaiiptv.com/NOTV/KANCHIMEDIA/index.m3u8?token=GTR",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "49",
+    "id": "54",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -781,10 +861,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "50",
+    "id": "55",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -797,10 +877,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "51",
+    "id": "56",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சக்சஸ் டிவி தமிழ்",
@@ -813,10 +893,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "52",
+    "id": "57",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -829,10 +909,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "53",
+    "id": "58",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -845,10 +925,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "54",
+    "id": "59",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -861,10 +941,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "55",
+    "id": "60",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -877,10 +957,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "56",
+    "id": "61",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "பூபேஷ் டிவி",
+    "name_eng": "Boobsh TV",
+    "group_title": "PLC",
+    "region": "Kanyakumari",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1743337212_1000035047-removebg-preview.png",
+    "url": "https://live.applelive.in/boobsh/boobsh/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "62",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டார்க் டிவி",
@@ -893,10 +989,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "57",
+    "id": "63",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தீபம் டிவி (கன்னியாகுமரி)",
@@ -909,10 +1005,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "58",
+    "id": "64",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தீபம் டிவி (கன்னியாகுமரி)",
@@ -925,10 +1021,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "59",
+    "id": "65",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -941,10 +1037,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "60",
+    "id": "66",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -957,10 +1053,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "61",
+    "id": "67",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -973,10 +1069,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "62",
+    "id": "68",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -989,10 +1085,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "63",
+    "id": "69",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1005,10 +1101,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "64",
+    "id": "70",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1021,10 +1117,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "65",
+    "id": "71",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1037,10 +1133,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "66",
+    "id": "72",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1053,10 +1149,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "67",
+    "id": "73",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "MTN டிவி",
@@ -1069,10 +1165,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "68",
+    "id": "74",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ரியா டிவி",
@@ -1085,10 +1181,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "69",
+    "id": "75",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "ரியா டிவி",
+    "name_eng": "Riya TV",
+    "group_title": "PLC",
+    "region": "Kanyakumari",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/RiyaTV.png",
+    "url": "https://applelive.in/riyatv/riyatv/index.m3u8?origin=github.com/amazeyourself",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "76",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ரௌத்திரம் டிவி",
@@ -1101,10 +1213,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "70",
+    "id": "77",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1117,10 +1229,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "71",
+    "id": "78",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "STN டிவி",
@@ -1133,10 +1245,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "72",
+    "id": "79",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "STN டிவி HD",
@@ -1149,10 +1261,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "73",
+    "id": "80",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1165,10 +1277,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "74",
+    "id": "81",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஹை டிவி",
@@ -1181,10 +1293,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "75",
+    "id": "82",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஹை டிவி",
@@ -1197,10 +1309,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "76",
+    "id": "83",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1213,10 +1325,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "77",
+    "id": "84",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1229,10 +1341,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "78",
+    "id": "85",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1245,10 +1357,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "79",
+    "id": "86",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆப்பிள் டிவி (நாகர்கோவில்)",
@@ -1261,10 +1373,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "80",
+    "id": "87",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1277,10 +1389,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "81",
+    "id": "88",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "AVS TV",
+    "group_title": "PLC",
+    "region": "Nagercoil;Kanyakumari",
+    "logo": "https://i.ibb.co/FLp5TnL1/AVS.jpg",
+    "url": "https://applelive.in/avstv/avstv/index.m3u8?origin=github.com/amazeyourself",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "89",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அய்யா டிவி",
@@ -1293,10 +1421,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "82",
+    "id": "90",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அய்யா டிவி",
@@ -1309,10 +1437,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "83",
+    "id": "91",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டால்பின் டிவி (நாகர்கோவில்)",
@@ -1325,10 +1453,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "84",
+    "id": "92",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டால்பின் டிவி (நாகர்கோவில்)",
@@ -1341,10 +1469,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "85",
+    "id": "93",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஈகல் டிவி (நாகர்கோவில்)",
@@ -1357,10 +1485,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "86",
+    "id": "94",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஈகல் டிவி (நாகர்கோவில்)",
@@ -1373,10 +1501,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "87",
+    "id": "95",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1389,10 +1517,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "88",
+    "id": "96",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1405,10 +1533,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "89",
+    "id": "97",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1421,10 +1549,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "90",
+    "id": "98",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1437,10 +1565,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "91",
+    "id": "99",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "Global TV",
+    "group_title": "PLC",
+    "region": "Nagercoil;Kanyakumari",
+    "logo": "https://i.ibb.co/TxFDP8Cz/Globaltvhd.jpg",
+    "url": "https://applelive.in/globaltv/globaltv/index.m3u8?origin=github.com/amazeyourself",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "100",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "காஸ்பல் டிவி",
@@ -1453,10 +1597,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "92",
+    "id": "101",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஹோலி லேண்ட் டிவி",
@@ -1469,10 +1613,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "93",
+    "id": "102",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1485,10 +1629,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "94",
+    "id": "103",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "JCV டிவி",
@@ -1501,10 +1645,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "95",
+    "id": "104",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1517,10 +1661,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "96",
+    "id": "105",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஜீசஸ் அலைவ் டிவி",
@@ -1533,10 +1677,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "97",
+    "id": "106",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஜீசஸ் அலைவ் டிவி",
@@ -1549,10 +1693,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "98",
+    "id": "107",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1565,10 +1709,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "99",
+    "id": "108",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "கண்ணா டிவி (நாகர்கோவில்)",
@@ -1581,10 +1725,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "100",
+    "id": "109",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1597,10 +1741,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "101",
+    "id": "110",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1613,10 +1757,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "102",
+    "id": "111",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "குமரி டிவி",
@@ -1629,10 +1773,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "103",
+    "id": "112",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "குமரி டிவி",
@@ -1645,10 +1789,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "104",
+    "id": "113",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "மக்கள்பணி டிவி",
@@ -1661,10 +1805,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "105",
+    "id": "114",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "மரிய அன்னை டிவி",
@@ -1677,10 +1821,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "106",
+    "id": "115",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1693,10 +1837,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "107",
+    "id": "116",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1709,10 +1853,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "108",
+    "id": "117",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1725,10 +1869,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "109",
+    "id": "118",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1741,10 +1885,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "110",
+    "id": "119",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1757,10 +1901,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "111",
+    "id": "120",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ராயல் டிவி (நாகர்கோவில்)",
@@ -1773,10 +1917,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "112",
+    "id": "121",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1789,10 +1933,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "113",
+    "id": "122",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1805,10 +1949,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "114",
+    "id": "123",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தளபதி டிவி",
@@ -1821,10 +1965,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "115",
+    "id": "124",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1837,10 +1981,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "116",
+    "id": "125",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1853,10 +1997,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "117",
+    "id": "126",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1869,10 +2013,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "118",
+    "id": "127",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1885,10 +2029,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "119",
+    "id": "128",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1901,10 +2045,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "120",
+    "id": "129",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1917,10 +2061,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "121",
+    "id": "130",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "AMN டிவி (கரூர்)",
@@ -1933,10 +2077,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "122",
+    "id": "131",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பிகில் டிவி",
@@ -1949,10 +2093,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "123",
+    "id": "132",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1965,10 +2109,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "124",
+    "id": "133",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஜெயம் டிவி HD (கரூர்)",
@@ -1981,10 +2125,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "125",
+    "id": "134",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -1997,10 +2141,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "126",
+    "id": "135",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2013,10 +2157,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "127",
+    "id": "136",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2029,10 +2173,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "128",
+    "id": "137",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2045,10 +2189,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "129",
+    "id": "138",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "வெற்றி டிவி",
@@ -2061,10 +2205,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "130",
+    "id": "139",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2076,11 +2220,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "131",
+    "id": "140",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2092,11 +2236,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "132",
+    "id": "141",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஸ்ரீ விநாயகா ஹாலிவுட்",
@@ -2107,12 +2251,12 @@
     "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/hollywood/playlist.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "133",
+    "id": "142",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஸ்ரீ விநாயகா மூவிஸ்",
@@ -2123,12 +2267,12 @@
     "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/movies/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "134",
+    "id": "143",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஸ்ரீ விநாயகா மியூசிக்",
@@ -2139,12 +2283,12 @@
     "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/music/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "135",
+    "id": "144",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஸ்ரீ விநாயகா டிவி",
@@ -2155,12 +2299,12 @@
     "url": "https://1.proxy.nellaiiptv.com/srivinayagatv/hd/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "136",
+    "id": "145",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2173,10 +2317,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "137",
+    "id": "146",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "VIP டிவி",
@@ -2189,10 +2333,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "138",
+    "id": "147",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆதவன் கலர்ஸ்",
@@ -2205,10 +2349,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "139",
+    "id": "148",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆதவன் கலர்ஸ்",
@@ -2220,11 +2364,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "140",
+    "id": "149",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆதவன் கலர்ஸ்",
@@ -2235,12 +2379,12 @@
     "url": "http://mkpcloud.playit.plus:1024/AadhavanColours/AadhavanColours.stream/playlist.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "http_404",
-    "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 4,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "141",
+    "id": "150",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆதவன் டிவி",
@@ -2252,11 +2396,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "142",
+    "id": "151",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ACP கிளாசிக்",
@@ -2268,11 +2412,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "143",
+    "id": "152",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ACP இசை ஒலி",
@@ -2284,11 +2428,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "144",
+    "id": "153",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ACP டிவி",
@@ -2300,11 +2444,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "145",
+    "id": "154",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2316,11 +2460,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "146",
+    "id": "155",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2333,10 +2477,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "147",
+    "id": "156",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2349,10 +2493,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "148",
+    "id": "157",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஐ டிவி (மதுரை)",
@@ -2365,10 +2509,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "149",
+    "id": "158",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "JC டிவி (மதுரை)",
@@ -2381,10 +2525,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "150",
+    "id": "159",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஜெயாசுப்பு டிவி HD",
@@ -2397,10 +2541,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "151",
+    "id": "160",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "மின்னல் டிவி",
@@ -2413,10 +2557,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "152",
+    "id": "161",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ரைட் டிவி",
@@ -2429,10 +2573,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "153",
+    "id": "162",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "S டிவி (மதுரை)",
@@ -2445,10 +2589,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "154",
+    "id": "163",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2460,11 +2604,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 4,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "155",
+    "id": "164",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2475,12 +2619,12 @@
     "url": "https://3.proxy.nellaiiptv.com/NOTV/SAITVMD/index.m3u8?token=GTR",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "156",
+    "id": "165",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2493,10 +2637,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "157",
+    "id": "166",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தென்றல் டிவி (மதுரை)",
@@ -2509,10 +2653,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "158",
+    "id": "167",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "Udhayam TV Madurai",
+    "group_title": "PLC",
+    "region": "Madurai",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/UdhayamTVMadurai.png",
+    "url": "https://view.rcserver.in/tmp_hls8/udhayamtv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "168",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2523,12 +2683,12 @@
     "url": "https://vaanivisualsin.proxy.nellaiiptv.com/vaanitv/vaanitv/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "159",
+    "id": "169",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "வேழமுகம் டிவி",
@@ -2541,10 +2701,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "160",
+    "id": "170",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2556,11 +2716,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "161",
+    "id": "171",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "நாச்சியா டிவி",
@@ -2572,11 +2732,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_503",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "162",
+    "id": "172",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "மயில் டிவி",
@@ -2588,11 +2748,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_500",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "163",
+    "id": "173",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "NTN டிவி",
@@ -2605,10 +2765,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "164",
+    "id": "174",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2621,10 +2781,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "165",
+    "id": "175",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2637,10 +2797,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "166",
+    "id": "176",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2653,10 +2813,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "167",
+    "id": "177",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2669,10 +2829,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "168",
+    "id": "178",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2685,10 +2845,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "169",
+    "id": "179",
     "state": "Puducherry",
     "language": "Tamil",
     "tvg_name_ta": "ஆப்பிள் டிவி (புதுச்சேரி)",
@@ -2701,10 +2861,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "170",
+    "id": "180",
     "state": "Puducherry",
     "language": "Tamil",
     "tvg_name_ta": "பாகியம் டிவி",
@@ -2717,10 +2877,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "171",
+    "id": "181",
     "state": "Puducherry",
     "language": "Tamil",
     "tvg_name_ta": "S மீடியா (புதுச்சேரி)",
@@ -2733,10 +2893,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "172",
+    "id": "182",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2749,10 +2909,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "173",
+    "id": "183",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2765,10 +2925,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "174",
+    "id": "184",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "லக்கி டிவி (சாயல்குடி)",
@@ -2781,10 +2941,42 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "175",
+    "id": "185",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "நிலா டிவி (ராணிப்பேட்டை)",
+    "name_eng": "Nila TV Ranipet",
+    "group_title": "PLC",
+    "region": "Ranipet",
+    "logo": "https://www.infinitylinks.org/uploads/pixels/px_1784008431_137fbda7e94d.png",
+    "url": "https://live.onecloudlive.in/palaartv/nilatv/index.m3u8?token=github.com/amazeyourself",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "186",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "நிலா டிவி (ராணிப்பேட்டை)",
+    "name_eng": "Nila TV Ranipet",
+    "group_title": "PLC",
+    "region": "Ranipet",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1791256560_WhatsApp%20Image%202026-10-06%20at%208.31.50%20AM.jpeg",
+    "url": "https://live.onecloudlive.in/palaartv/nilatv/index.m3u8?origin=github.com/amazeyourself",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "187",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2797,10 +2989,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "176",
+    "id": "188",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அசோகா டிவி (சேலம்)",
@@ -2813,10 +3005,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "177",
+    "id": "189",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2829,10 +3021,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "178",
+    "id": "190",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2845,10 +3037,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "179",
+    "id": "191",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2859,12 +3051,12 @@
     "url": "https://3.proxy.nellaiiptv.com/NOTV/KAVINTV/index.m3u8?token=GTR",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "180",
+    "id": "192",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "மாருதி டிவி",
@@ -2877,10 +3069,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "181",
+    "id": "193",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பரம்ஸ் டிவி",
@@ -2893,10 +3085,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "182",
+    "id": "194",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2909,10 +3101,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "183",
+    "id": "195",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -2925,10 +3117,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "184",
+    "id": "196",
     "state": "Sri Lanka",
     "language": "Tamil",
     "tvg_name_ta": "இமை டிவி",
@@ -2940,11 +3132,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "185",
+    "id": "197",
     "state": "Sri Lanka",
     "language": "Tamil",
     "tvg_name_ta": "சூரியன் டிவி (கனடா)",
@@ -2956,11 +3148,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "186",
+    "id": "198",
     "state": "Sri Lanka",
     "language": "Tamil",
     "tvg_name_ta": "சூரியன் டிவி சினிமா",
@@ -2972,11 +3164,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "187",
+    "id": "199",
     "state": "Sri Lanka",
     "language": "Tamil",
     "tvg_name_ta": "வானம் டிவி",
@@ -2988,11 +3180,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "188",
+    "id": "200",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3005,10 +3197,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "189",
+    "id": "201",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3020,11 +3212,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "190",
+    "id": "202",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3036,11 +3228,27 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "191",
+    "id": "203",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "Ezra Bible Network",
+    "group_title": "Christian Devotional",
+    "region": "Alangulam;Tenkasi",
+    "logo": "",
+    "url": "https://stream.onecloudlive.in/riotv/riotvmax/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "204",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3052,11 +3260,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "192",
+    "id": "205",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3069,10 +3277,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "193",
+    "id": "206",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "கிங் டிவி (ஆலங்குளம்)",
+    "name_eng": "King TV Alangulam",
+    "group_title": "PLC",
+    "region": "Alangulam;Tenkasi",
+    "logo": "https://sscloud7.in/app/sscloud7/assets/tvchannels/phoenixtv-tvchannelavathar-phoenixtv1721812585.PNG",
+    "url": "https://server.sscloud7.in/kingtv/kingtv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "207",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3085,10 +3309,42 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "194",
+    "id": "208",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "Selva Tamil TV",
+    "group_title": "PLC",
+    "region": "Alangulam;Tenkasi",
+    "logo": "https://play-lh.googleusercontent.com/DzEobB1q02UpgqXpng4DebsPDTQ1bH_jpLfhEr_plkPrDBBPpR5_jvJDq15VAPAanVIwnh5MYLuH8wgc5mUt",
+    "url": "https://stream.sscloud7.in/live/selvatamiltv/index.mpd",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "209",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "Sky Media",
+    "group_title": "PLC",
+    "region": "Alangulam;Tenkasi",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/SkyMedia.png",
+    "url": "http://skymedia.phoenixcreations.online/skymedia/skymedia/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "210",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3101,10 +3357,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "195",
+    "id": "211",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3117,10 +3373,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "196",
+    "id": "212",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3132,11 +3388,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "rtmp_dead",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "197",
+    "id": "213",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3149,10 +3405,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "198",
+    "id": "214",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3165,10 +3421,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "199",
+    "id": "215",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3180,11 +3436,27 @@
     "status": "dead",
     "active": false,
     "dead_reason": "rtmp_dead",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "200",
+    "id": "216",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "Strawberry TV",
+    "group_title": "PLC",
+    "region": "Sambavarvadakarai;Tenkasi",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1756798791_Logo_00341.png",
+    "url": "https://stream.onecloudlive.in/strawberrytvhd/strawberryhd/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "217",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பாரதி திரை உலகம்",
@@ -3197,10 +3469,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "201",
+    "id": "218",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பாரதி டிவி",
@@ -3213,10 +3485,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "202",
+    "id": "219",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3229,10 +3501,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "203",
+    "id": "220",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஜாஷ்வா டிவி",
@@ -3245,26 +3517,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "204",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "பொதிகை தென்றல்",
-    "name_eng": "Pothigai Thendral",
-    "group_title": "PLC",
-    "region": "Sankarankovil;Tenkasi",
-    "logo": "https://livetv.ashokadigital.net/upload/logo/1741353214_IMG-20250307-WA0131.jpg",
-    "url": "https://pothigai.stream.ipcloud.live/pothigai/thendral/index.m3u8",
-    "status": "dead",
-    "active": false,
-    "dead_reason": "http_503",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
-  },
-  {
-    "id": "205",
+    "id": "221",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "லைம் டிவி",
@@ -3276,11 +3532,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "206",
+    "id": "222",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "லக்கி டிவி (தென்காசி)",
@@ -3293,10 +3549,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "207",
+    "id": "223",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3309,10 +3565,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "208",
+    "id": "224",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3325,10 +3581,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "209",
+    "id": "225",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3341,10 +3597,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "210",
+    "id": "226",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "RK டிவி",
@@ -3357,10 +3613,26 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "211",
+    "id": "227",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Sky Media Tenkasi",
+    "name_eng": "Sky Media Tenkasi",
+    "group_title": "Tamil Local TV",
+    "region": "Tenkasi",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-19-2026-09_16_49-AM-1-185x278.png",
+    "url": "https://phoenixcreations.keralive.workers.dev/skymedia/skymedia/skymedia/index.mpd",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "228",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3373,10 +3645,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "212",
+    "id": "229",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சுபாஷ் டிவி",
@@ -3389,10 +3661,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "213",
+    "id": "230",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சுபாஷ் டிவி",
@@ -3405,10 +3677,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "214",
+    "id": "231",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3421,10 +3693,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "215",
+    "id": "232",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "NTC டிவி",
@@ -3436,11 +3708,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "216",
+    "id": "233",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3453,10 +3725,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "217",
+    "id": "234",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆப்பிள் டிவி (தஞ்சை)",
@@ -3469,10 +3741,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "218",
+    "id": "235",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆப்பிள் டிவி (தஞ்சை)",
@@ -3485,10 +3757,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "219",
+    "id": "236",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3501,10 +3773,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "220",
+    "id": "237",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அருண் டிவி (தேனி)",
@@ -3517,42 +3789,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "221",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "டிவி",
-    "name_eng": "Channel Spice",
-    "group_title": "PLC",
-    "region": "Theni",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ChannelSpice.png",
-    "url": "https://stream.onecloudlive.in/spicetv/spicetv/index.m3u8",
-    "status": "dead",
-    "active": false,
-    "dead_reason": "http_403",
-    "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
-  },
-  {
-    "id": "222",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "டிவி",
-    "name_eng": "Channel Spice [MPD]",
-    "group_title": "PLC",
-    "region": "Theni",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ChannelSpice.png",
-    "url": "https://stream.onecloudlive.in/spicetv/spicetv/index.mpd",
-    "status": "dead",
-    "active": false,
-    "dead_reason": "http_403",
-    "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
-  },
-  {
-    "id": "223",
+    "id": "238",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஸ்கை டிவி (சாத்தான்குளம்)",
@@ -3565,10 +3805,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "224",
+    "id": "239",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3581,10 +3821,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "225",
+    "id": "240",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3597,10 +3837,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "226",
+    "id": "241",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "கிங்ஸ் டிவி",
@@ -3613,10 +3853,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "227",
+    "id": "242",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3629,10 +3869,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "228",
+    "id": "243",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சஹாரா டிவி",
@@ -3645,10 +3885,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "229",
+    "id": "244",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தென்றல் டிவி (அம்பை)",
@@ -3660,11 +3900,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "230",
+    "id": "245",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3676,11 +3916,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "231",
+    "id": "246",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3693,10 +3933,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "232",
+    "id": "247",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆப்பிள் டிவி (நெல்லை)",
@@ -3709,10 +3949,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "233",
+    "id": "248",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அருண் டிவி",
@@ -3725,10 +3965,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "234",
+    "id": "249",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3740,27 +3980,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_503",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "235",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "டிவி",
-    "name_eng": "Ayya Vaikuntar TV [1Cloud]",
-    "group_title": "Hindu Devotional",
-    "region": "Tirunelveli",
-    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/AyyaVaikundarTV.png",
-    "url": "https://stream.onecloudlive.in/samuthirapandi/ayyavaikundartv/index.mpd",
-    "status": "dead",
-    "active": false,
-    "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
-  },
-  {
-    "id": "236",
+    "id": "250",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3773,10 +3997,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "237",
+    "id": "251",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "எழில் டிவி",
+    "name_eng": "Ezhil TV",
+    "group_title": "PLC",
+    "region": "Tirunelveli",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1740735792_SAVE_20250228_143607.jpg",
+    "url": "https://rtmp.notvstream.in/ezhiltv/ezhiltv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "252",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "GJV டிவி",
@@ -3789,10 +4029,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "238",
+    "id": "253",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "I டிவி",
@@ -3805,10 +4045,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "239",
+    "id": "254",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3821,10 +4061,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "240",
+    "id": "255",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3836,11 +4076,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "241",
+    "id": "256",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3853,10 +4093,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "242",
+    "id": "257",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "நவீன் டிவி",
@@ -3869,10 +4109,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "243",
+    "id": "258",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3884,11 +4124,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "244",
+    "id": "259",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "PDP டிவி",
@@ -3901,10 +4141,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "245",
+    "id": "260",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ராஜா டிவி (நெல்லை)",
@@ -3917,10 +4157,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "246",
+    "id": "261",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ராயல் டிவி (நெல்லை)",
@@ -3933,10 +4173,42 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "247",
+    "id": "262",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "சக்தி டிவி (நெல்லை)",
+    "name_eng": "Sakthi TV Nellai",
+    "group_title": "PLC",
+    "region": "Tirunelveli",
+    "logo": "https://api.nellaiiptv.com/public/uploads/channel/logos/shakthi_tv_1770713832.webp",
+    "url": "https://stream.onecloudlive.in/sachintv/sakthitv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "263",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "சசி டிவி",
+    "name_eng": "Sasi TV",
+    "group_title": "PLC",
+    "region": "Tirunelveli",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/SasiTV.png",
+    "url": "http://sasitv.phoenixcreations.online/sasitv/sasitv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "264",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஷார்க் டிவி",
@@ -3949,10 +4221,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "248",
+    "id": "265",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3965,10 +4237,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "249",
+    "id": "266",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "SMS டிவி",
@@ -3981,10 +4253,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "250",
+    "id": "267",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -3997,10 +4269,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "251",
+    "id": "268",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4013,10 +4285,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "252",
+    "id": "269",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4028,11 +4300,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "253",
+    "id": "270",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "கண்ணா டிவி (வள்ளியூர்)",
@@ -4044,11 +4316,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "254",
+    "id": "271",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4060,11 +4332,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "255",
+    "id": "272",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ராஜா டிவி (வள்ளியூர்)",
@@ -4076,11 +4348,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "256",
+    "id": "273",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4092,11 +4364,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "257",
+    "id": "274",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4109,10 +4381,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "258",
+    "id": "275",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4125,10 +4397,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "259",
+    "id": "276",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பீனிக்ஸ் டிவி (திருப்பத்தூர்)",
@@ -4141,10 +4413,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "260",
+    "id": "277",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "SS டிவி (திருப்பூர்)",
@@ -4157,10 +4429,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "261",
+    "id": "278",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4173,10 +4445,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "262",
+    "id": "279",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஜெயம் டிவி (போளூர்)",
@@ -4189,10 +4461,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "263",
+    "id": "280",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4205,10 +4477,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "264",
+    "id": "281",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4221,10 +4493,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "265",
+    "id": "282",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "கந்தன் டிவி",
@@ -4237,10 +4509,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "266",
+    "id": "283",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "Top TV Thuraiyur",
+    "group_title": "PLC",
+    "region": "Thuraiyur;Trichy",
+    "logo": "https://i.ibb.co/Y4QfMPr1/logo.png",
+    "url": "https://stream.onecloudlive.in/toptv/toptvhd/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "284",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4253,10 +4541,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "267",
+    "id": "285",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "M டிவி (திருச்சி)",
@@ -4269,10 +4557,42 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "268",
+    "id": "286",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "NTV Trichy",
+    "group_title": "PLC",
+    "region": "Trichy",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1733812543_Ntv-Logo-png.png",
+    "url": "https://notvstream.in/ntv/ntv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "287",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "NTV Trichy [Cloud7]",
+    "group_title": "PLC",
+    "region": "Trichy",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1733812543_Ntv-Logo-png.png",
+    "url": "https://stream.sscloud7.in/live/ntv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "288",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4285,10 +4605,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "269",
+    "id": "289",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அல்டிமேட் டிவி",
@@ -4300,11 +4620,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "270",
+    "id": "290",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "V தமிழ் (திருச்சி)",
@@ -4315,12 +4635,12 @@
     "url": "https://3.proxy.nellaiiptv.com/NOTV/VTV1/index.m3u8?token=GTR",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "271",
+    "id": "291",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "V தமிழ் (திருச்சி)",
@@ -4331,12 +4651,12 @@
     "url": "https://real-vk.proxy.nellaiiptv.com/VTV/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "272",
+    "id": "292",
     "state": "UK",
     "language": "Tamil",
     "tvg_name_ta": "பிரிட்டன் தமிழ் பக்தி",
@@ -4348,11 +4668,27 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "273",
+    "id": "293",
+    "state": "UK",
+    "language": "Tamil",
+    "tvg_name_ta": "தீபம் டிவி",
+    "name_eng": "Deepam TV",
+    "group_title": "PLC",
+    "region": "UK",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1777284451_DEEPAM%20TV%20LOGO%20new%20logo%20copy.png",
+    "url": "http://deepam.7starcloud.com:1935/live/deepamtv/live.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "294",
     "state": "UK",
     "language": "Tamil",
     "tvg_name_ta": "தாய் டிவி",
@@ -4364,11 +4700,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "274",
+    "id": "295",
     "state": "UK",
     "language": "Tamil",
     "tvg_name_ta": "TTN டிவி",
@@ -4380,11 +4716,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "275",
+    "id": "296",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4397,10 +4733,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "276",
+    "id": "297",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஃபெய்த் டிவி",
@@ -4413,10 +4749,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "277",
+    "id": "298",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4429,10 +4765,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "278",
+    "id": "299",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4445,10 +4781,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "279",
+    "id": "300",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4461,10 +4797,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "280",
+    "id": "301",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4477,10 +4813,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "281",
+    "id": "302",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4493,10 +4829,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "282",
+    "id": "303",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஜெயம் டிவி (சிவகாசி)",
@@ -4509,10 +4845,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "283",
+    "id": "304",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "கணேஷ் டிவி",
+    "name_eng": "Ganesh TV",
+    "group_title": "PLC",
+    "region": "Srivilliputhur;Virudhunagar",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1734974165_IMG-20241223-WA0162-removebg-preview.png",
+    "url": "https://hls.thendraltv.in/ganeshtv_ade49abb/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "305",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தமிழ்மகன் டிவி",
@@ -4524,11 +4876,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "284",
+    "id": "306",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4541,10 +4893,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "285",
+    "id": "307",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "A1 மீடியா நியூஸ்",
@@ -4557,10 +4909,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "286",
+    "id": "308",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4573,10 +4925,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "287",
+    "id": "309",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4587,12 +4939,12 @@
     "url": "https://3.proxy.nellaiiptv.com/NOTV/AARTHITV/index.m3u8?token=GTR",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "288",
+    "id": "310",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆத்விக் டிவி",
@@ -4605,10 +4957,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "289",
+    "id": "311",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அபிநயா டிவி",
@@ -4621,10 +4973,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "290",
+    "id": "312",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "அப்நாஸ் டிவி",
+    "name_eng": "Abnaz TV",
+    "group_title": "PLC",
+    "region": "General",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1786000666_WhatsApp%20Image%202026-08-06%20at%2012.21.27%20PM.jpeg",
+    "url": "https://live.toponlinetv.com/abnaztv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "313",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ACN சினிமா",
@@ -4637,10 +5005,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "291",
+    "id": "314",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அதிரலை டிவி",
@@ -4653,10 +5021,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "292",
+    "id": "315",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அகம் டிவி",
@@ -4668,11 +5036,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "293",
+    "id": "316",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அகரம் டிவி",
@@ -4685,10 +5053,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "294",
+    "id": "317",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஆகாசம் டிவி",
@@ -4701,10 +5069,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "295",
+    "id": "318",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4717,10 +5085,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "296",
+    "id": "319",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4732,11 +5100,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "297",
+    "id": "320",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அம்மா சேனல்",
@@ -4749,10 +5117,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "298",
+    "id": "321",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "ANJ டிவி",
+    "name_eng": "ANJ TV",
+    "group_title": "PLC",
+    "region": "General",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1783396931_ANJ%20LOGO%20breakfree%20copy.png",
+    "url": "https://rtmp.notvstream.in/anj/anjtv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "322",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "APS டிவி",
@@ -4765,10 +5149,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "299",
+    "id": "323",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "APS டிவி கோல்ட்",
@@ -4781,10 +5165,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "300",
+    "id": "324",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அரசன் டிவி",
@@ -4797,10 +5181,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "301",
+    "id": "325",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4812,11 +5196,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "302",
+    "id": "326",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "அய்யப்பா டிவி",
@@ -4829,10 +5213,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "303",
+    "id": "327",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பான்யன் டிவி",
@@ -4845,10 +5229,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "304",
+    "id": "328",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பான்யன் டிவி",
@@ -4861,10 +5245,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "305",
+    "id": "329",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பெலன் டிவி",
@@ -4877,10 +5261,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "306",
+    "id": "330",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ப்ளூ மூன் டிவி",
@@ -4893,10 +5277,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "307",
+    "id": "331",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "CC டிவி",
@@ -4909,10 +5293,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "308",
+    "id": "332",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4925,10 +5309,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "309",
+    "id": "333",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சோழா டிவி",
@@ -4941,10 +5325,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "310",
+    "id": "334",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "சிட்டி டிவி",
+    "name_eng": "City TV",
+    "group_title": "PLC",
+    "region": "General",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/CityTV.png",
+    "url": "https://stream.onecloudlive.in/citytv/citytv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "335",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -4957,10 +5357,42 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "311",
+    "id": "336",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "D டிவி",
+    "name_eng": "D TV",
+    "group_title": "PLC",
+    "region": "General",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/DTV2.png",
+    "url": "https://view.rcserver.in/tmp_hls33/dtv/index.m3u8?token=YW1hemV5",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "337",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "D டிவி",
+    "name_eng": "D TV",
+    "group_title": "PLC",
+    "region": "General",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/DTV2.png",
+    "url": "https://view.rcserver.in/tmp_hls33/dtv/index.m3u8?origin=github.com/amazeyourself",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "338",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தெய்வீக ஒளி டிவி",
@@ -4973,10 +5405,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "312",
+    "id": "339",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "தெய்வீகம் டிவி",
+    "name_eng": "Deiveegam TV",
+    "group_title": "Hindu Devotional",
+    "region": "General",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1790782567_Glossy%20Golden%20Tamil%20Temple%20Emblem.png",
+    "url": "https://live3.onecloudlive.in/deiveegam/deiveegamtv/index.m3u8?origin=github.com/amazeyourself",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "340",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டெல்டா டிவி",
@@ -4989,10 +5437,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "313",
+    "id": "341",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தேவா டிவி",
@@ -5005,10 +5453,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "314",
+    "id": "342",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தரணி டிவி",
@@ -5021,10 +5469,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "315",
+    "id": "343",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5037,10 +5485,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "316",
+    "id": "344",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டைமண்ட் மியூசிக்",
@@ -5051,12 +5499,12 @@
     "url": "https://real-vk.proxy.nellaiiptv.com/DIAMONDMUSIC/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "317",
+    "id": "345",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டைமண்ட் டாக்கீஸ்",
@@ -5067,12 +5515,12 @@
     "url": "https://real-vk.proxy.nellaiiptv.com/DIAMONDTALKIES/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "318",
+    "id": "346",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டைமண்ட் டிவி",
@@ -5083,12 +5531,12 @@
     "url": "https://real-vk.proxy.nellaiiptv.com/DIAMONDTV/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "319",
+    "id": "347",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தின தரணி",
@@ -5101,10 +5549,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "320",
+    "id": "348",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "துரேஷ் டிவி",
@@ -5115,12 +5563,12 @@
     "url": "http://real-vk.proxy.nellaiiptv.com/PDPTV/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "321",
+    "id": "349",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5133,10 +5581,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "322",
+    "id": "350",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஐ தமிழ்",
@@ -5147,12 +5595,12 @@
     "url": "https://2.proxy.nellaiiptv.com/EyeMedia/EyeTV/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "323",
+    "id": "351",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஐ தமிழ் காமெடி",
@@ -5163,12 +5611,12 @@
     "url": "https://2.proxy.nellaiiptv.com/EyeMedia/comedy/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "324",
+    "id": "352",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஐ தமிழ் மியூசிக்",
@@ -5179,12 +5627,28 @@
     "url": "https://2.proxy.nellaiiptv.com/EyeMedia/music/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "325",
+    "id": "353",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "பாக்ஸ் டிவி",
+    "name_eng": "Fox TV",
+    "group_title": "Christian Devotional",
+    "region": "General",
+    "logo": "https://play-lh.googleusercontent.com/y08p17uRsZ0hztiU9omcldzXhIFr43PsqKVsb9Q7sW-jeUy58z2d9XQr3WXlOZWjONDxAAYzeVHNs28ZE7pp",
+    "url": "https://stream.onecloudlive.in/foxtv/foxtv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "354",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Galaxy Comedy",
@@ -5196,11 +5660,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "326",
+    "id": "355",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Galaxy Kids",
@@ -5212,11 +5676,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "327",
+    "id": "356",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Galaxy Life",
@@ -5228,11 +5692,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "328",
+    "id": "357",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Galaxy Movie HD",
@@ -5244,11 +5708,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "329",
+    "id": "358",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Galaxy Music HD",
@@ -5260,11 +5724,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "330",
+    "id": "359",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Galaxy TV HD",
@@ -5276,11 +5740,43 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_403",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "331",
+    "id": "360",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "கோ ரிவைவல் டிவி",
+    "name_eng": "Go Revival TV",
+    "group_title": "Christian Devotional",
+    "region": "General",
+    "logo": "https://i.imgur.com/h9hsOt0.jpg",
+    "url": "https://ktismaservers.in:3870/live/gorevivaltvlive.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "361",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "குரு-தேவன் டிவி",
+    "name_eng": "Gurudevan TV",
+    "group_title": "PLC",
+    "region": "General",
+    "logo": "https://api.nellaiiptv.com/public/uploads/channel/logos/1785339177.webp",
+    "url": "https://deva.nellaiiptv.com/Gurudevan/tv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "362",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ICM டிவி",
@@ -5293,10 +5789,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "332",
+    "id": "363",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "இதயம் கிட்ஸ்",
@@ -5309,10 +5805,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "333",
+    "id": "364",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "இதயம் டிவி",
@@ -5325,10 +5821,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "334",
+    "id": "365",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "இதயம் டிவி",
@@ -5341,10 +5837,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "335",
+    "id": "366",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "இசை சாரல்",
@@ -5355,12 +5851,28 @@
     "url": "https://srnet-bmlive-net.proxy.nellaiiptv.com/isaisaral/mystream/playlist.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "336",
+    "id": "367",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "JC TV",
+    "group_title": "Christian Devotional",
+    "region": "General",
+    "logo": "https://i.ibb.co/tTrmrf8T/JCTV.png",
+    "url": "https://ipcloud.live/novamani/jctv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "368",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஜெட் டிவி",
@@ -5373,10 +5885,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "337",
+    "id": "369",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5389,10 +5901,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "338",
+    "id": "370",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஜோவ் டிவி",
@@ -5404,11 +5916,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "339",
+    "id": "371",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "காளி டிவி",
@@ -5421,10 +5933,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "340",
+    "id": "372",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "கனிஷ்க் டிவி",
@@ -5437,26 +5949,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "341",
-    "state": "Tamil Nadu",
-    "language": "Tamil",
-    "tvg_name_ta": "கதிர் டிவி",
-    "name_eng": "Kathir TV",
-    "group_title": "PLC",
-    "region": "General",
-    "logo": "https://livetv.ashokadigital.net/upload/logo/1776329455_KATHIR%20TV.png",
-    "url": "https://stream.ipcloud.live/kathirtvhd/livestream/index.m3u8",
-    "status": "dead",
-    "active": false,
-    "dead_reason": "http_503",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
-  },
-  {
-    "id": "342",
+    "id": "373",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5469,10 +5965,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "343",
+    "id": "374",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "கிருபை டிவி",
@@ -5485,10 +5981,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "344",
+    "id": "375",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5501,10 +5997,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "345",
+    "id": "376",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "KRN டிவி",
@@ -5516,11 +6012,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_503",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "346",
+    "id": "377",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "KRN டிவி",
@@ -5533,10 +6029,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "347",
+    "id": "378",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Madhimugam TV",
@@ -5548,11 +6044,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "variant_failed",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "348",
+    "id": "379",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "மகளிர் டிவி",
@@ -5564,11 +6060,43 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_503",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "349",
+    "id": "380",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "மனிஷா டிவி",
+    "name_eng": "Manisha TV",
+    "group_title": "PLC",
+    "region": "General",
+    "logo": "https://i.ibb.co/5Xk8YC8k/1000137316.webp",
+    "url": "https://stream.sscloud7.in/live/maishatv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "381",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "மதன் டிவி",
+    "name_eng": "Mathan TV",
+    "group_title": "PLC",
+    "region": "General",
+    "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/MathanTV.png",
+    "url": "https://ipcloud.live/mathantv/mathantv/index.mpd",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "382",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5581,10 +6109,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "350",
+    "id": "383",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5597,10 +6125,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "351",
+    "id": "384",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5613,10 +6141,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "352",
+    "id": "385",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "நியூஸ் 80 தமிழ்",
@@ -5627,12 +6155,12 @@
     "url": "https://3.proxy.nellaiiptv.com/NOTV/NEWS80/index.m3u8?token=GTR",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "353",
+    "id": "386",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "நிலா டிவி",
@@ -5645,10 +6173,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "354",
+    "id": "387",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5661,10 +6189,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "355",
+    "id": "388",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "NRJ டிவி",
@@ -5675,12 +6203,12 @@
     "url": "https://3.proxy.nellaiiptv.com/DINESH/NRJTV/index.m3u8?token=YAAL",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "356",
+    "id": "389",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பரம்ஸ் டிவி",
@@ -5693,10 +6221,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "357",
+    "id": "390",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5709,10 +6237,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "358",
+    "id": "391",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5724,11 +6252,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "359",
+    "id": "392",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5740,11 +6268,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "360",
+    "id": "393",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5757,10 +6285,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "361",
+    "id": "394",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "PJ டிவி",
@@ -5771,12 +6299,12 @@
     "url": "https://3.proxy.nellaiiptv.com/DINESH/PJTV/index.m3u8?token=YAAL",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "362",
+    "id": "395",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "PN டிவி",
@@ -5789,10 +6317,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "363",
+    "id": "396",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5805,10 +6333,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "364",
+    "id": "397",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பொதிகை பிரைம்",
@@ -5819,12 +6347,12 @@
     "url": "https://srvvii.proxy.nellaiiptv.com/live/podhigai-primetv/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "365",
+    "id": "398",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5837,10 +6365,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "366",
+    "id": "399",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "பிரைம் மியூசிக்",
@@ -5852,11 +6380,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_400",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "367",
+    "id": "400",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "புகழ் டிவி",
@@ -5869,10 +6397,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "368",
+    "id": "401",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "புனிதன் டிவி",
@@ -5885,10 +6413,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "369",
+    "id": "402",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -5901,10 +6429,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "370",
+    "id": "403",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "R டிவி",
@@ -5915,12 +6443,12 @@
     "url": "https://ipcloud.live/rtv/rtvstream/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "http_403",
-    "consecutive_fails": 5,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "http_503",
+    "consecutive_fails": 6,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "371",
+    "id": "404",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Raj Digital Plus",
@@ -5933,10 +6461,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "372",
+    "id": "405",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Raj Musix",
@@ -5949,10 +6477,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "373",
+    "id": "406",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Raj TV",
@@ -5965,10 +6493,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "374",
+    "id": "407",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "டிவி",
+    "name_eng": "RJ Tamil",
+    "group_title": "PLC",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-10_25_51-PM-1-185x278.png",
+    "url": "https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "408",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Roja Movies",
@@ -5980,11 +6524,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "segment_fetch_failed",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "375",
+    "id": "409",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "Roja TV",
@@ -5996,11 +6540,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "segment_fetch_failed",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "376",
+    "id": "410",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6013,10 +6557,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "377",
+    "id": "411",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "RS டிவி",
@@ -6029,10 +6573,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "378",
+    "id": "412",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6045,10 +6589,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "379",
+    "id": "413",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "S மதன் டிவி",
@@ -6060,11 +6604,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "380",
+    "id": "414",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "S மதன் டிவி",
@@ -6076,11 +6620,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "381",
+    "id": "415",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சக்தி டிவி (VK Digital)",
@@ -6091,12 +6635,12 @@
     "url": "https://real-vk.proxy.nellaiiptv.com/SAKTHITV/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "382",
+    "id": "416",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சாரா டிவி",
@@ -6107,12 +6651,28 @@
     "url": "https://sarah-7starcloud-com.proxy.nellaiiptv.com/live/sarahtv/live.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "383",
+    "id": "417",
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Sasi TV",
+    "name_eng": "Sasi TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-13-2025-09_01_12-AM-1-185x278.png",
+    "url": "https://phoenixcreations.keralive.workers.dev/sasitv/sasitv/sasitv/index.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "418",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "SGB டிவி",
@@ -6125,10 +6685,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "384",
+    "id": "419",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஷால்வின் டிவி",
@@ -6141,10 +6701,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "385",
+    "id": "420",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6157,10 +6717,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "386",
+    "id": "421",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6172,11 +6732,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "387",
+    "id": "422",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சித்தர் இசை",
@@ -6187,12 +6747,12 @@
     "url": "https://3.proxy.nellaiiptv.com/DINESH/PT/index.m3u8?token=YAAL",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "388",
+    "id": "423",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "சித்தர் டிவி",
@@ -6203,12 +6763,12 @@
     "url": "https://3.proxy.nellaiiptv.com/DINESH/PT2/index.m3u8?token=YAAL",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "389",
+    "id": "424",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6221,10 +6781,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "390",
+    "id": "425",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "SNR டிவி",
@@ -6235,12 +6795,12 @@
     "url": "https://3.proxy.nellaiiptv.com/NOTV/ASOSACHENNAI/index.m3u8?token=GTR",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "391",
+    "id": "426",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "SR மியூசிக்ஸ்",
@@ -6251,12 +6811,12 @@
     "url": "https://srnet-bmlive-net.proxy.nellaiiptv.com/srmusic/myStream/playlist.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "392",
+    "id": "427",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6269,10 +6829,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "393",
+    "id": "428",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "ஸ்ரீ வராஹி டிவி",
@@ -6283,12 +6843,12 @@
     "url": "https://real-vk.proxy.nellaiiptv.com/SRIVARAHITV/index.m3u8",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "394",
+    "id": "429",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "SS டிவி",
@@ -6301,10 +6861,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "395",
+    "id": "430",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6317,10 +6877,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "396",
+    "id": "431",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6333,10 +6893,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "397",
+    "id": "432",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "SV சேனல்",
@@ -6349,10 +6909,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "398",
+    "id": "433",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6365,10 +6925,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "399",
+    "id": "434",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தமிழ் கிறிஸ்டியன் டிவி",
@@ -6381,10 +6941,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "400",
+    "id": "435",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "தமிழ் வியூ டெலீவிஸின்",
@@ -6396,11 +6956,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "connection_error",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "401",
+    "id": "436",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6413,10 +6973,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "402",
+    "id": "437",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "TBC டிவி",
@@ -6429,10 +6989,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "403",
+    "id": "438",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "TBC டிவி",
@@ -6445,10 +7005,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "404",
+    "id": "439",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6460,11 +7020,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_503",
-    "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 4,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "405",
+    "id": "440",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "UCN டிவி",
@@ -6477,10 +7037,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "406",
+    "id": "441",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
@@ -6493,10 +7053,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "407",
+    "id": "442",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "V பக்தி",
@@ -6509,10 +7069,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "408",
+    "id": "443",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "V மியூசிக்",
@@ -6525,10 +7085,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "409",
+    "id": "444",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "V மியூசிக்",
@@ -6541,10 +7101,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "410",
+    "id": "445",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "V Tamil HD",
@@ -6557,10 +7117,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "411",
+    "id": "446",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "V தமிழ்",
@@ -6573,10 +7133,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "412",
+    "id": "447",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "V தமிழ்",
@@ -6589,10 +7149,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "413",
+    "id": "448",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "வாகை டிவி",
@@ -6605,10 +7165,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "414",
+    "id": "449",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "வேல் டிவி",
@@ -6621,10 +7181,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "415",
+    "id": "450",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "WOW Kidz Tamil",
@@ -6636,11 +7196,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "variant_failed",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "416",
+    "id": "451",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "எஸுயா டிவி",
@@ -6653,10 +7213,10 @@
     "active": false,
     "dead_reason": "dns_not_found",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "417",
+    "id": "452",
     "state": "Tamil Nadu",
     "language": "Tamil",
     "tvg_name_ta": "யுகம் டிவி",
@@ -6667,12 +7227,12 @@
     "url": "https://3.proxy.nellaiiptv.com/DINESH/YUGAM/index.m3u8?token=YAAL",
     "status": "dead",
     "active": false,
-    "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "dead_reason": "connection_error",
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "418",
+    "id": "453",
     "state": "Kerala",
     "language": "Malayalam",
     "tvg_name_ta": "Kannur Vision",
@@ -6685,10 +7245,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "419",
+    "id": "454",
     "state": "Kerala",
     "language": "Malayalam",
     "tvg_name_ta": "Starnet Vadakkancherry",
@@ -6701,10 +7261,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "420",
+    "id": "455",
     "state": "Kerala",
     "language": "Malayalam",
     "tvg_name_ta": "VCV",
@@ -6717,10 +7277,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "421",
+    "id": "456",
     "state": "Kerala",
     "language": "Malayalam",
     "tvg_name_ta": "ஆப்பிள் டிவி (கேரளம்)",
@@ -6733,10 +7293,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "422",
+    "id": "457",
     "state": "Kerala",
     "language": "Malayalam",
     "tvg_name_ta": "ஆப்பிள் டிவி (கேரளம்)",
@@ -6749,10 +7309,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "423",
+    "id": "458",
     "state": "Kerala",
     "language": "Malayalam",
     "tvg_name_ta": "കേരളം GTPL",
@@ -6765,10 +7325,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "424",
+    "id": "459",
     "state": "Kerala",
     "language": "Malayalam",
     "tvg_name_ta": "Koickal News",
@@ -6781,10 +7341,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "425",
+    "id": "460",
     "state": "Kerala",
     "language": "Malayalam",
     "tvg_name_ta": "KC വിഷൻ",
@@ -6797,10 +7357,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "426",
+    "id": "461",
     "state": "Kerala",
     "language": "Malayalam",
     "tvg_name_ta": "N Vision",
@@ -6813,10 +7373,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "427",
+    "id": "462",
     "state": "Kerala",
     "language": "Malayalam",
     "tvg_name_ta": "N Vision ,Music",
@@ -6829,10 +7389,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "428",
+    "id": "463",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಸಲಾಂ ಬೆಂಗಳೂರು",
@@ -6844,11 +7404,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "429",
+    "id": "464",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ACN ಗೋಲ್ಡ್",
@@ -6861,10 +7421,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "430",
+    "id": "465",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಆಕಾಶ್ KSCOA",
@@ -6877,10 +7437,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "431",
+    "id": "466",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಅಕ್ಷಯ ಟಿವಿ",
@@ -6893,10 +7453,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "432",
+    "id": "467",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಅಮೋಘ ಕರ್ನಾಟಕ",
@@ -6909,26 +7469,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "433",
-    "state": "Karnataka",
-    "language": "Kannada",
-    "tvg_name_ta": "ಭಕ್ತಿ ಸಿರಿ",
-    "name_eng": "Bhakthi Siri",
-    "group_title": "Devotional",
-    "region": "Karnataka",
-    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/bhakhtisiri.png",
-    "url": "https://server.thelegitpro.in/bhakthisiri/bhakthisiri/index.m3u8",
-    "status": "dead",
-    "active": false,
-    "dead_reason": "no_media_segments",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
-  },
-  {
-    "id": "434",
+    "id": "468",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "சிட்டி சேனல்",
@@ -6941,10 +7485,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "435",
+    "id": "469",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಗುಬ್ಬಿ TV ಕನ್ನಡ",
@@ -6957,10 +7501,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "436",
+    "id": "470",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಜನತಾ TV ಕನ್ನಡ",
@@ -6973,10 +7517,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "437",
+    "id": "471",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಕದಂಬ ಟಿವಿ",
@@ -6989,10 +7533,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "438",
+    "id": "472",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಕಲ್ಕಿ ಚಾನೆಲ್",
@@ -7005,10 +7549,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "439",
+    "id": "473",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಕರ್ನಾಟಕ ನ್ಯೂಸ್ ಬೀಟ್",
@@ -7020,11 +7564,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "440",
+    "id": "474",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಕ್ರಾಂತಿ ಸಮಾಚಾರ ಟಿವಿ",
@@ -7037,10 +7581,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "441",
+    "id": "475",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಕೂಟದ್ರಿ TV",
@@ -7052,11 +7596,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "442",
+    "id": "476",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಮ್ಯೂಸಿಕ್ ಬೀಟ್ಸ್ ಕನ್ನಡ",
@@ -7069,10 +7613,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "443",
+    "id": "477",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ನಮ್ಮ ಮೀಡಿಯಾ",
@@ -7085,10 +7629,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "444",
+    "id": "478",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ರಾಜಯೋಗ TV ಕನ್ನಡ",
@@ -7100,11 +7644,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "timeout",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "445",
+    "id": "479",
     "state": "Karnataka",
     "language": "Kannada",
     "tvg_name_ta": "ಸ್ವಸ್ತಿಕ್",
@@ -7117,10 +7661,26 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "446",
+    "id": "480",
+    "state": "USA",
+    "language": "Kannada",
+    "tvg_name_ta": "ಸಿಬಿಎಸ್ ನ್ಯೂಸ್ ಗಂಗಾವತಿ",
+    "name_eng": "CBS News Gangavathi",
+    "group_title": "PLC",
+    "region": "USA",
+    "logo": "",
+    "url": "https://vvsolutions-server14.in/cbsnews_12/video.m3u8",
+    "status": "dead",
+    "active": false,
+    "dead_reason": "http_404",
+    "consecutive_fails": 3,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
+  },
+  {
+    "id": "481",
     "state": "Maharashtra",
     "language": "Hindi",
     "tvg_name_ta": "KMM",
@@ -7133,10 +7693,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "447",
+    "id": "482",
     "state": "Maharashtra",
     "language": "Hindi",
     "tvg_name_ta": "ಸಿರಿ",
@@ -7149,10 +7709,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "448",
+    "id": "483",
     "state": "International",
     "language": "English",
     "tvg_name_ta": "D TV",
@@ -7164,11 +7724,11 @@
     "status": "dead",
     "active": false,
     "dead_reason": "http_503",
-    "consecutive_fails": 4,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "consecutive_fails": 5,
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "449",
+    "id": "484",
     "state": "International",
     "language": "English",
     "tvg_name_ta": "DCN 24",
@@ -7181,10 +7741,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "450",
+    "id": "485",
     "state": "International",
     "language": "English",
     "tvg_name_ta": "Eagle One News",
@@ -7197,10 +7757,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "451",
+    "id": "486",
     "state": "International",
     "language": "English",
     "tvg_name_ta": "Metro Channel",
@@ -7213,10 +7773,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "452",
+    "id": "487",
     "state": "International",
     "language": "English",
     "tvg_name_ta": "Nam City",
@@ -7229,10 +7789,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "453",
+    "id": "488",
     "state": "International",
     "language": "English",
     "tvg_name_ta": "RR TV",
@@ -7245,10 +7805,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "454",
+    "id": "489",
     "state": "International",
     "language": "English",
     "tvg_name_ta": "Sity TV",
@@ -7261,10 +7821,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "455",
+    "id": "490",
     "state": "International",
     "language": "English",
     "tvg_name_ta": "SNE Channel",
@@ -7277,26 +7837,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "456",
-    "state": "International",
-    "language": "English",
-    "tvg_name_ta": "TNSE",
-    "name_eng": "TNSE",
-    "group_title": "International",
-    "region": "International",
-    "logo": "https://bx-tv.com/wp-content/uploads/2022/09/TNSE.jpg",
-    "url": "https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8",
-    "status": "dead",
-    "active": false,
-    "dead_reason": "http_404",
-    "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
-  },
-  {
-    "id": "457",
+    "id": "491",
     "state": "International",
     "language": "English",
     "tvg_name_ta": "V9 News",
@@ -7309,10 +7853,10 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   },
   {
-    "id": "458",
+    "id": "492",
     "state": "International",
     "language": "English",
     "tvg_name_ta": "Vision Media",
@@ -7325,6 +7869,6 @@
     "active": false,
     "dead_reason": "http_404",
     "consecutive_fails": 3,
-    "checked_at_ist": "2026-12-19 10:04:49 PM IST"
+    "checked_at_ist": "2026-12-20 02:27:06 AM IST"
   }
 ]
