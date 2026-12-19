@@ -12,28 +12,68 @@ OUTPUT_MERGED = Path("channels_raw.json")
 OUTPUT_DUPLICATES = Path("duplicates.json")
 OUTPUT_BY_LANG_DIR = Path("by_language")
 
-
-# மாவட்டம் இல்லாத பொதுச் சேனல்களுக்கான பெயர் ("General" அல்லது "பொது")
 GENERAL_REGION_LABEL = "General"
-
-# True என்றால் ஒரே பெயரில் வரும் வெவ்வேறு லிங்குகளையும் டூப்ளிகேட்டாகப் பிரிக்கும்
 MERGE_SAME_NAME_DIFFERENT_URL = False
-
-# ஒரு ரன்னில் அதிகபட்சம் எத்தனை புதிய ஊர்களை ஆன்லைனில் தேடுவது (GitHub timeout தவிர்க்க)
 MAX_ONLINE_LOOKUPS = 60
-
 TRACKING_PARAMS = {"origin", "ref", "utm_source", "utm_medium"}
 
 # ---------------------------------------------------------
-# 1. மொழி -> இயல்புநிலை மாநிலம் (Default State)
+# 1. வெளிநாடுகள் (International Tab-க்காக முதலில் சோதிக்கப்படும்)
+# ---------------------------------------------------------
+INTERNATIONAL_KEYWORDS = {
+    "Sri Lanka": [
+        "sri lanka", "srilanka", "lanka", "eelam", "jaffna", "colombo", "trincomalee", "batticaloa",
+        "kandy", "vavuniya", "mannar", "kilinochchi", "யாழ்ப்பாணம்", "கொழும்பு", "இலங்கை", "ஈழம்",
+        "shakthi tv", "dan tv", "ibc tamil", "vasantham tv", "capital tv", "nethra tv", "sooriyan",
+        "rupavahini", "sirasa", "derana", "hiru tv", "swarnavahini", "itn sri lanka", "tbc london",
+        "varnam tv", "yarl", "lankasri",
+    ],
+    "Malaysia": [
+        "malaysia", "kuala lumpur", "penang", "johor", "selangor", "மலேசியா",
+        "astro vaanavil", "astro vinmeen", "astro vellithirai", "astro ulagam", "rtm tv2", "bernama",
+    ],
+    "Singapore": [
+        "singapore", "சிங்கப்பூர்", "mediacorp", "vasantham sg", "channel newsasia", "cna",
+    ],
+    "UK": [
+        "united kingdom", "london", "british", "லண்டன்", "bbc news", "bbc world", "sky news",
+        "itv", "deepam tv", "athavan tv", "ttn", "ibc uk", "uk tamil", "britain",
+    ],
+    "USA": [
+        "united states", "usa", "america", "new york", "california", "cnn", "fox news",
+        "nbc news", "abc news", "cbs news", "bloomberg", "cnbc", "espn", "hbo", "nasa tv",
+    ],
+    "Canada": [
+        "canada", "toronto", "montreal", "கனடா", "tamil vision", "tvi", "atn", "ctv news",
+    ],
+    "Europe": [
+        "europe", "france", "paris", "germany", "berlin", "switzerland", "swiss", "italy", "spain",
+        "france 24", "dw news", "euronews", "euro tamil", "gtv", "rtn",
+    ],
+    "Middle East": [
+        "uae", "dubai", "abu dhabi", "qatar", "saudi", "oman", "kuwait", "bahrain", "middle east",
+        "arabic", "al jazeera", "mbc", "dubai tv", "துபாய்",
+    ],
+    "Australia": [
+        "australia", "sydney", "melbourne", "ஆஸ்திரேலியா", "abc australia", "sbs",
+    ],
+}
+
+# ---------------------------------------------------------
+# 2. மொழி -> இயல்புநிலை மாநிலம் & மாநிலம் -> மொழி
 # ---------------------------------------------------------
 LANG_DEFAULT_STATE = {
     "Tamil": "Tamil Nadu",
+    "Telugu": "Andhra Pradesh",
     "Malayalam": "Kerala",
     "Kannada": "Karnataka",
-    "Telugu": "Andhra Pradesh",
     "Hindi": "India",
+    "Marathi": "Maharashtra",
+    "Bengali": "West Bengal",
+    "Gujarati": "Gujarat",
+    "Punjabi": "Punjab",
     "English": "International",
+    "International": "International",
 }
 
 STATE_DEFAULT_LANG = {
@@ -44,20 +84,28 @@ STATE_DEFAULT_LANG = {
     "karnataka": ("Karnataka", "Kannada"),
     "andhra pradesh": ("Andhra Pradesh", "Telugu"),
     "telangana": ("Telangana", "Telugu"),
-    "delhi": ("India", "Hindi"),
-    "uttar pradesh": ("India", "Hindi"),
-    "madhya pradesh": ("India", "Hindi"),
-    "rajasthan": ("India", "Hindi"),
-    "bihar": ("India", "Hindi"),
-    "haryana": ("India", "Hindi"),
-    "maharashtra": ("India", "Hindi"),
+    "maharashtra": ("Maharashtra", "Hindi"),
+    "delhi": ("Delhi", "Hindi"),
+    "uttar pradesh": ("Uttar Pradesh", "Hindi"),
+    "madhya pradesh": ("Madhya Pradesh", "Hindi"),
+    "rajasthan": ("Rajasthan", "Hindi"),
+    "bihar": ("Bihar", "Hindi"),
+    "haryana": ("Haryana", "Hindi"),
+    "gujarat": ("Gujarat", "Hindi"),
+    "punjab": ("Punjab", "Hindi"),
+    "west bengal": ("West Bengal", "Hindi"),
+    "odisha": ("Odisha", "Hindi"),
+    "assam": ("Assam", "Hindi"),
+    "jharkhand": ("Jharkhand", "Hindi"),
+    "chhattisgarh": ("Chhattisgarh", "Hindi"),
+    "goa": ("Goa", "Hindi"),
 }
 
 # ---------------------------------------------------------
-# 2. மாவட்டம் -> (மாநிலம், மொழி)
+# 3. மாவட்டம் -> (மாநிலம், மொழி)
 # ---------------------------------------------------------
 DISTRICT_INFO = {
-    # Tamil Nadu (38 Districts + Puducherry)
+    # Tamil Nadu & Puducherry
     "Chennai": ("Tamil Nadu", "Tamil"), "Chengalpattu": ("Tamil Nadu", "Tamil"),
     "Kanchipuram": ("Tamil Nadu", "Tamil"), "Tiruvallur": ("Tamil Nadu", "Tamil"),
     "Vellore": ("Tamil Nadu", "Tamil"), "Ranipet": ("Tamil Nadu", "Tamil"),
@@ -88,7 +136,7 @@ DISTRICT_INFO = {
     "Kozhikode": ("Kerala", "Malayalam"), "Wayanad": ("Kerala", "Malayalam"),
     "Kannur": ("Kerala", "Malayalam"), "Kasaragod": ("Kerala", "Malayalam"),
 
-    # Karnataka
+    # Karnataka (All 31 Districts)
     "Bengaluru": ("Karnataka", "Kannada"), "Mysuru": ("Karnataka", "Kannada"),
     "Dakshina Kannada": ("Karnataka", "Kannada"), "Udupi": ("Karnataka", "Kannada"),
     "Dharwad": ("Karnataka", "Kannada"), "Belagavi": ("Karnataka", "Kannada"),
@@ -102,11 +150,17 @@ DISTRICT_INFO = {
     "Chitradurga": ("Karnataka", "Kannada"), "Gadag": ("Karnataka", "Kannada"),
     "Haveri": ("Karnataka", "Kannada"), "Koppal": ("Karnataka", "Kannada"),
     "Uttara Kannada": ("Karnataka", "Kannada"), "Yadgir": ("Karnataka", "Kannada"),
+    "Chamarajanagar": ("Karnataka", "Kannada"), "Chikkaballapur": ("Karnataka", "Kannada"),
+    "Ramanagara": ("Karnataka", "Kannada"), "Vijayanagara": ("Karnataka", "Kannada"),
 
     # Andhra Pradesh & Telangana
     "Hyderabad": ("Telangana", "Telugu"), "Warangal": ("Telangana", "Telugu"),
     "Karimnagar": ("Telangana", "Telugu"), "Nizamabad": ("Telangana", "Telugu"),
     "Khammam": ("Telangana", "Telugu"), "Nalgonda": ("Telangana", "Telugu"),
+    "Adilabad": ("Telangana", "Telugu"), "Mahabubnagar": ("Telangana", "Telugu"),
+    "Medak": ("Telangana", "Telugu"), "Rangareddy": ("Telangana", "Telugu"),
+    "Sangareddy": ("Telangana", "Telugu"), "Siddipet": ("Telangana", "Telugu"),
+    "Suryapet": ("Telangana", "Telugu"), "Hanamkonda": ("Telangana", "Telugu"),
     "Visakhapatnam": ("Andhra Pradesh", "Telugu"), "NTR": ("Andhra Pradesh", "Telugu"),
     "Guntur": ("Andhra Pradesh", "Telugu"), "Tirupati": ("Andhra Pradesh", "Telugu"),
     "Nellore": ("Andhra Pradesh", "Telugu"), "Kurnool": ("Andhra Pradesh", "Telugu"),
@@ -116,12 +170,23 @@ DISTRICT_INFO = {
     "Prakasam": ("Andhra Pradesh", "Telugu"), "Eluru": ("Andhra Pradesh", "Telugu"),
     "Srikakulam": ("Andhra Pradesh", "Telugu"), "Vizianagaram": ("Andhra Pradesh", "Telugu"),
     "Krishna": ("Andhra Pradesh", "Telugu"), "Palnadu": ("Andhra Pradesh", "Telugu"),
+    "Bapatla": ("Andhra Pradesh", "Telugu"), "Nandyal": ("Andhra Pradesh", "Telugu"),
+    "Annamayya": ("Andhra Pradesh", "Telugu"), "Konaseema": ("Andhra Pradesh", "Telugu"),
+
+    # Other Major Indian Cities/Districts
+    "Mumbai": ("Maharashtra", "Hindi"), "Thane": ("Maharashtra", "Hindi"),
+    "Pune": ("Maharashtra", "Hindi"), "Nagpur": ("Maharashtra", "Hindi"),
+    "Nashik": ("Maharashtra", "Hindi"), "New Delhi": ("Delhi", "Hindi"),
+    "Noida": ("Uttar Pradesh", "Hindi"), "Lucknow": ("Uttar Pradesh", "Hindi"),
+    "Varanasi": ("Uttar Pradesh", "Hindi"), "Jaipur": ("Rajasthan", "Hindi"),
+    "Ahmedabad": ("Gujarat", "Hindi"), "Surat": ("Gujarat", "Hindi"),
+    "Kolkata": ("West Bengal", "Hindi"), "Patna": ("Bihar", "Hindi"),
+    "Bhopal": ("Madhya Pradesh", "Hindi"), "Indore": ("Madhya Pradesh", "Hindi"),
+    "Chandigarh": ("Punjab", "Hindi"), "Amritsar": ("Punjab", "Hindi"),
 }
 
-# ---------------------------------------------------------
-# 3. மாவட்ட மாற்றுப் பெயர்கள் (ஆங்கிலம் + தமிழ்)
-# ---------------------------------------------------------
 DISTRICT_ALIASES = {
+    # Tamil Nadu
     "chennai": "Chennai", "சென்னை": "Chennai", "madras": "Chennai",
     "chengalpattu": "Chengalpattu", "செங்கல்பட்டு": "Chengalpattu",
     "kanchipuram": "Kanchipuram", "kancheepuram": "Kanchipuram", "காஞ்சிபுரம்": "Kanchipuram",
@@ -164,42 +229,56 @@ DISTRICT_ALIASES = {
     "karaikal": "Karaikal", "காரைக்கால்": "Karaikal",
 
     # Kerala
-    "thiruvananthapuram": "Thiruvananthapuram", "trivandrum": "Thiruvananthapuram",
-    "kollam": "Kollam", "pathanamthitta": "Pathanamthitta",
+    "thiruvananthapuram": "Thiruvananthapuram", "trivandrum": "Thiruvananthapuram", "திருவனந்தபுரம்": "Thiruvananthapuram",
+    "kollam": "Kollam", "கொல்லம்": "Kollam", "pathanamthitta": "Pathanamthitta",
     "alappuzha": "Alappuzha", "alleppey": "Alappuzha",
-    "kottayam": "Kottayam", "idukki": "Idukki",
-    "ernakulam": "Ernakulam", "thrissur": "Thrissur", "trichur": "Thrissur",
-    "palakkad": "Palakkad", "malappuram": "Malappuram",
-    "kozhikode": "Kozhikode", "calicut": "Kozhikode",
-    "wayanad": "Wayanad", "kannur": "Kannur", "kasaragod": "Kasaragod",
+    "kottayam": "Kottayam", "கோட்டயம்": "Kottayam", "idukki": "Idukki", "இடுக்கி": "Idukki",
+    "ernakulam": "Ernakulam", "எர்ணாகுளம்": "Ernakulam",
+    "thrissur": "Thrissur", "trichur": "Thrissur", "திருச்சூர்": "Thrissur",
+    "palakkad": "Palakkad", "பாலக்காடு": "Palakkad", "malappuram": "Malappuram", "மலப்புரம்": "Malappuram",
+    "kozhikode": "Kozhikode", "calicut": "Kozhikode", "கோழிக்கோடு": "Kozhikode",
+    "wayanad": "Wayanad", "வயநாடு": "Wayanad", "kannur": "Kannur", "கண்ணூர்": "Kannur", "kasaragod": "Kasaragod",
 
     # Karnataka
-    "bengaluru": "Bengaluru", "bangalore": "Bengaluru", "bengaluru urban": "Bengaluru", "bengaluru rural": "Bengaluru",
-    "mysuru": "Mysuru", "mysore": "Mysuru",
-    "dakshina kannada": "Dakshina Kannada", "udupi": "Udupi",
+    "bengaluru": "Bengaluru", "bangalore": "Bengaluru", "பெங்களூரு": "Bengaluru", "பெங்களூர்": "Bengaluru",
+    "mysuru": "Mysuru", "mysore": "Mysuru", "மைசூர்": "Mysuru",
+    "dakshina kannada": "Dakshina Kannada", "udupi": "Udupi", "உடுப்பி": "Udupi",
     "dharwad": "Dharwad", "belagavi": "Belagavi", "belgaum": "Belagavi",
     "kalaburagi": "Kalaburagi", "gulbarga": "Kalaburagi",
     "shivamogga": "Shivamogga", "shimoga": "Shivamogga",
     "tumakuru": "Tumakuru", "tumkur": "Tumakuru",
     "davanagere": "Davanagere", "ballari": "Ballari", "bellary": "Ballari",
     "mandya": "Mandya", "hassan": "Hassan", "kodagu": "Kodagu", "coorg": "Kodagu",
-    "chikkamagaluru": "Chikkamagaluru", "kolar": "Kolar",
+    "chikkamagaluru": "Chikkamagaluru", "kolar": "Kolar", "கோலார்": "Kolar",
     "vijayapura": "Vijayapura", "bijapur": "Vijayapura", "raichur": "Raichur",
+    "koppal": "Koppal", "bidar": "Bidar", "bagalkote": "Bagalkote", "bagalkot": "Bagalkote",
+    "chitradurga": "Chitradurga", "gadag": "Gadag", "haveri": "Haveri",
+    "uttara kannada": "Uttara Kannada", "yadgir": "Yadgir", "chamarajanagar": "Chamarajanagar",
+    "chikkaballapur": "Chikkaballapur", "ramanagara": "Ramanagara",
 
     # Andhra & Telangana
-    "hyderabad": "Hyderabad", "warangal": "Warangal", "karimnagar": "Karimnagar",
-    "nizamabad": "Nizamabad", "khammam": "Khammam", "nalgonda": "Nalgonda",
-    "visakhapatnam": "Visakhapatnam", "vizag": "Visakhapatnam",
-    "guntur": "Guntur", "tirupati": "Tirupati", "nellore": "Nellore", "sri potti sriramulu nellore": "Nellore",
-    "kurnool": "Kurnool", "kakinada": "Kakinada", "anantapur": "Anantapur",
-    "kadapa": "Kadapa", "ysr": "Kadapa", "chittoor": "Chittoor", "eluru": "Eluru",
+    "hyderabad": "Hyderabad", "ஹைதராபாத்": "Hyderabad",
+    "warangal": "Warangal", "karimnagar": "Karimnagar", "nizamabad": "Nizamabad",
+    "khammam": "Khammam", "nalgonda": "Nalgonda", "adilabad": "Adilabad",
+    "visakhapatnam": "Visakhapatnam", "vizag": "Visakhapatnam", "விசாகப்பட்டினம்": "Visakhapatnam",
+    "guntur": "Guntur", "குண்டூர்": "Guntur", "tirupati": "Tirupati", "திருப்பதி": "Tirupati",
+    "nellore": "Nellore", "நெல்லூர்": "Nellore", "kurnool": "Kurnool",
+    "kakinada": "Kakinada", "anantapur": "Anantapur", "kadapa": "Kadapa",
+    "chittoor": "Chittoor", "சித்தூர்": "Chittoor", "eluru": "Eluru",
     "srikakulam": "Srikakulam", "vizianagaram": "Vizianagaram", "krishna": "Krishna",
+    "east godavari": "East Godavari", "west godavari": "West Godavari", "prakasam": "Prakasam",
+    "palnadu": "Palnadu", "nandyal": "Nandyal",
+
+    # Other Indian Cities
+    "mumbai": "Mumbai", "மும்பை": "Mumbai", "thane": "Thane", "pune": "Pune",
+    "nagpur": "Nagpur", "nashik": "Nashik", "new delhi": "New Delhi", "delhi": "New Delhi",
+    "noida": "Noida", "lucknow": "Lucknow", "jaipur": "Jaipur", "ahmedabad": "Ahmedabad",
+    "surat": "Surat", "kolkata": "Kolkata", "patna": "Patna", "bhopal": "Bhopal",
+    "indore": "Indore", "chandigarh": "Chandigarh", "amritsar": "Amritsar",
 }
 
-# ---------------------------------------------------------
-# 4. முக்கிய ஊர் / தாலுகா -> (ஊர், மாவட்டம்)
-# ---------------------------------------------------------
 TOWN_TO_DISTRICT = {
+    # Tamil Nadu
     "tambaram": ("Tambaram", "Chengalpattu"), "mahabalipuram": ("Mahabalipuram", "Chengalpattu"),
     "sriperumbudur": ("Sriperumbudur", "Kanchipuram"),
     "avadi": ("Avadi", "Tiruvallur"), "ponneri": ("Ponneri", "Tiruvallur"), "tiruttani": ("Tiruttani", "Tiruvallur"),
@@ -238,46 +317,40 @@ TOWN_TO_DISTRICT = {
     "nagercoil": ("Nagercoil", "Kanyakumari"), "நாகர்கோவில்": ("Nagercoil", "Kanyakumari"), "marthandam": ("Marthandam", "Kanyakumari"), "kuzhithurai": ("Kuzhithurai", "Kanyakumari"), "thuckalay": ("Thuckalay", "Kanyakumari"), "colachel": ("Colachel", "Kanyakumari"), "karungal": ("Karungal", "Kanyakumari"),
 
     # Kerala Towns
-    "kochi": ("Kochi", "Ernakulam"), "cochin": ("Kochi", "Ernakulam"), "aluva": ("Aluva", "Ernakulam"), "muvattupuzha": ("Muvattupuzha", "Ernakulam"),
-    "guruvayur": ("Guruvayur", "Thrissur"), "chalakudy": ("Chalakudy", "Thrissur"),
-    "munnar": ("Munnar", "Idukki"), "thodupuzha": ("Thodupuzha", "Idukki"),
+    "kochi": ("Kochi", "Ernakulam"), "cochin": ("Kochi", "Ernakulam"), "கொச்சி": ("Kochi", "Ernakulam"),
+    "aluva": ("Aluva", "Ernakulam"), "muvattupuzha": ("Muvattupuzha", "Ernakulam"), "angamaly": ("Angamaly", "Ernakulam"),
+    "guruvayur": ("Guruvayur", "Thrissur"), "chalakudy": ("Chalakudy", "Thrissur"), "kunnamkulam": ("Kunnamkulam", "Thrissur"),
+    "munnar": ("Munnar", "Idukki"), "thodupuzha": ("Thodupuzha", "Idukki"), "kattappana": ("Kattappana", "Idukki"),
     "tirur": ("Tirur", "Malappuram"), "manjeri": ("Manjeri", "Malappuram"), "perinthalmanna": ("Perinthalmanna", "Malappuram"),
     "thalassery": ("Thalassery", "Kannur"), "payyanur": ("Payyanur", "Kannur"), "pattambi": ("Pattambi", "Palakkad"),
+    "ottapalam": ("Ottapalam", "Palakkad"), "pala": ("Pala", "Kottayam"), "changanassery": ("Changanassery", "Kottayam"),
 
     # Karnataka Towns
     "mangaluru": ("Mangaluru", "Dakshina Kannada"), "mangalore": ("Mangaluru", "Dakshina Kannada"),
     "hubballi": ("Hubballi", "Dharwad"), "hubli": ("Hubballi", "Dharwad"),
     "hospet": ("Hospet", "Ballari"), "manipal": ("Manipal", "Udupi"), "bhatkal": ("Bhatkal", "Uttara Kannada"),
+    "puttur": ("Puttur", "Dakshina Kannada"), "kundapura": ("Kundapura", "Udupi"),
 
     # Andhra & Telangana Towns
-    "vijayawada": ("Vijayawada", "NTR"), "rajahmundry": ("Rajahmundry", "East Godavari"),
-    "ongole": ("Ongole", "Prakasam"), "secunderabad": ("Secunderabad", "Hyderabad"), "bhimavaram": ("Bhimavaram", "West Godavari"),
+    "vijayawada": ("Vijayawada", "NTR"), "விஜயவாடா": ("Vijayawada", "NTR"),
+    "rajahmundry": ("Rajahmundry", "East Godavari"), "ongole": ("Ongole", "Prakasam"),
+    "secunderabad": ("Secunderabad", "Hyderabad"), "bhimavaram": ("Bhimavaram", "West Godavari"),
+    "machilipatnam": ("Machilipatnam", "Krishna"), "tenali": ("Tenali", "Guntur"), "proddatur": ("Proddatur", "Kadapa"),
 }
 
-# ---------------------------------------------------------
-# 5. மொழி கண்டறியும் பிரபல சேனல் & கீவேர்ட் பட்டியல்
-# ---------------------------------------------------------
 LANGUAGE_KEYWORDS = {
-    "Tamil": [
-        "tamil", "tamizh", "kollywood", "sun tv", "sun music", "sun news", "sun life", "ktv", "adithya",
-        "vijay tv", "star vijay", "zee tamil", "kalaignar", "isaiaruvi", "murasu", "sirippoli", "seithigal",
-        "polimer", "puthiya thalaimurai", "thanthi", "news7 tamil", "news18 tamil", "jaya tv", "jaya plus",
-        "jaya max", "raj tv", "raj musix", "raj digital", "makkal tv", "vasanth tv", "vendhar", "captain",
-        "sathiyam", "malaimurasu", "velicham", "win tv", "imayam", "madhimugam", "peppertv", "mk tv",
-        "moon tv", "anandham", "sana tv", "sakthi tv", "roja tv", "bhagyam", "nijam tv", "thamil",
-    ],
     "Malayalam": [
         "malayalam", "kerala", "mollywood", "asianet", "mazhavil", "manorama", "flowers tv", "surya tv",
         "surya movies", "surya music", "surya comedy", "kairali", "amrita tv", "jeevan tv", "kaumudy",
         "mathrubhumi", "mediaone", "twentyfour", "24 news", "reporter tv", "janam tv", "jaihind",
-        "safari tv", "we tv", "kappa tv", "goodness tv", "shalom tv", "harvest tv", "news18 kerala",
-        "zee keralam", "dd malayalam", "acv", "kerala vision",
+        "safari tv", "kappa tv", "goodness tv", "shalom tv", "harvest tv", "news18 kerala",
+        "zee keralam", "dd malayalam", "acv", "kerala vision", "malayali", "malabar", "travancore",
     ],
     "Kannada": [
         "kannada", "karnataka", "sandalwood", "udaya", "colors kannada", "zee kannada", "star suvarna",
         "suvarna news", "tv9 kannada", "public tv", "public music", "public movies", "digvijaya",
         "kasturi", "news18 kannada", "power tv", "btv", "raj news kannada", "sri sankara", "dd chandana",
-        "ayush tv", "chintu tv", "namma tv",
+        "ayush tv", "chintu tv", "namma tv", "tulunadu", "daijiworld", "v4 stream", "spandana",
     ],
     "Telugu": [
         "telugu", "andhra", "telangana", "tollywood", "etv telugu", "etv plus", "etv cinema", "etv abhiruchi",
@@ -285,12 +358,22 @@ LANGUAGE_KEYWORDS = {
         "star maa", "maa movies", "maa music", "maa gold", "zee telugu", "zee cinemalu", "tv9 telugu",
         "ntv telugu", "tv5 news", "abn andhra", "sakshi tv", "v6 news", "t news", "10tv", "hmtv",
         "mahaa news", "99tv", "svbc", "bhakti tv", "vanitha tv", "dd saptagiri", "dd yadagiri",
+        "tollywood tv", "cvr news", "prime9", "bharat today", "big tv telugu",
     ],
     "Hindi": [
         "hindi", "bollywood", "aaj tak", "abp news", "zee news", "zee tv", "zee cinema", "star plus",
         "star gold", "sony sab", "sony max", "sony tv", "colors tv", "ndtv india", "india tv",
         "republic bharat", "news18 india", "dd national", "dd bharati", "dd news", "dangal",
         "b4u", "9xm", "mastiii", "sanskar", "aastha", "bhojpuri", "marathi", "gujarati", "punjabi",
+        "zing", "zoom tv", "shemaroo", "goldmines",
+    ],
+    "Tamil": [
+        "tamil", "tamizh", "kollywood", "sun tv", "sun music", "sun news", "sun life", "ktv", "adithya",
+        "vijay tv", "star vijay", "zee tamil", "kalaignar", "isaiaruvi", "murasu", "sirippoli", "seithigal",
+        "polimer", "puthiya thalaimurai", "thanthi", "news7 tamil", "news18 tamil", "jaya tv", "jaya plus",
+        "jaya max", "raj tv", "raj musix", "raj digital", "makkal tv", "vasanth tv", "vendhar", "captain",
+        "sathiyam", "malaimurasu", "velicham", "win tv", "imayam", "madhimugam", "peppertv", "mk tv",
+        "moon tv", "anandham", "sana tv", "sakthi tv", "roja tv", "bhagyam", "nijam tv", "thamil",
     ],
     "English": [
         "english", "bbc", "cnn", "al jazeera", "wion", "cnbc", "bloomberg", "fox news", "sky news",
@@ -300,12 +383,9 @@ LANGUAGE_KEYWORDS = {
     ],
 }
 
-CHANNEL_SUFFIXES = r"(?:tv|hd|news|live|plus|media|vision|music|movies|cable|digital|network|channel|24|365|tamil|malayalam|kannada|telugu)?"
+CHANNEL_SUFFIXES = r"(?:tv|hd|news|live|plus|media|vision|music|movies|cable|digital|network|channel|24|365)?"
 
 
-# ---------------------------------------------------------
-# 6. Geo Cache & ஆன்லைன் ஆட்டோ தேடல் (OSM + India Post)
-# ---------------------------------------------------------
 class OnlineGeoResolver:
     def __init__(self, cache_path: Path):
         self.cache_path = cache_path
@@ -321,10 +401,7 @@ class OnlineGeoResolver:
     def save(self):
         if self.dirty:
             self.cache_path.parent.mkdir(parents=True, exist_ok=True)
-            self.cache_path.write_text(
-                json.dumps(self.cache, ensure_ascii=False, indent=2),
-                encoding="utf-8"
-            )
+            self.cache_path.write_text(json.dumps(self.cache, ensure_ascii=False, indent=2), encoding="utf-8")
 
     def clean_district_name(self, raw: str) -> str:
         cleaned = re.sub(r"\b(district|taluk|sub-district|tehsil|city)\b", "", raw or "", flags=re.IGNORECASE).strip()
@@ -336,57 +413,65 @@ class OnlineGeoResolver:
                 return v
         return cleaned.title() if cleaned else ""
 
-    def lookup(self, place: str) -> tuple[str, str, str]:
-        """ஊர் பெயரை ஆன்லைனில் தேடி (district, state, language) தரும்."""
+    def lookup(self, place: str) -> tuple[str, str, str, str]:
+        """(district, state, language, country) தரும் — இந்தியா & வெளிநாடு இரண்டிலும் தேடும்."""
         key = re.sub(r"\s+", " ", (place or "").strip()).lower()
-        if not key or len(key) < 3 or key in {"unknown", "none", "null", "general", "india", "tamil", "plc", "local"}:
-            return ("", "", "")
+        if not key or len(key) < 3 or key in {"unknown", "none", "null", "general", "plc", "local", "india"}:
+            return ("", "", "", "")
 
         if key in self.cache:
-            entry = self.cache[key]
-            return (entry.get("district", ""), entry.get("state", ""), entry.get("language", ""))
+            e = self.cache[key]
+            return (e.get("district", ""), e.get("state", ""), e.get("language", ""), e.get("country", ""))
 
         if self.lookups_done >= MAX_ONLINE_LOOKUPS:
-            return ("", "", "")
+            return ("", "", "", "")
 
         self.lookups_done += 1
-        district, state, language = self._query_nominatim(place)
-        if not district:
-            district, state, language = self._query_indiapost(place)
+        district, state, language, country = self._query_nominatim(place)
+        if not district and not country:
+            district, state, language, country = self._query_indiapost(place)
 
-        self.cache[key] = {"district": district, "state": state, "language": language}
+        self.cache[key] = {"district": district, "state": state, "language": language, "country": country}
         self.dirty = True
-        return (district, state, language)
+        return (district, state, language, country)
 
-    def _query_nominatim(self, place: str) -> tuple[str, str, str]:
+    def _query_nominatim(self, place: str) -> tuple[str, str, str, str]:
         try:
-            q = urllib.parse.quote(f"{place}, India")
+            q = urllib.parse.quote(place.strip())
             url = f"https://nominatim.openstreetmap.org/search?q={q}&format=json&addressdetails=1&limit=1"
-            req = urllib.request.Request(url, headers={"User-Agent": "OorLiveChannelClassifier/1.0 (github.com/gokul-vk)"})
+            req = urllib.request.Request(url, headers={"User-Agent": "OorLiveChannelClassifier/2.0 (github.com/gokul-vk)"})
             with urllib.request.urlopen(req, timeout=8) as resp:
                 data = json.loads(resp.read().decode("utf-8", errors="replace"))
-            time.sleep(1.05)  # OSM rate-limit மரியாதை
+            time.sleep(1.05)
             if not data:
-                return ("", "", "")
+                return ("", "", "", "")
             addr = data[0].get("address", {})
+            country = (addr.get("country") or "").strip()
+            country_code = (addr.get("country_code") or "").lower()
+
+            # வெளிநாட்டு ஊர் என்றால் நேரடியாக அந்த நாட்டைத் திருப்பி அனுப்பும்
+            if country_code and country_code != "in":
+                country_label = "UK" if country_code == "gb" else ("USA" if country_code == "us" else country)
+                return ("", country_label, "", country_label)
+
             raw_dist = addr.get("state_district") or addr.get("county") or addr.get("city") or ""
             raw_state = (addr.get("state") or "").strip()
             district = self.clean_district_name(raw_dist)
             if district in DISTRICT_INFO:
                 st, lg = DISTRICT_INFO[district]
-                return (district, st, lg)
+                return (district, st, lg, "India")
             if raw_state.lower() in STATE_DEFAULT_LANG:
                 st, lg = STATE_DEFAULT_LANG[raw_state.lower()]
-                return (district, st, lg)
+                return (district, st, lg, "India")
         except Exception:
             pass
-        return ("", "", "")
+        return ("", "", "", "")
 
-    def _query_indiapost(self, place: str) -> tuple[str, str, str]:
+    def _query_indiapost(self, place: str) -> tuple[str, str, str, str]:
         try:
             q = urllib.parse.quote(place.strip())
             url = f"https://api.postalpincode.in/postoffice/{q}"
-            req = urllib.request.Request(url, headers={"User-Agent": "OorLiveChannelClassifier/1.0"})
+            req = urllib.request.Request(url, headers={"User-Agent": "OorLiveChannelClassifier/2.0"})
             with urllib.request.urlopen(req, timeout=6) as resp:
                 data = json.loads(resp.read().decode("utf-8", errors="replace"))
             if data and isinstance(data, list) and data[0].get("Status") == "Success":
@@ -395,63 +480,36 @@ class OnlineGeoResolver:
                 raw_state = (po.get("State") or "").strip()
                 if district in DISTRICT_INFO:
                     st, lg = DISTRICT_INFO[district]
-                    return (district, st, lg)
+                    return (district, st, lg, "India")
                 if raw_state.lower() in STATE_DEFAULT_LANG:
                     st, lg = STATE_DEFAULT_LANG[raw_state.lower()]
-                    return (district, st, lg)
+                    return (district, st, lg, "India")
         except Exception:
             pass
-        return ("", "", "")
+        return ("", "", "", "")
 
 
-# ---------------------------------------------------------
-# 7. Deep Scanning Helpers
-# ---------------------------------------------------------
 def keyword_match(text: str, kw: str, allow_compound: bool = True) -> bool:
-    if any(ord(c) > 127 for c in kw):  # Tamil / Unicode
+    if any(ord(c) > 127 for c in kw):
         return kw in text
     if re.search(rf"\b{re.escape(kw)}\b", text, flags=re.IGNORECASE):
         return True
     if allow_compound and len(kw) >= 4:
-        # MaduraiTV, KovaiPlus, SalemNews போன்ற இணைந்த பெயர்களைப் பிடிக்கும்
         if re.search(rf"(?<![a-z]){re.escape(kw)}{CHANNEL_SUFFIXES}(?![a-z])", text, flags=re.IGNORECASE):
             return True
     return False
 
 
-def detect_language_deep(
-    text_pool: str,
-    attrs: dict,
-    existing_lang: str = "",
-    existing_state: str = "",
-) -> tuple[str, str]:
-    """எந்தச் சேனலும் மொழி தெரியாமல் போகாதவாறு ஆழமாக மொழியைக் கண்டறியும்."""
-    # 1. ஏற்கனவே தெளிவான மொழி இருந்தால்
-    if existing_lang and existing_lang.strip().lower() not in {"", "unknown", "none", "other"}:
-        lang = existing_lang.strip().title()
-        state = existing_state or LANG_DEFAULT_STATE.get(lang, "India")
-        return (state, lang)
+def detect_international(text_pool: str) -> str:
+    for country, kws in INTERNATIONAL_KEYWORDS.items():
+        for kw in kws:
+            if keyword_match(text_pool, kw, allow_compound=False):
+                return country
+    return ""
 
-    # 2. M3U Attributes (tvg-name-ta, tvg-language போன்றவை)
-    tvg_lang = (attrs.get("tvg-language") or "").strip().lower()
-    for lang_name in ("Tamil", "Malayalam", "Kannada", "Telugu", "Hindi", "English"):
-        if lang_name.lower() in tvg_lang:
-            return (LANG_DEFAULT_STATE[lang_name], lang_name)
 
-    if attrs.get("tvg-name-ta"):
-        return ("Tamil Nadu", "Tamil")
-    if attrs.get("tvg-name-ml"):
-        return ("Kerala", "Malayalam")
-    if attrs.get("tvg-name-kn"):
-        return ("Karnataka", "Kannada")
-    if attrs.get("tvg-name-te"):
-        return ("Andhra Pradesh", "Telugu")
-    if attrs.get("tvg-name-hi"):
-        return ("India", "Hindi")
-
-    # 3. Unicode எழுத்து வடிவம் (100% துல்லியம்)
-    if re.search(r"[\u0B80-\u0BFF]", text_pool):
-        return ("Tamil Nadu", "Tamil")
+def detect_language_deep(text_pool: str, attrs: dict, existing_lang: str = "", existing_state: str = "") -> tuple[str, str]:
+    # 1. Unicode எழுத்து வடிவம் (மிகத் துல்லியமானது)
     if re.search(r"[\u0D00-\u0D7F]", text_pool):
         return ("Kerala", "Malayalam")
     if re.search(r"[\u0C80-\u0CFF]", text_pool):
@@ -461,33 +519,43 @@ def detect_language_deep(
     if re.search(r"[\u0900-\u097F]", text_pool):
         return ("India", "Hindi")
 
-    # 4. பிரபல சேனல் பெயர்கள் & மொழி கீவேர்டுகள் (URL + Logo + Name + Group)
+    # 2. M3U explicit tvg-language
+    tvg_lang = (attrs.get("tvg-language") or "").strip().lower()
+    for lang_name in ("Malayalam", "Kannada", "Telugu", "Hindi", "Tamil", "English"):
+        if lang_name.lower() in tvg_lang:
+            return (LANG_DEFAULT_STATE[lang_name], lang_name)
+
+    # 3. பிரபல சேனல் பெயர் & மொழி கீவேர்டுகள் (தமிழ் அல்லாத மொழிகளை முதலில் சரிபார்க்கும்)
     lower_pool = text_pool.lower()
-    for lang_name, keywords in LANGUAGE_KEYWORDS.items():
-        for kw in keywords:
+    for lang_name in ("Malayalam", "Kannada", "Telugu", "Hindi", "Tamil", "English"):
+        for kw in LANGUAGE_KEYWORDS[lang_name]:
             if keyword_match(lower_pool, kw, allow_compound=True):
                 return (LANG_DEFAULT_STATE[lang_name], lang_name)
 
-    # 5. மாநிலம் மட்டும் தெரிந்திருந்தால்
+    # 4. தமிழ் எழுத்து வடிவம்
+    if re.search(r"[\u0B80-\u0BFF]", text_pool):
+        return ("Tamil Nadu", "Tamil")
+
+    # 5. பழைய JSON-ல் ஏற்கனவே தெளிவான மொழி இருந்தால்
+    if existing_lang and existing_lang.strip().lower() not in {"", "unknown", "none", "other"}:
+        lang = existing_lang.strip().title()
+        state = existing_state or LANG_DEFAULT_STATE.get(lang, "India")
+        return (state, lang)
+
+    # 6. மாநிலம் மட்டும் தெரிந்திருந்தால்
     if existing_state and existing_state.strip().lower() in STATE_DEFAULT_LANG:
         return STATE_DEFAULT_LANG[existing_state.strip().lower()]
 
-    # 6. ஆங்கில எழுத்துக்களில் மட்டும் இருந்தால் English எனப் பிரிக்கும்
-    if re.search(r"[A-Za-z]", text_pool):
-        return (LANG_DEFAULT_STATE["English"], "English")
-
-    return ("India", "English")
+    return ("International", "English")
 
 
 def extract_place_candidates(region_raw: str, name_eng: str, name_ta: str) -> list[str]:
-    """ஆன்லைன் தேடலுக்காக tvg-region மற்றும் (ஊர் பெயர்) பகுதியை மட்டும் பிரித்தெடுக்கும்."""
     candidates = []
     if region_raw and region_raw.strip().lower() not in {"unknown", "none", "null", "general", "பொது"}:
         for part in re.split(r"[;,/|]+", region_raw):
             p = part.strip()
             if p and len(p) >= 3:
                 candidates.append(p)
-    # பெயருக்குள் அடைப்புக்குறியில் உள்ள ஊர்: எ.கா "Surya TV (Polur)" அல்லது "ஆனந்தம் (தென்காசி)"
     for text in (name_eng, name_ta):
         for m in re.findall(r"\(([^()]{3,35})\)", text or ""):
             val = m.strip()
@@ -510,34 +578,53 @@ def detect_location_and_language(
 ) -> tuple[str, str, str]:
     clean_region = "" if (region_raw or "").strip().lower() in {"", "unknown", "none", "null"} else region_raw.strip()
     tvg_id = attrs.get("tvg-id", "")
-
-    # URL & Logo-ல் உள்ள வார்த்தைகளையும் சேர்த்து ஆழமாக ஸ்கேன் செய்யும்
     url_tokens = re.sub(r"[^a-zA-Z0-9]+", " ", f"{tvg_id} {url} {logo}")
     primary_pool = f"{clean_region} | {name_eng} | {name_ta} | {group_title}"
     full_pool = f"{primary_pool} | {url_tokens}"
+
+    # அடுக்கு 0: வெளிநாட்டு சேனலா என முதலில் சோதிக்கும் (International டேப்)
+    foreign_country = detect_international(primary_pool)
+    if not foreign_country and existing_state in INTERNATIONAL_KEYWORDS:
+        foreign_country = existing_state
+    if foreign_country:
+        _, detected_lang = detect_language_deep(primary_pool, attrs, existing_lang, "")
+        # வெளிநாட்டுத் தமிழ் சேனலுக்கு Tamil, மற்றவற்றிற்கு English/International
+        final_lang = "Tamil" if detected_lang == "Tamil" else (detected_lang if detected_lang in ("Malayalam", "Telugu", "Kannada", "Hindi") else "International")
+        return (foreign_country, foreign_country, final_lang)
 
     town = ""
     district = ""
     state = ""
     language = ""
 
-    # அடுக்கு 1: உள்ளூர் ஊர் (Town) பட்டியல்
+    # அடுக்கு 1: உள்ளூர் ஊர் பட்டியல்
     for kw in sorted(TOWN_TO_DISTRICT.keys(), key=len, reverse=True):
         if keyword_match(full_pool, kw, allow_compound=True):
             town, district = TOWN_TO_DISTRICT[kw]
             break
 
-    # அடுக்கு 2: உள்ளூர் மாவட்டம் (District) பட்டியல்
+    # அடுக்கு 2: மாவட்டப் பட்டியல்
     if not district:
         for kw in sorted(DISTRICT_ALIASES.keys(), key=len, reverse=True):
             if keyword_match(full_pool, kw, allow_compound=True):
                 district = DISTRICT_ALIASES[kw]
                 break
 
-    # அடுக்கு 3: ஆன்லைன் ஆட்டோ தேடல் (OSM + India Post) - தெரியாத ஊர்/கிராமம் இருந்தால்
+    # அடுக்கு 3: மாநிலப் பெயர் நேரடியாக இருந்தால் (எ.கா: Kerala, Karnataka, Andhra Pradesh)
     if not district:
+        for st_kw, (st_name, st_lang) in STATE_DEFAULT_LANG.items():
+            if keyword_match(primary_pool, st_kw, allow_compound=False):
+                state, language = st_name, st_lang
+                break
+
+    # அடுக்கு 4: ஆன்லைன் ஆட்டோ தேடல் (இந்தியா + வெளிநாடு)
+    if not district and not state:
         for candidate in extract_place_candidates(clean_region, name_eng, name_ta):
-            d, st, lg = geo.lookup(candidate)
+            d, st, lg, country = geo.lookup(candidate)
+            if country and country != "India":
+                _, detected_lang = detect_language_deep(primary_pool, attrs, existing_lang, "")
+                final_lang = "Tamil" if detected_lang == "Tamil" else "International"
+                return (country, country, final_lang)
             if d:
                 district = d
                 if candidate.lower() != d.lower() and not any(ord(c) > 127 for c in candidate):
@@ -551,15 +638,52 @@ def detect_location_and_language(
     elif not language:
         state, language = detect_language_deep(full_pool, attrs, existing_lang, existing_state)
 
-    # Region வடிவமைப்பு: மாவட்டம் கிடைத்தால் "Town;District" / "District", இல்லையென்றால் "General" (பொது)
-    if town and district and town.lower() != district.lower():
-        final_region = f"{town};{district}"
-    elif district:
-        final_region = district
+    # ---------------------------------------------------------
+    # OorLive ஆப் கார்டுகளுக்கான துல்லியமான region வடிவமைப்பு:
+    # 1. Tamil Nadu / Puducherry -> "Town;District" | "District" | "General"
+    # 2. Other Indian States -> "District;State" | "State" (General-ல் மறையாமல் இருக்க!)
+    # 3. Foreign / International -> "International"
+    # ---------------------------------------------------------
+    if state in ("Tamil Nadu", "Puducherry"):
+        if town and district and town.lower() != district.lower():
+            final_region = f"{town};{district}"
+        elif district:
+            final_region = district
+        else:
+            final_region = GENERAL_REGION_LABEL
+    elif state == "International":
+        final_region = "International"
     else:
-        final_region = GENERAL_REGION_LABEL
+        # வெளிமாநிலம்: எப்போதும் மாநிலப் பெயர் கடைசியில் வரும் (எ.கா: Koppal;Karnataka அல்லது Karnataka)
+        if district and district.lower() != state.lower():
+            final_region = f"{district};{state}"
+        else:
+            final_region = state
 
     return final_region, state, language
+
+
+def split_pipe_url(raw_url: str, vlc_headers: dict) -> tuple[str, dict]:
+    """URL-ல் ஒட்டியிருக்கும் |Referer=...&User-Agent=... பகுதியைப் பிரித்து URL-ஐச் சுத்தப்படுத்தும்."""
+    headers = dict(vlc_headers)
+    url = (raw_url or "").strip()
+    if "|" in url:
+        base, pipe_part = url.split("|", 1)
+        url = base.strip()
+        for pair in pipe_part.split("&"):
+            if "=" in pair:
+                k, v = pair.split("=", 1)
+                k_low = k.strip().lower()
+                v_clean = urllib.parse.unquote(v.strip())
+                if k_low in ("user-agent", "useragent", "ua"):
+                    headers["User-Agent"] = v_clean
+                elif k_low in ("referer", "referrer"):
+                    headers["Referer"] = v_clean
+                elif k_low == "origin":
+                    headers["Origin"] = v_clean
+    # URL-ல் இடைவெளி (Space) இருந்தால் %20 ஆக மாற்றும் (http_400 தவிர்க்க)
+    url = url.replace(" ", "%20")
+    return url, headers
 
 
 def normalize_url(url: str) -> str:
@@ -594,16 +718,25 @@ def extract_m3u_entries(content: str, geo: OnlineGeoResolver) -> list[dict]:
         line = lines[i]
         if line.startswith("#EXTINF"):
             stream_url = ""
+            vlc_headers = {}
             j = i + 1
             while j < len(lines):
-                if not lines[j].startswith("#") and lines[j].startswith(("http://", "https://", "rtmp://", "rtsp://")):
-                    stream_url = lines[j].strip()
+                nxt = lines[j]
+                if nxt.startswith("#EXTVLCOPT:"):
+                    opt = nxt.split(":", 1)[1].strip()
+                    if opt.lower().startswith("http-user-agent="):
+                        vlc_headers["User-Agent"] = opt.split("=", 1)[1].strip()
+                    elif opt.lower().startswith("http-referrer="):
+                        vlc_headers["Referer"] = opt.split("=", 1)[1].strip()
+                elif not nxt.startswith("#") and nxt.startswith(("http://", "https://", "rtmp://", "rtsp://")):
+                    stream_url = nxt.strip()
                     break
-                if lines[j].startswith("#EXTINF"):
+                elif nxt.startswith("#EXTINF"):
                     break
                 j += 1
 
             if stream_url:
+                clean_url, req_headers = split_pipe_url(stream_url, vlc_headers)
                 attrs = dict(re.findall(r'([a-zA-Z0-9_-]+)="([^"]*)"', line))
                 stripped = re.sub(r'[a-zA-Z0-9_-]+="[^"]*"', "", line)
                 name_eng = stripped.split(",", 1)[1].strip() if "," in stripped else ""
@@ -615,14 +748,14 @@ def extract_m3u_entries(content: str, geo: OnlineGeoResolver) -> list[dict]:
                     or name_eng
                 ).strip()
                 group_title = attrs.get("group-title", "").strip() or "PLC"
-                region_raw = attrs.get("tvg-region", "").strip()
+                region_raw = (attrs.get("tvg-region") or attrs.get("tvg-country") or "").strip()
                 logo = attrs.get("tvg-logo", "").strip()
 
                 region, state, language = detect_location_and_language(
-                    geo, region_raw, name_eng, tvg_name_ta, group_title, stream_url, logo, attrs
+                    geo, region_raw, name_eng, tvg_name_ta, group_title, clean_url, logo, attrs
                 )
 
-                channels.append({
+                entry = {
                     "state": state,
                     "language": language,
                     "tvg_name_ta": tvg_name_ta,
@@ -630,10 +763,13 @@ def extract_m3u_entries(content: str, geo: OnlineGeoResolver) -> list[dict]:
                     "group_title": group_title,
                     "region": region,
                     "logo": logo,
-                    "url": stream_url,
+                    "url": clean_url,
                     "status": "active",
                     "active": True,
-                })
+                }
+                if req_headers:
+                    entry["http_headers"] = req_headers
+                channels.append(entry)
             i = j + 1
         else:
             i += 1
@@ -641,6 +777,7 @@ def extract_m3u_entries(content: str, geo: OnlineGeoResolver) -> list[dict]:
 
 
 def extract_json_entries(content: str, geo: OnlineGeoResolver) -> list[dict]:
+    """url / stream_url / streamUrl / link / src என எந்த JSON ஃபார்மேட்டையும் படிக்கும்."""
     channels = []
     decoder = json.JSONDecoder()
     idx = 0
@@ -649,22 +786,45 @@ def extract_json_entries(content: str, geo: OnlineGeoResolver) -> list[dict]:
         if content[idx] in "[{":
             try:
                 obj, end = decoder.raw_decode(content, idx)
-                items = obj if isinstance(obj, list) else (obj.get("channels", [obj]) if isinstance(obj, dict) else [])
+                if isinstance(obj, list):
+                    items = obj
+                elif isinstance(obj, dict):
+                    items = obj.get("channels") or obj.get("items") or obj.get("data") or [obj]
+                else:
+                    items = []
+
                 for item in items:
-                    if not isinstance(item, dict) or not item.get("url"):
+                    if not isinstance(item, dict):
                         continue
-                    name_eng = (item.get("name_eng") or item.get("name") or "").strip()
+                    raw_url = (
+                        item.get("url")
+                        or item.get("stream_url")
+                        or item.get("streamUrl")
+                        or item.get("link")
+                        or item.get("src")
+                        or ""
+                    ).strip()
+                    if not raw_url:
+                        continue
+
+                    clean_url, req_headers = split_pipe_url(raw_url, item.get("http_headers") or {})
+                    name_eng = (
+                        item.get("name_eng")
+                        or item.get("name")
+                        or item.get("title")
+                        or item.get("channel_name")
+                        or ""
+                    ).strip()
                     tvg_name_ta = (item.get("tvg_name_ta") or name_eng).strip()
-                    group_title = (item.get("group_title") or "PLC").strip()
-                    region_raw = (item.get("region") or "").strip()
-                    logo = (item.get("logo") or "").strip()
-                    stream_url = item["url"].strip()
+                    group_title = (item.get("group_title") or item.get("category") or item.get("group") or "PLC").strip()
+                    region_raw = (item.get("region") or item.get("district") or item.get("country") or "").strip()
+                    logo = (item.get("logo") or item.get("tvg_logo") or item.get("icon") or "").strip()
 
                     region, state, language = detect_location_and_language(
-                        geo, region_raw, name_eng, tvg_name_ta, group_title, stream_url, logo, {},
+                        geo, region_raw, name_eng, tvg_name_ta, group_title, clean_url, logo, {},
                         item.get("state", ""), item.get("language", "")
                     )
-                    channels.append({
+                    entry = {
                         "state": state,
                         "language": language,
                         "tvg_name_ta": tvg_name_ta,
@@ -672,10 +832,13 @@ def extract_json_entries(content: str, geo: OnlineGeoResolver) -> list[dict]:
                         "group_title": group_title,
                         "region": region,
                         "logo": logo,
-                        "url": stream_url,
+                        "url": clean_url,
                         "status": item.get("status", "active"),
                         "active": item.get("active", True),
-                    })
+                    }
+                    if req_headers:
+                        entry["http_headers"] = req_headers
+                    channels.append(entry)
                 idx = end
                 continue
             except json.JSONDecodeError:
@@ -688,11 +851,12 @@ def merge_missing_fields(primary: dict, dup: dict) -> None:
     for field in ("tvg_name_ta", "name_eng", "logo", "group_title"):
         if not primary.get(field) and dup.get(field):
             primary[field] = dup[field]
-    # முதலில் General என இருந்து, டூப்ளிகேட்டில் சரியான மாவட்டம் இருந்தால் அதை எடுத்துக்கொள்ளும்
     if primary.get("region") == GENERAL_REGION_LABEL and dup.get("region") != GENERAL_REGION_LABEL:
         primary["region"] = dup["region"]
         primary["state"] = dup["state"]
         primary["language"] = dup["language"]
+    if not primary.get("http_headers") and dup.get("http_headers"):
+        primary["http_headers"] = dup["http_headers"]
 
 
 def main():
@@ -755,7 +919,6 @@ def main():
         lang_slug = re.sub(r"[^a-z0-9]+", "_", ch["language"].lower()).strip("_") or "english"
         by_language.setdefault(lang_slug, []).append(entry)
 
-    OUTPUT_MERGED.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_MERGED.write_text(json.dumps(final_channels, ensure_ascii=False, indent=2), encoding="utf-8")
     OUTPUT_DUPLICATES.write_text(json.dumps(duplicates, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -771,9 +934,7 @@ def main():
         f"Duplicates: {len(duplicates)} | Online Geo Lookups: {geo.lookups_done}"
     )
     for lang_slug, items in sorted(by_language.items()):
-        general_count = sum(1 for x in items if x["region"] == GENERAL_REGION_LABEL)
-        district_count = len(items) - general_count
-        print(f"  - {lang_slug}.json: {len(items)} total ({district_count} with district, {general_count} {GENERAL_REGION_LABEL})")
+        print(f"  - {lang_slug}.json: {len(items)} channels")
 
 
 if __name__ == "__main__":
