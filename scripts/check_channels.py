@@ -1,4 +1,5 @@
 import concurrent.futures
+import http.cookiejar
 import json
 import os
 import re
@@ -6,18 +7,19 @@ import shutil
 import socket
 import ssl
 import subprocess
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-# =========================================================
-# ஃபைல் பாதைகள் (நீங்கள் தரும் லிங்குக்கு ஏற்ப இங்கே பெயரை மாற்றலாம்)
-# =========================================================
 INPUT_RAW_FILE = Path("channels_raw.json")
+FALLBACK_RAW_FILE = Path("sources/channels_raw.json")
 DUPLICATES_FILE = Path("duplicates.json")
+
 OUTPUT_LIVE_JSON = Path("channels.json")
 OUTPUT_SLOW_JSON = Path("channels_slow_network.json")
 OUTPUT_SPEED_JSON = Path("channels_speed_network.json")
@@ -25,18 +27,16 @@ OUTPUT_DEAD_JSON = Path("dead_channels.json")
 OUTPUT_STATUS_JSON = Path("status.json")
 OLD_EXTRA_DIR = Path("live_by_language")
 
-# =========================================================
-# டீப் செக் & நெட்வொர்க் அமைப்புகள்
-# =========================================================
 MAX_WORKERS = 30
-TIMEOUT_FIRST = 9
-TIMEOUT_RETRY = 12
-FFPROBE_TIMEOUT = 8
-MIN_PASS_THRESHOLD = 10  # நெட்வொர்க் பிழையால் 0 சேனல்கள் வந்தால் பழைய channels.json அழியாது
+PER_DOMAIN_MAX = 3               # ஒரே சர்வருக்கு அதிகபட்சம் 3 இணைப்புகள் (timeout/ban தடுக்க)
+TIMEOUT_FIRST = 10
+TIMEOUT_RETRY = 14
+FFPROBE_TIMEOUT = 9
+MIN_PASS_THRESHOLD = 10
 
-SLOW_MAX_BITRATE_KBPS = 1200     # <= 1200 kbps (அல்லது ABR குறைந்த தரம்) => Slow Network
-SLOW_ABR_MIN_BITRATE_KBPS = 900  # ABR-ல் 900 kbps-க்குக் கீழ் ஆப்ஷன் இருந்தால் => Slow Network
-SLOW_MAX_LATENCY_MS = 3000       # 3 விநாடிக்குள் பதில் வர வேண்டும்
+SLOW_MAX_BITRATE_KBPS = 1200
+SLOW_ABR_MIN_BITRATE_KBPS = 900
+SLOW_MAX_LATENCY_MS = 3000
 
 LANGUAGE_SORT_ORDER = {
     "tamil": 1,
@@ -44,7 +44,8 @@ LANGUAGE_SORT_ORDER = {
     "malayalam": 3,
     "kannada": 4,
     "hindi": 5,
-    "international": 6,
+    "english": 6,
+    "international": 7,
 }
 
 UA_CHROME = (
@@ -58,8 +59,27 @@ SSL_CTX = ssl._create_unverified_context()
 HAS_FFPROBE = shutil.which("ffprobe") is not None
 IST = timezone(timedelta(hours=5, minutes=30))
 
+_domain_locks_guard = threading.Lock()
+_domain_semaphores: dict[str, threading.Semaphore] = {}
 
-def build_headers(user_agent: str, url: str, with_referer: bool = False) -> dict:
+
+def get_domain_semaphore(url: str) -> threading.Semaphore:
+    host = urllib.parse.urlparse(url).netloc.lower() or "default"
+    with _domain_locks_guard:
+        if host not in _domain_semaphores:
+            _domain_semaphores[host] = threading.Semaphore(PER_DOMAIN_MAX)
+        return _domain_semaphores[host]
+
+
+def make_opener() -> urllib.request.OpenerDirector:
+    cj = http.cookiejar.CookieJar()
+    return urllib.request.build_opener(
+        urllib.request.HTTPSHandler(context=SSL_CTX),
+        urllib.request.HTTPCookieProcessor(cj),
+    )
+
+
+def build_headers(user_agent: str, url: str, with_referer: bool = False, extra: dict | None = None) -> dict:
     headers = {
         "User-Agent": user_agent,
         "Accept": "*/*",
@@ -70,20 +90,24 @@ def build_headers(user_agent: str, url: str, with_referer: bool = False) -> dict
         origin = f"{parsed.scheme}://{parsed.netloc}"
         headers["Referer"] = origin + "/"
         headers["Origin"] = origin
+    if extra:
+        headers.update(extra)
     return headers
 
 
 def fetch_bytes(
+    opener: urllib.request.OpenerDirector,
     url: str,
     user_agent: str,
     max_bytes: int = 32768,
     timeout: int = TIMEOUT_FIRST,
     with_referer: bool = False,
+    extra_headers: dict | None = None,
 ) -> tuple[int, str, bytes, str, float, float]:
-    """URL-ஐப் பதிவிறக்கி (status, content_type, data, final_url, latency_ms, speed_kbps) தரும்."""
-    req = urllib.request.Request(url, headers=build_headers(user_agent, url, with_referer))
+    safe_url = url.replace(" ", "%20")
+    req = urllib.request.Request(safe_url, headers=build_headers(user_agent, safe_url, with_referer, extra_headers))
     t0 = time.perf_counter()
-    with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as resp:
+    with opener.open(req, timeout=timeout) as resp:
         t_headers = time.perf_counter()
         status = getattr(resp, "status", 200)
         ctype = (resp.headers.get("Content-Type") or "").lower()
@@ -93,12 +117,11 @@ def fetch_bytes(
 
     latency_ms = round((t_headers - t0) * 1000, 1)
     read_secs = max(t_done - t_headers, 0.005)
-    speed_kbps = round((len(data) * 8 / 1000.0) / read_secs, 1)  # kilobits/sec
+    speed_kbps = round((len(data) * 8 / 1000.0) / read_secs, 1)
     return status, ctype, data, final_url, latency_ms, speed_kbps
 
 
 def parse_m3u8_variants(text: str, base_url: str) -> list[dict]:
-    """Master M3U8-ல் உள்ள அனைத்து Bitrate & Resolution ஆப்ஷன்களையும் பிரிக்கும்."""
     variants = []
     lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
     for idx, line in enumerate(lines):
@@ -117,12 +140,7 @@ def parse_m3u8_variants(text: str, base_url: str) -> list[dict]:
                 if lines[j].startswith("#EXT-X-STREAM-INF"):
                     break
             if uri:
-                variants.append({
-                    "uri": uri,
-                    "bitrate_kbps": bw_kbps,
-                    "width": width,
-                    "height": height,
-                })
+                variants.append({"uri": uri, "bitrate_kbps": bw_kbps, "width": width, "height": height})
     variants.sort(key=lambda v: (v["bitrate_kbps"] or 999999, v["height"] or 9999))
     return variants
 
@@ -136,8 +154,7 @@ def extract_media_segments(text: str, base_url: str) -> list[str]:
     return segs
 
 
-def probe_with_ffprobe(url: str, user_agent: str = UA_PLAYER, timeout: int = FFPROBE_TIMEOUT) -> dict:
-    """ffprobe மூலம் துல்லியமான resolution, bitrate, video/audio codec கண்டறியும்."""
+def probe_with_ffprobe(url: str, user_agent: str = UA_PLAYER, timeout: int = FFPROBE_TIMEOUT, extra_headers: dict | None = None) -> dict:
     if not HAS_FFPROBE:
         return {"ok": False}
 
@@ -151,7 +168,10 @@ def probe_with_ffprobe(url: str, user_agent: str = UA_PLAYER, timeout: int = FFP
         "-probesize", "2000000",
     ]
     if url.startswith(("http://", "https://")):
-        cmd += ["-user_agent", user_agent, "-rw_timeout", str(timeout * 1_000_000)]
+        ua = (extra_headers or {}).get("User-Agent", user_agent)
+        cmd += ["-user_agent", ua, "-rw_timeout", str(timeout * 1_000_000)]
+        if extra_headers and extra_headers.get("Referer"):
+            cmd += ["-headers", f"Referer: {extra_headers['Referer']}\r\n"]
     cmd.append(url)
 
     t0 = time.perf_counter()
@@ -172,15 +192,7 @@ def probe_with_ffprobe(url: str, user_agent: str = UA_PLAYER, timeout: int = FFP
 
         width = int(video.get("width") or 0) if video else 0
         height = int(video.get("height") or 0) if video else 0
-        v_codec = (video.get("codec_name") or "") if video else ""
-        a_codec = (audio.get("codec_name") or "") if audio else ""
-
-        raw_br = (
-            (video.get("bit_rate") if video else None)
-            or fmt.get("bit_rate")
-            or (audio.get("bit_rate") if audio else None)
-            or 0
-        )
+        raw_br = (video.get("bit_rate") if video else None) or fmt.get("bit_rate") or (audio.get("bit_rate") if audio else None) or 0
         bitrate_kbps = round(int(raw_br) / 1000) if str(raw_br).isdigit() else 0
 
         return {
@@ -188,25 +200,24 @@ def probe_with_ffprobe(url: str, user_agent: str = UA_PLAYER, timeout: int = FFP
             "width": width,
             "height": height,
             "bitrate_kbps": bitrate_kbps,
-            "video_codec": v_codec,
-            "audio_codec": a_codec,
             "latency_ms": elapsed_ms,
         }
     except Exception:
         return {"ok": False}
 
 
-def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool) -> dict:
-    """ஒரு முழு HTTP/HLS/MPD ஸ்ட்ரீம் முயற்சி."""
+def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool, extra_headers: dict | None = None) -> dict:
+    opener = make_opener()
     try:
         status, ctype, data, final_url, latency_ms, speed_kbps = fetch_bytes(
-            url, user_agent=user_agent, max_bytes=49152, timeout=timeout, with_referer=with_referer
+            opener, url, user_agent=user_agent, max_bytes=49152, timeout=timeout,
+            with_referer=with_referer, extra_headers=extra_headers
         )
         if status >= 400 or not data:
             return {"ok": False, "reason": f"http_{status}", "retryable": status not in (404, 410)}
 
         head_lower = data[:400].decode("utf-8", errors="ignore").lower().lstrip()
-        if head_lower.startswith(("<!doctype html", "<html", "<?xml version=\"1.0\"?>\n<error")):
+        if head_lower.startswith(("<!doctype html", "<html")):
             return {"ok": False, "reason": "html_error_page", "retryable": False}
 
         # 1. HLS (.m3u8)
@@ -216,11 +227,7 @@ def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool) ->
                 return {"ok": False, "reason": "invalid_m3u8", "retryable": True}
 
             has_abr = False
-            min_bitrate_kbps = 0
-            max_bitrate_kbps = 0
-            min_height = 0
-            max_height = 0
-            max_width = 0
+            min_bitrate_kbps = max_bitrate_kbps = min_height = max_height = max_width = 0
             media_text = text
             media_url = final_url
 
@@ -239,10 +246,10 @@ def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool) ->
                 max_height = max(heights) if heights else 0
                 max_width = max(widths) if widths else 0
 
-                # முதலில் மிகக் குறைந்த variant-ஐ எடுத்துச் சோதிக்கும் (வேகமான சரிபார்ப்பு)
                 chosen = variants[0]["uri"]
                 v_status, _, v_data, v_final, v_lat, _ = fetch_bytes(
-                    chosen, user_agent=user_agent, max_bytes=49152, timeout=timeout, with_referer=with_referer
+                    opener, chosen, user_agent=user_agent, max_bytes=49152, timeout=timeout,
+                    with_referer=with_referer, extra_headers=extra_headers
                 )
                 if v_status >= 400 or not v_data:
                     return {"ok": False, "reason": f"variant_http_{v_status}", "retryable": True}
@@ -254,15 +261,14 @@ def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool) ->
             if not segments:
                 return {"ok": False, "reason": "no_media_segments", "retryable": True}
 
-            # கடைசி லைவ் செக்மென்ட்டை பதிவிறக்கி உண்மையான வேகம் & டேட்டாவைச் சரிபார்க்கும்
             seg_url = segments[-1]
             s_status, _, s_data, _, s_lat, s_speed = fetch_bytes(
-                seg_url, user_agent=user_agent, max_bytes=65536, timeout=timeout, with_referer=with_referer
+                opener, seg_url, user_agent=user_agent, max_bytes=65536, timeout=timeout,
+                with_referer=with_referer, extra_headers=extra_headers
             )
             if s_status >= 400 or len(s_data) < 188:
                 return {"ok": False, "reason": "dead_media_segment", "retryable": True}
 
-            # செக்மென்ட் #EXT-X-TARGETDURATION வைத்து தோராய bitrate கணக்கிடுதல் (ffprobe இல்லையென்றாலும்)
             return {
                 "ok": True,
                 "protocol": "hls",
@@ -301,7 +307,7 @@ def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool) ->
                 "user_agent": user_agent,
             }
 
-        # 3. நேரடி TS / MP4 / ஆடியோ-வீடியோ ஸ்ட்ரீம்
+        # 3. நேரடி ஸ்ட்ரீம்
         if any(t in ctype for t in ("video/", "audio/", "application/octet-stream", "mpegurl", "mp2t")):
             if len(data) >= 512:
                 return {
@@ -337,7 +343,6 @@ def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool) ->
 
 
 def classify_quality_and_network(info: dict) -> tuple[str, str, str]:
-    """(quality, resolution_str, network_type) ஆகியவற்றைத் துல்லியமாகத் தீர்மானிக்கும்."""
     max_h = info.get("max_height", 0)
     min_h = info.get("min_height", 0) or max_h
     max_w = info.get("max_width", 0)
@@ -346,7 +351,6 @@ def classify_quality_and_network(info: dict) -> tuple[str, str, str]:
     has_abr = info.get("has_abr", False)
     latency_ms = info.get("latency_ms", 0)
 
-    # 1. வீடியோ தரம் (Quality Label)
     if max_h >= 1080:
         quality = "FHD"
     elif max_h >= 720:
@@ -362,18 +366,13 @@ def classify_quality_and_network(info: dict) -> tuple[str, str, str]:
 
     resolution_str = f"{max_w}x{max_h}" if (max_w and max_h) else (f"{max_h}p" if max_h else "Unknown")
 
-    # 2. Slow Network vs Speed Network பிரிப்பு
-    if has_abr and (
-        (0 < min_br <= SLOW_ABR_MIN_BITRATE_KBPS)
-        or (0 < min_h <= 480)
-    ):
+    if has_abr and ((0 < min_br <= SLOW_ABR_MIN_BITRATE_KBPS) or (0 < min_h <= 480)):
         network_type = "slow_network"
     elif 0 < max_br <= SLOW_MAX_BITRATE_KBPS and latency_ms <= SLOW_MAX_LATENCY_MS:
         network_type = "slow_network"
     elif max_br == 0 and 0 < max_h <= 576 and latency_ms <= SLOW_MAX_LATENCY_MS:
         network_type = "slow_network"
     elif max_br == 0 and max_h == 0:
-        # Bitrate/Resolution கிடைக்காதபோது சர்வர் வேகத்தைப் பார்த்துப் பிரிக்கும்
         network_type = "slow_network" if latency_ms <= 1500 else "speed_network"
     else:
         network_type = "speed_network"
@@ -382,18 +381,51 @@ def classify_quality_and_network(info: dict) -> tuple[str, str, str]:
 
 
 def deep_check_channel(ch: dict) -> dict:
-    """ஒரு சேனலை முழுமையாக ஆய்வு செய்து Live / Dead + டீப் மெட்ரிக்ஸ் தரும்."""
     url = (ch.get("url") or "").strip()
+    extra_headers = ch.get("http_headers") or {}
     if not url:
         return {"channel": ch, "is_live": False, "reason": "empty_url"}
 
-    # RTMP / RTSP போன்ற HTTP அல்லாத லிங்குகளை நேரடியாக ffprobe மூலம் சோதிக்கும்
-    if not url.startswith(("http://", "https://")):
-        if url.startswith(("rtmp://", "rtsp://", "mms://")):
-            fp = probe_with_ffprobe(url, UA_VLC, timeout=FFPROBE_TIMEOUT)
+    sem = get_domain_semaphore(url)
+    with sem:
+        if not url.startswith(("http://", "https://")):
+            if url.startswith(("rtmp://", "rtsp://", "mms://")):
+                fp = probe_with_ffprobe(url, UA_VLC, timeout=FFPROBE_TIMEOUT, extra_headers=extra_headers)
+                if fp.get("ok"):
+                    info = {
+                        "protocol": url.split("://")[0].lower(),
+                        "has_abr": False,
+                        "min_bitrate_kbps": fp.get("bitrate_kbps", 0),
+                        "max_bitrate_kbps": fp.get("bitrate_kbps", 0),
+                        "min_height": fp.get("height", 0),
+                        "max_height": fp.get("height", 0),
+                        "max_width": fp.get("width", 0),
+                        "latency_ms": fp.get("latency_ms", 0),
+                        "download_kbps": fp.get("bitrate_kbps", 0),
+                    }
+                    q, res_str, net = classify_quality_and_network(info)
+                    return {"channel": ch, "is_live": True, "quality": q, "resolution": res_str, "network_type": net, "metrics": info}
+                return {"channel": ch, "is_live": False, "reason": "rtmp_dead"}
+            return {"channel": ch, "is_live": False, "reason": "unsupported_protocol"}
+
+        # முயற்சி 1: Chrome UA (+ custom headers இருந்தால் அதனுடன்)
+        res = http_attempt(url, user_agent=UA_CHROME, timeout=TIMEOUT_FIRST, with_referer=False, extra_headers=extra_headers)
+
+        # முயற்சி 2: தோல்வியடைந்தால் ExoPlayer UA + Referer
+        if not res.get("ok") and res.get("retryable", True):
+            res = http_attempt(url, user_agent=UA_PLAYER, timeout=TIMEOUT_RETRY, with_referer=True, extra_headers=extra_headers)
+
+        # முயற்சி 3: VLC UA (சில சர்வர்கள் VLC-க்கு மட்டுமே அனுமதிக்கும்)
+        if not res.get("ok") and res.get("reason") in ("http_400", "http_403", "timeout"):
+            res = http_attempt(url, user_agent=UA_VLC, timeout=TIMEOUT_RETRY, with_referer=False, extra_headers=extra_headers)
+
+        # முயற்சி 4: ffprobe Fallback
+        if not res.get("ok") and res.get("reason") not in ("dns_not_found", "http_404", "http_410", "html_error_page"):
+            fp = probe_with_ffprobe(url, UA_PLAYER, timeout=FFPROBE_TIMEOUT, extra_headers=extra_headers)
             if fp.get("ok"):
-                info = {
-                    "protocol": url.split("://")[0].lower(),
+                res = {
+                    "ok": True,
+                    "protocol": "ffprobe_verified",
                     "has_abr": False,
                     "min_bitrate_kbps": fp.get("bitrate_kbps", 0),
                     "max_bitrate_kbps": fp.get("bitrate_kbps", 0),
@@ -402,75 +434,26 @@ def deep_check_channel(ch: dict) -> dict:
                     "max_width": fp.get("width", 0),
                     "latency_ms": fp.get("latency_ms", 0),
                     "download_kbps": fp.get("bitrate_kbps", 0),
-                    "video_codec": fp.get("video_codec", ""),
-                    "audio_codec": fp.get("audio_codec", ""),
+                    "probe_url": "",
                 }
-                quality, res_str, net_type = classify_quality_and_network(info)
-                return {
-                    "channel": ch,
-                    "is_live": True,
-                    "quality": quality,
-                    "resolution": res_str,
-                    "network_type": net_type,
-                    "metrics": info,
-                }
-            return {"channel": ch, "is_live": False, "reason": "rtmp_dead"}
-        return {"channel": ch, "is_live": False, "reason": "unsupported_protocol"}
 
-    # முயற்சி 1: Chrome User-Agent
-    res = http_attempt(url, user_agent=UA_CHROME, timeout=TIMEOUT_FIRST, with_referer=False)
+        if not res.get("ok"):
+            return {"channel": ch, "is_live": False, "reason": res.get("reason", "dead")}
 
-    # முயற்சி 2 (Retry): தோல்வியடைந்தால் ExoPlayer UA + Referer கொண்டு மீண்டும் சோதிக்கும்
-    if not res.get("ok") and res.get("retryable", True):
-        res = http_attempt(url, user_agent=UA_PLAYER, timeout=TIMEOUT_RETRY, with_referer=True)
+        if HAS_FFPROBE and (res.get("max_height", 0) == 0 or res.get("max_bitrate_kbps", 0) == 0) and res.get("probe_url"):
+            fp = probe_with_ffprobe(res["probe_url"], res.get("user_agent", UA_CHROME), timeout=6, extra_headers=extra_headers)
+            if fp.get("ok"):
+                if fp.get("height", 0) > 0:
+                    res["max_height"] = max(res.get("max_height", 0), fp["height"])
+                    res["min_height"] = res["min_height"] or fp["height"]
+                if fp.get("width", 0) > 0:
+                    res["max_width"] = max(res.get("max_width", 0), fp["width"])
+                if fp.get("bitrate_kbps", 0) > 0:
+                    res["max_bitrate_kbps"] = max(res.get("max_bitrate_kbps", 0), fp["bitrate_kbps"])
+                    res["min_bitrate_kbps"] = res["min_bitrate_kbps"] or fp["bitrate_kbps"]
 
-    # முயற்சி 3 (ffprobe Fallback): HTTP சோதனை சந்தேகமாகத் தோற்றால், ஓடும் சேனல் விடுபடாமல் இருக்க ffprobe செக்
-    if not res.get("ok") and res.get("reason") not in ("dns_not_found", "http_404", "http_410", "html_error_page"):
-        fp = probe_with_ffprobe(url, UA_PLAYER, timeout=FFPROBE_TIMEOUT)
-        if fp.get("ok"):
-            res = {
-                "ok": True,
-                "protocol": "ffprobe_verified",
-                "has_abr": False,
-                "min_bitrate_kbps": fp.get("bitrate_kbps", 0),
-                "max_bitrate_kbps": fp.get("bitrate_kbps", 0),
-                "min_height": fp.get("height", 0),
-                "max_height": fp.get("height", 0),
-                "max_width": fp.get("width", 0),
-                "latency_ms": fp.get("latency_ms", 0),
-                "download_kbps": fp.get("bitrate_kbps", 0),
-                "video_codec": fp.get("video_codec", ""),
-                "audio_codec": fp.get("audio_codec", ""),
-                "probe_url": "",
-            }
-
-    if not res.get("ok"):
-        return {"channel": ch, "is_live": False, "reason": res.get("reason", "dead")}
-
-    # ஓடும் சேனலில் Resolution அல்லது Bitrate தெரியவில்லை என்றால் ffprobe மூலம் துல்லியமாகப் பெறும்
-    if HAS_FFPROBE and (res.get("max_height", 0) == 0 or res.get("max_bitrate_kbps", 0) == 0) and res.get("probe_url"):
-        fp = probe_with_ffprobe(res["probe_url"], res.get("user_agent", UA_CHROME), timeout=6)
-        if fp.get("ok"):
-            if fp.get("height", 0) > 0:
-                res["max_height"] = max(res.get("max_height", 0), fp["height"])
-                res["min_height"] = res["min_height"] or fp["height"]
-            if fp.get("width", 0) > 0:
-                res["max_width"] = max(res.get("max_width", 0), fp["width"])
-            if fp.get("bitrate_kbps", 0) > 0:
-                res["max_bitrate_kbps"] = max(res.get("max_bitrate_kbps", 0), fp["bitrate_kbps"])
-                res["min_bitrate_kbps"] = res["min_bitrate_kbps"] or fp["bitrate_kbps"]
-            res["video_codec"] = fp.get("video_codec", "")
-            res["audio_codec"] = fp.get("audio_codec", "")
-
-    quality, res_str, net_type = classify_quality_and_network(res)
-    return {
-        "channel": ch,
-        "is_live": True,
-        "quality": quality,
-        "resolution": res_str,
-        "network_type": net_type,
-        "metrics": res,
-    }
+        q, res_str, net = classify_quality_and_network(res)
+        return {"channel": ch, "is_live": True, "quality": q, "resolution": res_str, "network_type": net, "metrics": res}
 
 
 def sort_key(ch: dict) -> tuple:
@@ -479,13 +462,7 @@ def sort_key(ch: dict) -> tuple:
     is_general = 1 if region in {"", "general", "பொது", "unknown"} else 0
     district_key = region.split(";")[-1].strip() if ";" in region else region
     name_key = (ch.get("name_eng") or ch.get("tvg_name_ta") or "").strip().lower()
-    return (
-        LANGUAGE_SORT_ORDER.get(lang, 99),
-        is_general,
-        district_key,
-        region,
-        name_key,
-    )
+    return (LANGUAGE_SORT_ORDER.get(lang, 99), is_general, district_key, region, name_key)
 
 
 def renumber_list(items: list[dict]) -> list[dict]:
@@ -499,7 +476,6 @@ def renumber_list(items: list[dict]) -> list[dict]:
 
 
 def fresh_write_json(path: Path, payload) -> None:
-    """பழைய ஃபைலை டெலீட் செய்துவிட்டுப் புதிய ஃபைலாகச் சேமிக்கும்."""
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists():
         path.unlink()
@@ -514,32 +490,23 @@ def write_github_summary(status_payload: dict) -> None:
         f"- **கடைசி அப்டேட் (IST):** `{status_payload['updated_at_ist']}`",
         f"- **மொத்த சேனல்கள் (Checked):** `{status_payload['checked_total']}`",
         f"- **ஓடும் சேனல்கள் (Live):** `{status_payload['live']}`",
-        f"- **ஸ்லோ நெட்வொர்க் (Slow Network):** `{status_payload['slow_network_live']}` (`{OUTPUT_SLOW_JSON}`)",
-        f"- **ஸ்பீட் நெட்வொர்க் (Speed Network):** `{status_payload['speed_network_live']}` (`{OUTPUT_SPEED_JSON}`)",
-        f"- **ஓடாத சேனல்கள் (Dead):** `{status_payload['dead']}` (`{OUTPUT_DEAD_JSON}`)",
-        f"- **டூப்ளிகேட் பிரிக்கப்பட்டவை:** `{status_payload['duplicates_separated']}`",
-        f"- **`ffprobe` டீப் ஆய்வு:** `{'Enabled' if HAS_FFPROBE else 'Disabled'}` | **நேரம்:** `{status_payload['duration_seconds']}s`",
+        f"- **ஸ்லோ நெட்வொர்க்:** `{status_payload['slow_network_live']}` | **ஸ்பீட் நெட்வொர்க்:** `{status_payload['speed_network_live']}`",
+        f"- **ஓடாத சேனல்கள் (Dead):** `{status_payload['dead']}` | **டூப்ளிகேட்:** `{status_payload['duplicates_separated']}`",
+        f"- **நேரம்:** `{status_payload['duration_seconds']}s` | **`ffprobe`:** `{'Enabled' if HAS_FFPROBE else 'Disabled'}`",
         "",
         "### மொழி வாரியான முழு அட்டவணை",
         "",
         "| வரிசை | மொழி | மொத்தம் | Live | Slow Net | Speed Net | Dead | `channels.json` நம்பர் |",
         "| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |",
     ]
-
     by_lang = status_payload["by_language"]
     ranges = status_payload["channel_id_ranges"]
-    ordered_langs = sorted(
-        by_lang.keys(),
-        key=lambda l: (LANGUAGE_SORT_ORDER.get(l.lower(), 99), l.lower()),
-    )
-    for pos, lang in enumerate(ordered_langs, start=1):
+    for pos, lang in enumerate(sorted(by_lang.keys(), key=lambda l: (LANGUAGE_SORT_ORDER.get(l.lower(), 99), l.lower())), start=1):
         st = by_lang[lang]
         lines.append(
-            f"| {pos} | **{lang}** | {st['total']} | {st['live']} | "
-            f"{st['slow_network']} | {st['speed_network']} | {st['dead']} | `{ranges.get(lang, '-')}` |"
+            f"| {pos} | **{lang}** | {st['total']} | {st['live']} | {st['slow_network']} | {st['speed_network']} | {st['dead']} | `{ranges.get(lang, '-')}` |"
         )
     lines.append("")
-
     report_text = "\n".join(lines)
     print("\n" + report_text)
     if summary_path:
@@ -549,26 +516,24 @@ def write_github_summary(status_payload: dict) -> None:
 
 def main():
     start_time = time.time()
-
-    if not INPUT_RAW_FILE.exists():
+    raw_file = INPUT_RAW_FILE if INPUT_RAW_FILE.exists() else FALLBACK_RAW_FILE
+    if not raw_file.exists():
         raise FileNotFoundError(f"Missing input file: {INPUT_RAW_FILE}")
 
-    channels = json.loads(INPUT_RAW_FILE.read_text(encoding="utf-8"))
+    channels = json.loads(raw_file.read_text(encoding="utf-8"))
     total = len(channels)
     if total == 0:
-        raise RuntimeError("sources/channels_raw.json is empty!")
+        raise RuntimeError("channels_raw.json is empty!")
 
     dup_count = 0
-    if DUPLICATES_FILE.exists():
+    dup_path = DUPLICATES_FILE if DUPLICATES_FILE.exists() else Path("sources/duplicates.json")
+    if dup_path.exists():
         try:
-            dup_count = len(json.loads(DUPLICATES_FILE.read_text(encoding="utf-8")))
+            dup_count = len(json.loads(dup_path.read_text(encoding="utf-8")))
         except Exception:
             dup_count = 0
 
-    print(
-        f"Starting Deep Analysis for {total} channels "
-        f"(workers={MAX_WORKERS}, ffprobe={HAS_FFPROBE})..."
-    )
+    print(f"Deep Analysis for {total} channels (workers={MAX_WORKERS}, per_domain={PER_DOMAIN_MAX}, ffprobe={HAS_FFPROBE})...")
 
     results = [None] * total
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
@@ -583,16 +548,15 @@ def main():
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
     now_ist = datetime.now(IST).strftime("%Y-%m-%d %I:%M:%S %p IST")
 
-    live_all = []
-    slow_list = []
-    speed_list = []
-    dead_list = []
+    live_all, slow_list, speed_list, dead_list = [], [], [], []
     dead_reasons: dict[str, int] = {}
     lang_stats: dict[str, dict] = {}
+    state_live_counts: dict[str, int] = defaultdict(int)
 
     for r in results:
         ch = r["channel"]
         lang = (ch.get("language") or "English").strip()
+        state = (ch.get("state") or "Tamil Nadu").strip()
         region = (ch.get("region") or "General").strip()
         is_general = region.lower() in {"", "general", "பொது", "unknown"}
 
@@ -608,6 +572,7 @@ def main():
             net_type = r["network_type"]
             st["live"] += 1
             st[net_type] += 1
+            state_live_counts[state] += 1
             if is_general:
                 st["general"] += 1
             else:
@@ -615,7 +580,7 @@ def main():
 
             entry = {
                 "id": "",
-                "state": ch.get("state", "Tamil Nadu"),
+                "state": state,
                 "language": lang,
                 "tvg_name_ta": ch.get("tvg_name_ta") or ch.get("name_eng", ""),
                 "name_eng": ch.get("name_eng") or ch.get("tvg_name_ta", ""),
@@ -637,17 +602,14 @@ def main():
                 "protocol": m.get("protocol", "hls"),
             }
             live_all.append(entry)
-            if net_type == "slow_network":
-                slow_list.append(entry)
-            else:
-                speed_list.append(entry)
+            (slow_list if net_type == "slow_network" else speed_list).append(entry)
         else:
             reason = r.get("reason", "dead")
             st["dead"] += 1
             dead_reasons[reason] = dead_reasons.get(reason, 0) + 1
             dead_list.append({
                 "id": "",
-                "state": ch.get("state", "Tamil Nadu"),
+                "state": state,
                 "language": lang,
                 "tvg_name_ta": ch.get("tvg_name_ta") or ch.get("name_eng", ""),
                 "name_eng": ch.get("name_eng") or ch.get("tvg_name_ta", ""),
@@ -661,13 +623,11 @@ def main():
                 "checked_at_ist": now_ist,
             })
 
-    # மொழி வரிசை & 1..N தொடர் நம்பர்கள்
     live_all = renumber_list(live_all)
     slow_list = renumber_list(slow_list)
     speed_list = renumber_list(speed_list)
     dead_list = renumber_list(dead_list)
 
-    # channels.json-க்குள் ஒவ்வொரு மொழியின் நம்பர் வரம்பு
     lang_first_last: dict[str, list[int]] = {}
     for idx, item in enumerate(live_all, start=1):
         lg = item["language"]
@@ -681,7 +641,6 @@ def main():
     dead_count = len(dead_list)
     elapsed = round(time.time() - start_time, 1)
 
-    # பழைய ஃபைல்களை டெலீட் செய்துவிட்டுப் புதிய ஃபைல்களாகச் சேமித்தல்
     updated_live = False
     if live_count >= MIN_PASS_THRESHOLD:
         fresh_write_json(OUTPUT_LIVE_JSON, live_all)
@@ -714,15 +673,14 @@ def main():
         },
         "channel_id_ranges": lang_ranges,
         "by_language": lang_stats,
+        "by_state_or_country_live": dict(sorted(state_live_counts.items(), key=lambda x: x[1], reverse=True)),
         "dead_reasons": dict(sorted(dead_reasons.items(), key=lambda x: x[1], reverse=True)),
     }
     fresh_write_json(OUTPUT_STATUS_JSON, status_payload)
     write_github_summary(status_payload)
 
     if not updated_live:
-        raise RuntimeError(
-            f"Only {live_count} channels passed (< {MIN_PASS_THRESHOLD} minimum). Kept old channels.json."
-        )
+        raise RuntimeError(f"Only {live_count} channels passed (< {MIN_PASS_THRESHOLD} minimum). Kept old channels.json.")
 
 
 if __name__ == "__main__":
