@@ -600,12 +600,12 @@
     "kept_url": "https://mntv.livebox.co.in/musichls/live.m3u8"
   },
   {
-    "state": "India",
+    "state": "Maharashtra",
     "language": "Hindi",
     "tvg_name_ta": "ஜெம் டிவி HD",
     "name_eng": "GEM TV HD",
     "group_title": "News",
-    "region": "State-Wide;Thane",
+    "region": "Thane;Maharashtra",
     "logo": "https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png",
     "url": "https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -615,12 +615,12 @@
     "kept_url": "https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8"
   },
   {
-    "state": "India",
+    "state": "Maharashtra",
     "language": "Hindi",
     "tvg_name_ta": "ஜெம் டிவி",
     "name_eng": "GEM TV",
     "group_title": "News",
-    "region": "State-Wide;Thane",
+    "region": "Thane;Maharashtra",
     "logo": "https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png",
     "url": "http://gem.inet.moe/live/gemtv/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -1605,12 +1605,12 @@
     "kept_url": "https://ipcloud.live/shalinitv/shalinitv/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Australia",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
     "name_eng": "JJ News Tamil",
     "group_title": "International;News",
-    "region": "General",
+    "region": "Australia",
     "logo": "",
     "url": "https://hlsstream.olidigital.in/jjtvnewstamil/jjtvnewstamil/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -2765,7 +2765,7 @@
     "tvg_name_ta": "டிவி",
     "name_eng": "Sri Krishna TV",
     "group_title": "PLC",
-    "region": "Krishna",
+    "region": "Krishna;Andhra Pradesh",
     "logo": "https://livetv.ashokadigital.net/upload/logo/1732431684_227461593_220794490025454_2506413802748050177_n-removebg-preview.png",
     "url": "http://103.110.236.141:8080/hls/erodekrishnatv/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -4340,7 +4340,7 @@
     "tvg_name_ta": "சிட்டி சேனல்",
     "name_eng": "Citi Channel",
     "group_title": "PLC",
-    "region": "Karnataka;Kalaburagi",
+    "region": "Karnataka",
     "logo": "https://livetv.ashokadigital.net/upload/logo/1756799145_f22cf45b-82ba-480e-b49f-b6dd13221249-removebg-preview.png",
     "url": "https://stream.ashokadigital.net/cititv/cititvhd/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -5325,12 +5325,12 @@
     "kept_url": "https://live1.sscloud7.in/live/ayyatv/playlist.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
     "name_eng": "MonTamil",
     "group_title": "International",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/MonTamil.png",
     "url": "http://148.113.170.17:8091/montamil/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -5340,12 +5340,12 @@
     "kept_url": "http://148.113.170.17:8091/montamil/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
     "name_eng": "Analai Express",
     "group_title": "International",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/AnalaiExpress.png",
     "url": "https://3.proxy.nellaiiptv.com/ANALAI_MOVIE/index.m3u8?origin=github.com/amazeyourself&token=GTR",
     "status": "active",
@@ -5355,12 +5355,12 @@
     "kept_url": "https://3.proxy.nellaiiptv.com/ANALAI_MOVIE/index.m3u8?token=GTR"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
     "name_eng": "Analai Express Cinema",
     "group_title": "International;Movies",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/AnalaiExpressCinema.png",
     "url": "https://3.proxy.nellaiiptv.com/MONTAMIL_CINEMA/index.m3u8?origin=github.com/amazeyourself&token=GTR",
     "status": "active",
@@ -5370,12 +5370,12 @@
     "kept_url": "https://3.proxy.nellaiiptv.com/MONTAMIL_CINEMA/index.m3u8?token=GTR"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
     "name_eng": "Analai Music",
     "group_title": "International;Music",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/AnalaiMusic.png",
     "url": "http://148.113.170.17:8091/analaimusic/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -5385,12 +5385,12 @@
     "kept_url": "http://148.113.170.17:8091/analaimusic/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "டிவி",
     "name_eng": "Analai Express Replay",
     "group_title": "International;Hindu Devotional",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://tataprime.files.wordpress.com/2024/03/20240314_0109167221661575844903220.png",
     "url": "http://148.113.170.17:8091/analaireplay1/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -5400,12 +5400,12 @@
     "kept_url": "http://148.113.170.17:8091/analaireplay1/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "ருத்ரம் டிவி",
     "name_eng": "Rudhram TV",
     "group_title": "International;Hindu Devotional",
-    "region": "General",
+    "region": "Canada",
     "logo": "",
     "url": "http://148.113.170.17:8091/rudhram/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -6510,12 +6510,12 @@
     "kept_url": "https://live3.onecloudlive.in/shalwintv/shalwintv/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "UK",
     "language": "Tamil",
     "tvg_name_ta": "TTN டிவி",
     "name_eng": "TTN TV",
     "group_title": "PLC",
-    "region": "Nagercoil;Kanyakumari",
+    "region": "UK",
     "logo": "https://api.nellaiiptv.com/public/uploads/channel/logos/1789321190.webp",
     "url": "https://web.applelive.in/stream/ttntv/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -6720,12 +6720,12 @@
     "kept_url": "https://cloudstream4k.com/jptvhd/bsk/playlist.m3u8"
   },
   {
-    "state": "Tamil Nadu",
-    "language": "Tamil",
+    "state": "Canada",
+    "language": "International",
     "tvg_name_ta": "ATN",
     "name_eng": "ATN [RojaTV]",
     "group_title": "PLC",
-    "region": "Chidambaram;Cuddalore",
+    "region": "Canada",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ATN.png",
     "url": "https://stream.rojatv.cloud/ATNHD/onecloud/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -6945,12 +6945,12 @@
     "kept_url": "http://144.217.77.42:8888/gta_tamil/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "தமிழ் விஷன் இன்டர்நேஷனல்",
     "name_eng": "Tamil Vision International",
     "group_title": "International",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://i.imgur.com/wJeELGj.png",
     "url": "https://live.cmr24.fm/TVI/HD/playlist.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -6960,12 +6960,12 @@
     "kept_url": "https://live.cmr24.fm/TVI/HD/playlist.m3u8"
   },
   {
-    "state": "India",
-    "language": "Hindi",
+    "state": "Sri Lanka",
+    "language": "Tamil",
     "tvg_name_ta": "சூரியன் டிவி (கனடா)",
     "name_eng": "Sooriyan TV",
     "group_title": "International",
-    "region": "Lucknow",
+    "region": "Sri Lanka",
     "logo": "",
     "url": "https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -6975,12 +6975,12 @@
     "kept_url": "https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Sri Lanka",
     "language": "Tamil",
     "tvg_name_ta": "சூரியன் டிவி சினிமா",
     "name_eng": "Sooriyan TV Cinema",
     "group_title": "International;Movies",
-    "region": "General",
+    "region": "Sri Lanka",
     "logo": "",
     "url": "https://live20.bozztv.com/giatv/giatv-Sooriyantv/Sooriyantv/playlist.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -6990,12 +6990,12 @@
     "kept_url": "https://live20.bozztv.com/giatv/giatv-Sooriyantv/Sooriyantv/playlist.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "தமிழாரம் டிவி",
     "name_eng": "Thamilaaram TV",
     "group_title": "International",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://yt3.googleusercontent.com/xoblRD-Y1PH8KnL-8_Hjct2V91lwImL6suinvqGo9if7TxSGDfWScX0oXNRM0HTncFcVGeZEug",
     "url": "https://thamilaaramtv24-hls.secdn.net/thamilaaramtv24-channel/play/ThamilaaramTV.smil/playlist.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7005,12 +7005,12 @@
     "kept_url": "https://thamilaaramtv24-hls.secdn.net/thamilaaramtv24-channel/play/ThamilaaramTV.smil/playlist.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "UK",
     "language": "Tamil",
     "tvg_name_ta": "தாய் டிவி",
     "name_eng": "Thaai TV",
     "group_title": "International",
-    "region": "General",
+    "region": "UK",
     "logo": "https://thaaitv.com/wp-content/uploads/2024/10/THAAITV-LOGOO.png",
     "url": "https://ap02.iqplay.tv:8082/hls/thailive/playlist.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7035,12 +7035,12 @@
     "kept_url": "https://kali.vdopanel.com:3169/stream/play.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "சமூகம் மீடியா",
     "name_eng": "Samugam Media",
     "group_title": "International",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://yt3.googleusercontent.com/ytc/AIdro_meX_j-Fg6LcfbwLBDI8X1BlC3q_nD1Io5wVWriMgWVJA",
     "url": "https://ca.streamjo.com/live/samugam.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7050,12 +7050,12 @@
     "kept_url": "https://ca.streamjo.com/live/samugam.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Sri Lanka",
     "language": "Tamil",
     "tvg_name_ta": "EET டிவி",
     "name_eng": "EET TV",
     "group_title": "International",
-    "region": "General",
+    "region": "Sri Lanka",
     "logo": "https://i.imgur.com/rntSEDZ.png",
     "url": "https://eu.streamjo.com/eetlive/eettv.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7065,12 +7065,12 @@
     "kept_url": "https://eu.streamjo.com/eetlive/eettv.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "UK",
     "language": "Tamil",
     "tvg_name_ta": "பிரிட்டன் தமிழ் பக்தி",
     "name_eng": "Britain Tamil Bhakthi",
     "group_title": "International;Hindu Devotional;TCCL Platform",
-    "region": "General",
+    "region": "UK",
     "logo": "https://livetv.ashokadigital.net/upload/logo/1740571804_Britain%20Tamil-Logo%20Bhakthi.png",
     "url": "http://btc.inet.moe/live/btctv/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7080,12 +7080,12 @@
     "kept_url": "http://btc.inet.moe/live/btctv/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "UK",
     "language": "Tamil",
     "tvg_name_ta": "பிரிட்டன் தமிழ் பக்தி",
     "name_eng": "Britain Tamil Bhakthi [IPTelevision]",
     "group_title": "International;Hindu Devotional;TCCL Platform",
-    "region": "General",
+    "region": "UK",
     "logo": "https://livetv.ashokadigital.net/upload/logo/1740571804_Britain%20Tamil-Logo%20Bhakthi.png",
     "url": "https://tcclbtc.iptelevision.live/btc/video.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7110,12 +7110,12 @@
     "kept_url": "https://ktismaservers.in:3545/live/jctvlive.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "ME24 தமிழ்",
     "name_eng": "ME24 Tamil",
     "group_title": "International",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ME24Tamil.png",
     "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7125,12 +7125,12 @@
     "kept_url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "ME24 தமிழ்",
     "name_eng": "ME24 Tamil [RojaTV]",
     "group_title": "International",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/ME24Tamil.png",
     "url": "https://stream.rojatv.cloud/ME24TAMIL/onecloud/index.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7140,12 +7140,12 @@
     "kept_url": "https://stream.rojatv.cloud/ME24TAMIL/onecloud/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
-    "language": "Tamil",
+    "state": "International",
+    "language": "English",
     "tvg_name_ta": "மெய்வெளி டிவி",
     "name_eng": "Meiveli TV",
     "group_title": "International;Christian Devotional",
-    "region": "General",
+    "region": "International",
     "logo": "https://www.meiveli.tv/wp-content/uploads/2023/07/MEIVELI-TV-ENGLISH.png",
     "url": "https://meiveli.livebox.co.in/MEIVELIMAINhls/meivelimain.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7200,12 +7200,12 @@
     "kept_url": "https://app.xstream.onecloudlive.in/abinayatv/abinayatv/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Sri Lanka",
     "language": "Tamil",
     "tvg_name_ta": "இமை டிவி",
     "name_eng": "Imai TV",
     "group_title": "International",
-    "region": "General",
+    "region": "Sri Lanka",
     "logo": "https://i.imgur.com/9tODclu.png",
     "url": "https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7485,12 +7485,12 @@
     "kept_url": "https://live.primestream.in/prime/music/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "UK",
     "language": "Tamil",
     "tvg_name_ta": "தீபம் டிவி",
     "name_eng": "Deepam TV",
     "group_title": "PLC",
-    "region": "General",
+    "region": "UK",
     "logo": "https://livetv.ashokadigital.net/upload/logo/1777284451_DEEPAM%20TV%20LOGO%20new%20logo%20copy.png",
     "url": "http://deepam.7starcloud.com:1935/live/deepamtv/live.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7700,7 +7700,7 @@
     "tvg_name_ta": "சித்தூர் டிவி",
     "name_eng": "Chittoor TV",
     "group_title": "PLC",
-    "region": "Chittoor",
+    "region": "Chittoor;Andhra Pradesh",
     "logo": "https://play-lh.googleusercontent.com/2i6WzXrl4KiiAYz7wWnyo0yvi2l9wAvZYV7YljDFfCTmlGBGQ6qfp1MeB1vRKHnO2Go",
     "url": "https://server.streamwell.in/chittoortvhd.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7770,12 +7770,12 @@
     "kept_url": "https://5790d294af2dc.streamlock.net/aathitv/aathitv/playlist.m3u8"
   },
   {
-    "state": "Tamil Nadu",
-    "language": "Tamil",
+    "state": "International",
+    "language": "English",
     "tvg_name_ta": "TNSE",
     "name_eng": "TNSE",
     "group_title": "International",
-    "region": "General",
+    "region": "International",
     "logo": "https://bx-tv.com/wp-content/uploads/2022/09/TNSE.jpg",
     "url": "https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7815,12 +7815,12 @@
     "kept_url": "https://hlsstream.olidigital.in/cholatv/cholatv/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Canada",
     "language": "Tamil",
     "tvg_name_ta": "தமிழ் டிவி",
     "name_eng": "Thamil TV",
     "group_title": "International",
-    "region": "General",
+    "region": "Canada",
     "logo": "https://tamilradios.org/wp-content/uploads/2026/04/thamil-tv.png",
     "url": "https://amigofx.com:1936/tv360/tv360/playlist.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -7890,12 +7890,12 @@
     "kept_url": "https://app.xstream.onecloudlive.in/maduraiarasi/livestream/index.m3u8"
   },
   {
-    "state": "Puducherry",
+    "state": "Europe",
     "language": "Tamil",
     "tvg_name_ta": "யூரோ தமிழ்",
     "name_eng": "Euro Tamil",
     "group_title": "International",
-    "region": "Europe;Puducherry",
+    "region": "Europe",
     "logo": "https://i.ibb.co/xSgwy63x/Eurotamil-logo-V3.png",
     "url": "https://3.proxy.nellaiiptv.com/DINESH/EURO/index.m3u8?origin=github.com/amazeyourself&token=YAAL",
     "status": "active",
@@ -8715,12 +8715,12 @@
     "kept_url": "https://app.ashokadigital.net/app/eb990565/index.m3u8"
   },
   {
-    "state": "Tamil Nadu",
+    "state": "Sri Lanka",
     "language": "Tamil",
     "tvg_name_ta": "வானம் டிவி",
     "name_eng": "Vaanam TV",
     "group_title": "International",
-    "region": "General",
+    "region": "Sri Lanka",
     "logo": "",
     "url": "https://lanka.vaanam24.com:3712/hybrid/play.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -8930,7 +8930,7 @@
     "tvg_name_ta": "கிளா டிவி",
     "name_eng": "Khila TV",
     "group_title": "PLC",
-    "region": "Bengaluru",
+    "region": "Bengaluru;Karnataka",
     "logo": "https://play-lh.googleusercontent.com/MkFJm5dx2JffnLoxm6H3pa0mF1DnzghVl4fGg4944KOn35vad3rhgGmaMJrxLCvkdAsUVBtjv71i2VdfvZzJ",
     "url": "https://gun.phoenixcreations.online/khilatv/khilatv/playlist.m3u8?origin=github.com/amazeyourself",
     "status": "active",
@@ -9065,7 +9065,7 @@
     "tvg_name_ta": "ಖಿಲಾ ಟಿವಿ",
     "name_eng": "Khila TV",
     "group_title": "PLC",
-    "region": "Bengaluru",
+    "region": "Bengaluru;Karnataka",
     "logo": "https://play-lh.googleusercontent.com/MkFJm5dx2JffnLoxm6H3pa0mF1DnzghVl4fGg4944KOn35vad3rhgGmaMJrxLCvkdAsUVBtjv71i2VdfvZzJ",
     "url": "https://gun.phoenixcreations.online/khilatv/khilatv/playlist.m3u8",
     "status": "active",
@@ -9075,12 +9075,12 @@
     "kept_url": "https://gun.phoenixcreations.online/khilatv/khilatv/playlist.m3u8"
   },
   {
-    "state": "Tamil Nadu",
-    "language": "Tamil",
+    "state": "Karnataka",
+    "language": "Kannada",
     "tvg_name_ta": "ಸಿಟಿ ಚಾನೆಲ್",
     "name_eng": "Citi Channel",
     "group_title": "PLC",
-    "region": "General",
+    "region": "Karnataka",
     "logo": "https://livetv.ashokadigital.net/upload/logo/1756799145_f22cf45b-82ba-480e-b49f-b6dd13221249-removebg-preview.png",
     "url": "https://stream.ashokadigital.net/cititv/cititvhd/index.m3u8",
     "status": "active",
@@ -9094,30 +9094,665 @@
     "language": "Tamil",
     "tvg_name_ta": "Aaryaa TV",
     "name_eng": "Aaryaa TV",
-    "group_title": "Tamil Local TV",
+    "group_title": "Tamil Entertainment",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Mar-11-2026-11_28_56-PM-1-185x278.png",
-    "url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
     "kept_name": "Aaryaa TV",
-    "kept_url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8"
+  },
+  {
+    "state": "Karnataka",
+    "language": "Kannada",
+    "tvg_name_ta": "BTV HD",
+    "name_eng": "BTV HD",
+    "group_title": "Tamil Entertainment",
+    "region": "Karnataka",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-09_10_07-AM-1-185x278.png",
+    "url": "https://live.applelive.in/boobsh/boobsh/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Boobsh TV",
+    "kept_url": "https://live.applelive.in/boobsh/boobsh/index.m3u8"
   },
   {
     "state": "Tamil Nadu",
     "language": "Tamil",
+    "tvg_name_ta": "Box HD",
+    "name_eng": "Box HD",
+    "group_title": "Tamil Entertainment",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/11/Neon-BOX-HD-Wallpaper-1-185x278.png",
+    "url": "https://stream.ottlive.co.in/suriyantvtamil/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Rock TV HD",
+    "kept_url": "https://stream.ottlive.co.in/suriyantvtamil/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "PCN Channel HD",
+    "name_eng": "PCN Channel HD",
+    "group_title": "Tamil Entertainment",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-22-2026-09_16_25-PM-1-185x278.png",
+    "url": "https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "PCN Channel",
+    "kept_url": "https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Retro TV",
+    "name_eng": "Retro TV",
+    "group_title": "Tamil Entertainment",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/06/RetroTV-Neon-Rainbow-Logo-1-185x278.png",
+    "url": "https://sanplayout.xyz/live2/retromusichd/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Retro Music",
+    "kept_url": "https://sanplayout.xyz/live2/retromusichd/playlist.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Rock TV",
+    "name_eng": "Rock TV",
+    "group_title": "Tamil Entertainment",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Mar-11-2026-11_16_01-PM-1-185x278.png",
+    "url": "https://apis.avmediawork.in/tvhls/rocktv.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Rock TV",
+    "kept_url": "https://apis.avmediawork.in/tvhls/rocktv.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Salvation TV",
+    "name_eng": "Salvation TV",
+    "group_title": "Tamil Entertainment",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Apr-30-2025-10_05_22-PM-185x278.png",
+    "url": "https://ktismaservers.in:3902/live/salvationtvlive.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Salvation TV",
+    "kept_url": "https://ktismaservers.in:3902/live/salvationtvlive.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Sana TV HD",
+    "name_eng": "Sana TV HD",
+    "group_title": "Tamil Entertainment",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Oct-18-2025-07_05_58-AM-1-185x278.png",
+    "url": "https://stream.ottlive.co.in/sanatv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Sana TV",
+    "kept_url": "https://stream.ottlive.co.in/sanatv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Subin TV",
+    "name_eng": "Subin TV",
+    "group_title": "Tamil Entertainment",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Mar-11-2026-11_20_45-PM-1-185x278.png",
+    "url": "https://stream.ottlive.co.in/subintvtamil/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Subin TV",
+    "kept_url": "https://stream.ottlive.co.in/subintvtamil/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Suriya TV Tamil",
+    "name_eng": "Suriya TV Tamil",
+    "group_title": "Tamil Entertainment",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Mar-11-2026-11_31_35-PM-1-185x278.png",
+    "url": "https://stream.ottlive.co.in/suryatvtamil/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Suriya TV",
+    "kept_url": "https://stream.ottlive.co.in/suryatvtamil/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "TNSE Tamil",
+    "name_eng": "TNSE Tamil",
+    "group_title": "Tamil Entertainment",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-26-2026-01_21_41-PM-1-185x278.png",
+    "url": "https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "TNSE",
+    "kept_url": "https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8"
+  },
+  {
+    "state": "Canada",
+    "language": "Tamil",
+    "tvg_name_ta": "TVi HD",
+    "name_eng": "TVi HD",
+    "group_title": "Tamil Entertainment",
+    "region": "Canada",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2023/09/ChatGPT-Image-Apr-10-2025-11_20_52-AM-185x278.png",
+    "url": "https://live.cmr24.fm/TVI/HD/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Tamil Vision International",
+    "kept_url": "https://live.cmr24.fm/TVI/HD/playlist.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "7 Green 4K",
+    "name_eng": "7 Green 4K",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-10_22_25-PM-2-185x278.png",
+    "url": "https://account33.livebox.co.in/7GREEN4Khls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "7 Green",
+    "kept_url": "https://account33.livebox.co.in/7GREEN4Khls/live.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "7Star Television",
+    "name_eng": "7Star Television",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-25-2026-11_27_07-PM-1-185x278.png",
+    "url": "https://annainew.livebox.co.in/7startvhls/livestream.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "7Star Television",
+    "kept_url": "https://annainew.livebox.co.in/7startvhls/livestream.m3u8"
+  },
+  {
+    "state": "Canada",
+    "language": "Tamil",
+    "tvg_name_ta": "ATN TV",
+    "name_eng": "ATN TV",
+    "group_title": "Tamil Local TV",
+    "region": "Canada",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-21-2026-12_13_06-PM-1-185x278.png",
+    "url": "https://stream.rojatv.cloud/ATNHD/onecloud/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "ATN [RojaTV]",
+    "kept_url": "https://stream.rojatv.cloud/ATNHD/onecloud/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Aadhavan TV",
+    "name_eng": "Aadhavan TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-10_28_06-PM-1-185x278.png",
+    "url": "https://ipcloud.live/aadhavantv/aadhavanhd/index.m3u8?token=aadhavantv",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Aadhavan TV HD",
+    "kept_url": "https://ipcloud.live/aadhavantv/aadhavanhd/index.m3u8?token=aadhavantv"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Aadvik TV",
+    "name_eng": "Aadvik TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-May-11-2026-09_56_34-PM-1-185x278.png",
+    "url": "https://ipcloud.live/sachintv/aadviktv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Aadvik TV",
+    "kept_url": "https://ipcloud.live/sachintv/aadviktv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Aalayam TV",
+    "name_eng": "Aalayam TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-4-2026-11_11_41-PM-1.png",
+    "url": "https://5dd3981940faa.streamlock.net/aalayamtv/aalayamtv/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Aalayam TV",
+    "kept_url": "https://5dd3981940faa.streamlock.net/aalayamtv/aalayamtv/playlist.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Aaryaa TV",
+    "name_eng": "Aaryaa TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Mar-11-2026-11_28_56-PM-1-185x278.png",
+    "url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Aaryaa TV",
+    "kept_url": "https://stream.ottlive.co.in/aryatvtamil/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Aathi TV",
+    "name_eng": "Aathi TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-26-2026-01_18_27-PM-1-185x278.png",
+    "url": "https://5790d294af2dc.streamlock.net/aathitv/aathitv/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Aathi TV",
+    "kept_url": "https://5790d294af2dc.streamlock.net/aathitv/aathitv/playlist.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Abnaz TV",
+    "name_eng": "Abnaz TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-8-2026-10_47_31-PM-1-185x278.png",
+    "url": "https://live.toponlinetv.com/abnaztv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Abnaz TV",
+    "kept_url": "https://live.toponlinetv.com/abnaztv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Adhiyaman TV",
+    "name_eng": "Adhiyaman TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-5-2026-12_12_27-PM-1-185x278.png",
+    "url": "https://hd.singamcloud.in/adhiyamamtv/adhiyamamtv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Adhiyamaan TV",
+    "kept_url": "https://hd.singamcloud.in/adhiyamamtv/adhiyamamtv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Alpha TV",
+    "name_eng": "Alpha TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-4-2026-11_37_10-PM-1.png",
+    "url": "https://bk7l2z5nlx53-hls-live.5centscdn.com/alpha/55f071ebe5152828fdcc330c765659ea.sdp/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Alpha TV",
+    "kept_url": "https://bk7l2z5nlx53-hls-live.5centscdn.com/alpha/55f071ebe5152828fdcc330c765659ea.sdp/playlist.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Amma TV",
+    "name_eng": "Amma TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-25-2026-11_28_28-PM-1-185x278.png",
+    "url": "https://annainew.livebox.co.in/ammatvhls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Amma TV",
+    "kept_url": "https://annainew.livebox.co.in/ammatvhls/live.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Amma Vision",
+    "name_eng": "Amma Vision",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-10-2025-09_32_32-PM-1-185x278.png",
+    "url": "https://view.rcserver.in/tmp_hls19/ammavision/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Amma Vision",
+    "kept_url": "https://view.rcserver.in/tmp_hls19/ammavision/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Annai TV",
+    "name_eng": "Annai TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Mar-2-2026-11_28_14-AM-1-185x278.png",
+    "url": "https://annainew.livebox.co.in/annailivehls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Annai TV",
+    "kept_url": "https://annainew.livebox.co.in/annailivehls/live.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Apple TV Marthandam",
+    "name_eng": "Apple TV Marthandam",
+    "group_title": "Tamil Local TV",
+    "region": "Marthandam;Kanyakumari",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-27-2026-09_35_47-AM-1-185x278.png",
+    "url": "https://web.applelive.in/stream/appletv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Apple TV Marthandam",
+    "kept_url": "https://web.applelive.in/stream/appletv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Arighni TV",
+    "name_eng": "Arighni TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-24-2026-09_35_26-PM-1-185x278.png",
+    "url": "https://dmtv.iptv.pics/live/dmtv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Arighni TV",
+    "kept_url": "https://dmtv.iptv.pics/live/dmtv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "BSC Old",
+    "name_eng": "BSC Old",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-10-2025-10_26_07-PM-1-185x278.png",
+    "url": "https://app.ashokadigital.net/app/dd82e91b/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "BSC Old",
+    "kept_url": "https://app.ashokadigital.net/app/dd82e91b/index.m3u8"
+  },
+  {
+    "state": "Karnataka",
+    "language": "Kannada",
     "tvg_name_ta": "BTV HD",
     "name_eng": "BTV HD",
     "group_title": "Tamil Local TV",
-    "region": "General",
+    "region": "Karnataka",
     "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-09_10_07-AM-1-185x278.png",
-    "url": "https://live.applelive.in/boobsh/boobsh/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://live.applelive.in/boobsh/boobsh/index.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
-    "kept_name": "BTV HD",
-    "kept_url": "https://live.applelive.in/boobsh/boobsh/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_name": "Boobsh TV",
+    "kept_url": "https://live.applelive.in/boobsh/boobsh/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Bright Simrose TV",
+    "name_eng": "Bright Simrose TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-24-2025-10_31_54-AM-1-185x278.png",
+    "url": "https://notvstream.in/brightsimrosetv/brightsimrosetv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Bright Simrose TV",
+    "kept_url": "https://notvstream.in/brightsimrosetv/brightsimrosetv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Devi TV",
+    "name_eng": "Devi TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_17_35-PM-1.png",
+    "url": "https://app.ashokadigital.net/app/7086d917/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Devi TV",
+    "kept_url": "https://app.ashokadigital.net/app/7086d917/index.m3u8?origin=github.com/amazeyourself"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "EET TV",
+    "name_eng": "EET TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2021/07/ChatGPT-Image-Apr-10-2025-01_28_23-PM-185x278.png",
+    "url": "https://eu.streamjo.com/eetlive/eettv.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "EET TV",
+    "kept_url": "https://eu.streamjo.com/eetlive/eettv.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Eagle TV",
+    "name_eng": "Eagle TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-21-2025-09_27_59-AM-1-185x278.png",
+    "url": "https://rtmp.bmlive.net/bms/eagletv/stream.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Eagle TV Namakkal",
+    "kept_url": "https://rtmp.bmlive.net/bms/eagletv/stream.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Emperor TV",
+    "name_eng": "Emperor TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-19-2025-04_32_25-PM-1-185x278.png",
+    "url": "https://rtmp.bmlive.net/bms/emperortv/stream.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Emperor TV",
+    "kept_url": "https://rtmp.bmlive.net/bms/emperortv/stream.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9127,12 +9762,54 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-24-2026-09_39_04-AM-1-185x278.png",
-    "url": "https://mproxy.keralive.workers.dev/http://eyetv.live.mystreams.in/live/eyetv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://mproxy.keralive.workers.dev/http://eyetv.live.mystreams.in/live/eyetv/index.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
     "kept_name": "Eye TV HD",
-    "kept_url": "https://mproxy.keralive.workers.dev/http://eyetv.live.mystreams.in/live/eyetv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_url": "https://mproxy.keralive.workers.dev/http://eyetv.live.mystreams.in/live/eyetv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Fort Channels",
+    "name_eng": "Fort Channels",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-17-2026-02_02_42-PM-1-185x278.png",
+    "url": "https://stream.onecloudlive.in/forttv/fortchannel/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Fort Channels",
+    "kept_url": "https://stream.onecloudlive.in/forttv/fortchannel/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Gem TV",
+    "name_eng": "Gem TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-25-2025-05_20_49-PM-1-185x278.png",
+    "url": "https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "GEM TV HD",
+    "kept_url": "https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9142,12 +9819,111 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-20-2026-10_20_23-AM-1-185x278.png",
-    "url": "https://sanplayout.xyz/live2/idhayamtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://sanplayout.xyz/live2/idhayamtv/index.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
     "kept_name": "Idhayam TV",
-    "kept_url": "https://sanplayout.xyz/live2/idhayamtv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_url": "https://sanplayout.xyz/live2/idhayamtv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Irattaipaathai TV",
+    "name_eng": "Irattaipaathai TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-17-2025-06_56_29-AM-1-185x278.png",
+    "url": "https://account31.livebox.co.in/IRATTAIPAATHAITVhls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Irattaipaathai TV",
+    "kept_url": "https://account31.livebox.co.in/IRATTAIPAATHAITVhls/live.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "JRP TV HD",
+    "name_eng": "JRP TV HD",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Aug-29-2026-11_31_11-PM-1.png",
+    "url": "https://ipcloud.live/jrptv/jrphd/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "JRP TV",
+    "kept_url": "https://ipcloud.live/jrptv/jrphd/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Jayam TV Namakkal",
+    "name_eng": "Jayam TV Namakkal",
+    "group_title": "Tamil Local TV",
+    "region": "Namakkal",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-19-2025-04_55_57-PM-1-185x278.png",
+    "url": "https://rtmp.bmlive.net/bms/jayamtv/stream.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Jayam TV Namakkal",
+    "kept_url": "https://rtmp.bmlive.net/bms/jayamtv/stream.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Jayam TV Trichy",
+    "name_eng": "Jayam TV Trichy",
+    "group_title": "Tamil Local TV",
+    "region": "Trichy",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-27-2026-09_19_07-AM-1-185x278.png",
+    "url": "https://live.onecloudlive.in/jmhd/jmtv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Jayam TV Trichy",
+    "kept_url": "https://live.onecloudlive.in/jmhd/jmtv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Jith TV",
+    "name_eng": "Jith TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-10-2025-07_52_39-AM-1-185x278.png",
+    "url": "https://sscloud7.com/live/jithtv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Jith TV",
+    "kept_url": "https://sscloud7.com/live/jithtv/index.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9157,12 +9933,301 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-9-2026-04_56_29-PM-1-185x278.png",
-    "url": "https://rtmp.bmlive.net/bms/kcmusic/stream.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://rtmp.bmlive.net/bms/kcmusic/stream.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
     "kept_name": "KC Music",
-    "kept_url": "https://rtmp.bmlive.net/bms/kcmusic/stream.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_url": "https://rtmp.bmlive.net/bms/kcmusic/stream.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "KC TV Coimbatore",
+    "name_eng": "KC TV Coimbatore",
+    "group_title": "Tamil Local TV",
+    "region": "Coimbatore",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-May-11-2026-09_41_42-PM-1-185x278.png",
+    "url": "https://rtmp.bmlive.net/bms/kctv/stream.m3u8?origin=github.com/amazeyourself",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "KC TV",
+    "kept_url": "https://rtmp.bmlive.net/bms/kctv/stream.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "MDN TV",
+    "name_eng": "MDN TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-10_27_06-PM-1-185x278.png",
+    "url": "https://account18.livebox.co.in/IMAGESEQUENCEhls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "MDN TV",
+    "kept_url": "https://account18.livebox.co.in/IMAGESEQUENCEhls/live.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "MN Music",
+    "name_eng": "MN Music",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2021/04/ChatGPT-Image-Sep-23-2025-08_02_37-AM-1-185x278.png",
+    "url": "https://mntv.livebox.co.in/musichls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "MN Music",
+    "kept_url": "https://mntv.livebox.co.in/musichls/live.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "MN TV",
+    "name_eng": "MN TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2021/04/ChatGPT-Image-Jan-11-2026-07_34_35-AM-1-185x278.png",
+    "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "MN TV",
+    "kept_url": "https://mntv.livebox.co.in/mntvhls/live.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "MTV Chennai",
+    "name_eng": "MTV Chennai",
+    "group_title": "Tamil Local TV",
+    "region": "Chennai",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-25-2026-05_51_29-PM-1-185x278.png",
+    "url": "https://stream.ashokadigital.net/mtvlive/mtvlive/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "MTV Virudhunagar",
+    "kept_url": "https://stream.ashokadigital.net/mtvlive/mtvlive/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Madurai Arasi TV",
+    "name_eng": "Madurai Arasi TV",
+    "group_title": "Tamil Local TV",
+    "region": "Madurai",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/06/ChatGPT-Image-Jun-18-2026-12_00_41-PM-1-185x278.png",
+    "url": "https://app.xstream.onecloudlive.in/maduraiarasi/livestream/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Madurai Arasi TV",
+    "kept_url": "https://app.xstream.onecloudlive.in/maduraiarasi/livestream/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Manasu TV",
+    "name_eng": "Manasu TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-25-2025-05_26_22-PM-1-185x278.png",
+    "url": "https://stream6.livebox.co.in/manasutvhls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Manasu TV",
+    "kept_url": "https://stream6.livebox.co.in/manasutvhls/live.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Maniway TV",
+    "name_eng": "Maniway TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-22-2025-08_11_15-PM-1-185x278.png",
+    "url": "https://live.singamcloud.in/bsctv/bsctv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Maniway TV",
+    "kept_url": "https://live.singamcloud.in/bsctv/bsctv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Matha TV",
+    "name_eng": "Matha TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-31-2025-11_31_00-AM-1-185x278.png",
+    "url": "https://live.mathatv.in/mathatv/mathatv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Matha TV",
+    "kept_url": "https://live.mathatv.in/mathatv/mathatv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Mei Alai TV",
+    "name_eng": "Mei Alai TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-14-2026-07_54_49-AM-1.png",
+    "url": "https://meialai.iptelevishion.com/meialai/2/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Mei Alai TV",
+    "kept_url": "https://meialai.iptelevishion.com/meialai/2/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Moon TV HD",
+    "name_eng": "Moon TV HD",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-May-11-2026-09_46_15-PM-1-185x278.png",
+    "url": "https://live.sscloud7.in/live/moontv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Moon TV",
+    "kept_url": "https://live.sscloud7.in/live/moontv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Nijam TV",
+    "name_eng": "Nijam TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/11/Glossy-Golden-Tamil-Logo-Poster-1-185x278.png",
+    "url": "https://nijamtv.nijamtv.org/live/nijamtv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Nijam TV",
+    "kept_url": "https://nijamtv.nijamtv.org/live/nijamtv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Nila TV",
+    "name_eng": "Nila TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/NILATV-185x278.png",
+    "url": "https://live.olidigital.in/nilatv/nilatv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Nila TV Pannur",
+    "kept_url": "https://live.olidigital.in/nilatv/nilatv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Oli TV HD",
+    "name_eng": "Oli TV HD",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/Tamil-TV-channel-logo-design-1-185x278.png",
+    "url": "https://live.olidigital.in/olitv/olitv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Oli TV",
+    "kept_url": "https://live.olidigital.in/olitv/olitv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Oscar TV",
+    "name_eng": "Oscar TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-10-2025-12_52_23-PM-1-185x278.png",
+    "url": "https://account21.livebox.co.in/oscartvhls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Oscar TV",
+    "kept_url": "https://account21.livebox.co.in/oscartvhls/live.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9172,12 +10237,73 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-22-2026-09_16_25-PM-1-185x278.png",
-    "url": "https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
-    "kept_name": "PCN Channel HD",
-    "kept_url": "https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_name": "PCN Channel",
+    "kept_url": "https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Prime TV",
+    "name_eng": "Prime TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-3-2025-09_55_35-PM-1-185x278.png",
+    "url": "https://live.applelive.in/primetv/primetv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Prime TV",
+    "kept_url": "https://live.applelive.in/primetv/primetv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "RJ Tamil TV",
+    "name_eng": "RJ Tamil TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-10_25_51-PM-1-185x278.png",
+    "url": "https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "RJ Tamil",
+    "kept_url": "https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Ragam TV",
+    "name_eng": "Ragam TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-20-2025-10_38_39-AM-1-185x278.png",
+    "url": "https://account26.livebox.co.in/RAGAMMTPhls/live.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Ragam TV",
+    "kept_url": "https://account26.livebox.co.in/RAGAMMTPhls/live.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9187,12 +10313,35 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2026/06/RetroTV-Neon-Rainbow-Logo-1-185x278.png",
-    "url": "https://sanplayout.xyz/live2/retromusichd/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://sanplayout.xyz/live2/retromusichd/playlist.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
-    "kept_name": "Retro TV",
-    "kept_url": "https://sanplayout.xyz/live2/retromusichd/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_name": "Retro Music",
+    "kept_url": "https://sanplayout.xyz/live2/retromusichd/playlist.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Right TV",
+    "name_eng": "Right TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-18-2026-05_01_16-PM-1-185x278.png",
+    "url": "https://srv-i.maduraiiptv.in/live/righttv-sd/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Right TV",
+    "kept_url": "https://srv-i.maduraiiptv.in/live/righttv-sd/index.m3u8?origin=github.com/amazeyourself"
   },
   {
     "state": "Tamil Nadu",
@@ -9202,12 +10351,16 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Mar-11-2026-11_16_01-PM-1-185x278.png",
-    "url": "https://apis.avmediawork.in/tvhls/rocktv.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://apis.avmediawork.in/tvhls/rocktv.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
     "kept_name": "Rock TV",
-    "kept_url": "https://apis.avmediawork.in/tvhls/rocktv.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_url": "https://apis.avmediawork.in/tvhls/rocktv.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9217,12 +10370,16 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-09_15_14-AM-1-185x278.png",
-    "url": "https://ssai.adstudio.runn.media/manifest/live/runntv/rojamov/runntv/master.m3u8?&w=1920&h=1080&cb=1796184826684_54212&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Movies&channel_name=ROJA%2520MOVIES&language=&content_title=&content_genre=Movies&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://ssai.adstudio.runn.media/manifest/live/runntv/rojamov/runntv/master.m3u8?&w=1920&h=1080&cb=1796184826684_54212&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Movies&channel_name=ROJA%2520MOVIES&language=&content_title=&content_genre=Movies&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
     "kept_name": "Roja Movies",
-    "kept_url": "https://ssai.adstudio.runn.media/manifest/live/runntv/rojamov/runntv/master.m3u8?&w=1920&h=1080&cb=1796184826684_54212&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Movies&channel_name=ROJA%2520MOVIES&language=&content_title=&content_genre=Movies&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_url": "https://ssai.adstudio.runn.media/manifest/live/runntv/rojamov/runntv/master.m3u8?&w=1920&h=1080&cb=1796184826684_54212&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Movies&channel_name=ROJA%2520MOVIES&language=&content_title=&content_genre=Movies&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be"
   },
   {
     "state": "Tamil Nadu",
@@ -9232,27 +10389,111 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-09_15_01-AM-1-185x278.png",
-    "url": "https://ssai.adstudio.runn.media/manifest/live/runntv/rojatv/runntv/master.m3u8?&w=1920&h=1080&cb=1796184996884_96750&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Entertainment&channel_name=ROJA%2520TV&language=&content_title=&content_genre=Entertainment&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://ssai.adstudio.runn.media/manifest/live/runntv/rojatv/runntv/master.m3u8?&w=1920&h=1080&cb=1796184996884_96750&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Entertainment&channel_name=ROJA%2520TV&language=&content_title=&content_genre=Entertainment&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
     "kept_name": "Roja TV",
-    "kept_url": "https://ssai.adstudio.runn.media/manifest/live/runntv/rojatv/runntv/master.m3u8?&w=1920&h=1080&cb=1796184996884_96750&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Entertainment&channel_name=ROJA%2520TV&language=&content_title=&content_genre=Entertainment&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_url": "https://ssai.adstudio.runn.media/manifest/live/runntv/rojatv/runntv/master.m3u8?&w=1920&h=1080&cb=1796184996884_96750&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Entertainment&channel_name=ROJA%2520TV&language=&content_title=&content_genre=Entertainment&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be"
   },
   {
     "state": "Tamil Nadu",
     "language": "Tamil",
+    "tvg_name_ta": "Ruhasha TV",
+    "name_eng": "Ruhasha TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-28-2026-10_47_53-PM-1-185x278.png",
+    "url": "https://live.applelive.in/ruhashatv/ruhashatv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Ruhasha TV",
+    "kept_url": "https://live.applelive.in/ruhashatv/ruhashatv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "SSS HD",
+    "name_eng": "SSS HD",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_33_39-PM-1.png",
+    "url": "https://app.ashokadigital.net/app/74f6070c/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "SSS TV",
+    "kept_url": "https://app.ashokadigital.net/app/74f6070c/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Sachin TV",
+    "name_eng": "Sachin TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-21-2025-10_13_43-AM-1-185x278.png",
+    "url": "https://live3.onecloudlive.in/sachintv/sarvikhd/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Sarvik TV",
+    "kept_url": "https://live3.onecloudlive.in/sachintv/sarvikhd/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Sailam TV",
+    "name_eng": "Sailam TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-14-2025-06_16_10-PM-1-185x278.png",
+    "url": "https://stream.onecloudlive.in/sailamtv/sailamtv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Sailam TV",
+    "kept_url": "https://stream.onecloudlive.in/sailamtv/sailamtv/index.m3u8"
+  },
+  {
+    "state": "Maharashtra",
+    "language": "Hindi",
     "tvg_name_ta": "Sana Plus HD",
     "name_eng": "Sana Plus HD",
     "group_title": "Tamil Local TV",
-    "region": "General",
+    "region": "Mumbai;Maharashtra",
     "logo": "https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Oct-18-2025-07_07_00-AM-1-185x278.png",
-    "url": "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
     "kept_name": "Sana Plus HD",
-    "kept_url": "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_url": "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9262,12 +10503,35 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Oct-18-2025-07_05_58-AM-1-185x278.png",
-    "url": "https://stream.ottlive.co.in/sanatv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://stream.ottlive.co.in/sanatv/index.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
-    "kept_name": "Sana TV HD",
-    "kept_url": "https://stream.ottlive.co.in/sanatv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_name": "Sana TV",
+    "kept_url": "https://stream.ottlive.co.in/sanatv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Santhiya TV Kumbakonam",
+    "name_eng": "Santhiya TV Kumbakonam",
+    "group_title": "Tamil Local TV",
+    "region": "Kumbakonam;Thanjavur",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-10_10_46-PM-1-185x278.png",
+    "url": "https://stream.onecloudlive.in/santhiyatv/santhiyatvhd/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Santhiya TV",
+    "kept_url": "https://stream.onecloudlive.in/santhiyatv/santhiyatvhd/index.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9277,12 +10541,187 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-10_02_57-PM-1-185x278.png",
-    "url": "https://live3.onecloudlive.in/sachintv/sarvikhd/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://live3.onecloudlive.in/sachintv/sarvikhd/index.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
-    "kept_name": "Sachin TV",
-    "kept_url": "https://live3.onecloudlive.in/sachintv/sarvikhd/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_name": "Sarvik TV",
+    "kept_url": "https://live3.onecloudlive.in/sachintv/sarvikhd/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Selva Tamil TV",
+    "name_eng": "Selva Tamil TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/02/ChatGPT-Image-Feb-1-2026-09_42_51-AM-1-185x278.png",
+    "url": "https://stream.sscloud7.in/live/selvatamiltv/index.mpd",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://b4uplay.com/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Selva Tamil TV",
+    "kept_url": "https://stream.sscloud7.in/live/selvatamiltv/index.mpd"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Shakthi Channel",
+    "name_eng": "Shakthi Channel",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-30-2026-10_11_32-AM-1-185x278.png",
+    "url": "https://cloudstream4k.com/shakthihd/bsk/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Shakthi Channel",
+    "kept_url": "https://cloudstream4k.com/shakthihd/bsk/playlist.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Shalini TV",
+    "name_eng": "Shalini TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-20-2025-10_30_43-AM-1-185x278.png",
+    "url": "https://app.ashokadigital.net/app/55c65ef4/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Shalini TV Kanchipuram",
+    "kept_url": "https://app.ashokadigital.net/app/55c65ef4/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Shalini TV",
+    "name_eng": "Shalini TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-21-2025-09_46_39-AM-1-185x278.png",
+    "url": "https://ipcloud.live/shalinitv/shalinitv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Shalini TV Tiruvannamalai",
+    "kept_url": "https://ipcloud.live/shalinitv/shalinitv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Silver Sat Media",
+    "name_eng": "Silver Sat Media",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-30-2026-12_16_34-AM-1.png",
+    "url": "https://sanplayout.xyz/live2/silversatmedia/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Silver Sat Media",
+    "kept_url": "https://sanplayout.xyz/live2/silversatmedia/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Sky Plus TV",
+    "name_eng": "Sky Plus TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-18-2025-06_24_40-PM-1-185x278.png",
+    "url": "https://ipcloud.live/skytv/skytv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Sky Plus TV",
+    "kept_url": "https://ipcloud.live/skytv/skytv/index.m3u8"
+  },
+  {
+    "state": "Maharashtra",
+    "language": "Hindi",
+    "tvg_name_ta": "Smart Sri TV",
+    "name_eng": "Smart Sri TV",
+    "group_title": "Tamil Local TV",
+    "region": "Mumbai;Maharashtra",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-25-2026-01_45_57-PM-1-185x278.png",
+    "url": "https://mumbai-edge.smartplaytv.in/smartsri/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Smart Sri",
+    "kept_url": "https://mumbai-edge.smartplaytv.in/smartsri/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Spice TV",
+    "name_eng": "Spice TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-29-2026-11_48_00-PM-1.png",
+    "url": "https://stream.onecloudlive.in/spicetv/spicetv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Channel Spice",
+    "kept_url": "https://stream.onecloudlive.in/spicetv/spicetv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Star Media",
+    "name_eng": "Star Media",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-30-2026-03_49_26-PM-1-185x278.png",
+    "url": "https://rtmp.notvstream.in/starmedia/starmedia/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Star Media",
+    "kept_url": "https://rtmp.notvstream.in/starmedia/starmedia/index.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9292,12 +10731,16 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Mar-11-2026-11_20_45-PM-1-185x278.png",
-    "url": "https://stream.ottlive.co.in/subintvtamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://stream.ottlive.co.in/subintvtamil/index.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
     "kept_name": "Subin TV",
-    "kept_url": "https://stream.ottlive.co.in/subintvtamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_url": "https://stream.ottlive.co.in/subintvtamil/index.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9307,12 +10750,35 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Mar-11-2026-11_31_35-PM-1-185x278.png",
-    "url": "https://stream.ottlive.co.in/suryatvtamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://stream.ottlive.co.in/suryatvtamil/index.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
-    "kept_name": "Suriya TV Tamil",
-    "kept_url": "https://stream.ottlive.co.in/suryatvtamil/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_name": "Suriya TV",
+    "kept_url": "https://stream.ottlive.co.in/suryatvtamil/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Suriyan TV",
+    "name_eng": "Suriyan TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-11-2025-03_56_21-PM-1-185x278.png",
+    "url": "https://view.rcserver.in/tmp_hls9/suriyantv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Suriyan TV Karur",
+    "kept_url": "https://view.rcserver.in/tmp_hls9/suriyantv/index.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9322,12 +10788,35 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-26-2026-01_21_41-PM-1-185x278.png",
-    "url": "https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
-    "kept_name": "TNSE Tamil",
-    "kept_url": "https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_name": "TNSE",
+    "kept_url": "https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Tamil Oli TV",
+    "name_eng": "Tamil Oli TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/oli-1-185x278.png",
+    "url": "https://view.rcserver.in/tmp_hls7/tamilolitv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Tamil Oli TV",
+    "kept_url": "https://view.rcserver.in/tmp_hls7/tamilolitv/index.m3u8"
   },
   {
     "state": "Tamil Nadu",
@@ -9337,26 +10826,72 @@
     "group_title": "Tamil Local TV",
     "region": "General",
     "logo": "https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-08_57_34-AM-1-185x278.png",
-    "url": "https://cd198.anystream.uk:9092/kaneen/thailive/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "url": "https://cd198.anystream.uk:9092/kaneen/thailive/playlist.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
     "kept_name": "Thaai TV",
-    "kept_url": "https://cd198.anystream.uk:9092/kaneen/thailive/playlist.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_url": "https://cd198.anystream.uk:9092/kaneen/thailive/playlist.m3u8"
+  },
+  {
+    "state": "Maharashtra",
+    "language": "Hindi",
+    "tvg_name_ta": "UTV HD",
+    "name_eng": "UTV HD",
+    "group_title": "Tamil Local TV",
+    "region": "Mumbai;Maharashtra",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Mar-11-2026-11_27_27-PM-1-185x278.png",
+    "url": "https://mumbai-edge.smartplaytv.in/utv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "UTV HD",
+    "kept_url": "https://mumbai-edge.smartplaytv.in/utv/index.m3u8"
   },
   {
     "state": "Tamil Nadu",
     "language": "Tamil",
-    "tvg_name_ta": "UTV HD",
-    "name_eng": "UTV HD",
+    "tvg_name_ta": "Veerali TV",
+    "name_eng": "Veerali TV",
     "group_title": "Tamil Local TV",
     "region": "General",
-    "logo": "https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Mar-11-2026-11_27_27-PM-1-185x278.png",
-    "url": "https://mumbai-edge.smartplaytv.in/utv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-06_45_44-PM-1-185x278.png",
+    "url": "https://ipcloud.live/veerali/veeralitv/index.m3u8",
     "status": "active",
     "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
     "duplicate_reason": "same_url",
-    "kept_name": "UTV HD",
-    "kept_url": "https://mumbai-edge.smartplaytv.in/utv/index.m3u8|Referer=https%3A//bhoomtv.me/&User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/122.0.0.0%20Safari/537.36"
+    "kept_name": "Veerali TV",
+    "kept_url": "https://ipcloud.live/veerali/veeralitv/index.m3u8"
+  },
+  {
+    "state": "Tamil Nadu",
+    "language": "Tamil",
+    "tvg_name_ta": "Vinayaga TV",
+    "name_eng": "Vinayaga TV",
+    "group_title": "Tamil Local TV",
+    "region": "General",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_28_39-PM-1.png",
+    "url": "https://app.ashokadigital.net/app/9d60f10e/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    },
+    "duplicate_reason": "same_url",
+    "kept_name": "Vinayaga TV",
+    "kept_url": "https://app.ashokadigital.net/app/9d60f10e/index.m3u8?origin=github.com/amazeyourself"
   }
 ]

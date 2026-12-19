@@ -1,41 +1,139 @@
 [
   {
     "id": "46",
-    "state": "India",
+    "state": "Maharashtra",
     "language": "Hindi",
     "tvg_name_ta": "ஜெம் டிவி HD",
     "name_eng": "GEM TV HD",
     "group_title": "News",
-    "region": "State-Wide;Thane",
+    "region": "Thane;Maharashtra",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/GemTV.png",
     "url": "https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8",
     "status": "active",
-    "active": true
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    }
   },
   {
     "id": "47",
-    "state": "India",
+    "state": "Maharashtra",
     "language": "Hindi",
     "tvg_name_ta": "ஜெம் டிவி",
     "name_eng": "GEM TV",
     "group_title": "News",
-    "region": "State-Wide;Thane",
+    "region": "Thane;Maharashtra",
     "logo": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/refs/heads/main/logos/GemTV.png",
     "url": "http://gem.inet.moe/live/gemtv/index.m3u8",
     "status": "active",
     "active": true
   },
   {
-    "id": "534",
-    "state": "India",
+    "id": "831",
+    "state": "Maharashtra",
     "language": "Hindi",
-    "tvg_name_ta": "சூரியன் டிவி (கனடா)",
-    "name_eng": "Sooriyan TV",
-    "group_title": "International",
-    "region": "Lucknow",
+    "tvg_name_ta": "KMM",
+    "name_eng": "KMM",
+    "group_title": "PLC",
+    "region": "Mumbai;Maharashtra",
     "logo": "",
-    "url": "https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8",
+    "url": "https://mumbai-edge.smartplaytv.in/namcity2/index.m3u8",
     "status": "active",
     "active": true
+  },
+  {
+    "id": "835",
+    "state": "Maharashtra",
+    "language": "Hindi",
+    "tvg_name_ta": "ಸಿರಿ",
+    "name_eng": "Siri TV",
+    "group_title": "PLC",
+    "region": "Mumbai;Maharashtra",
+    "logo": "https://livetv.ashokadigital.net/upload/logo/1784650362_608.png",
+    "url": "https://mumbai-edge.smartplaytv.in/Siri/index.m3u8",
+    "status": "active",
+    "active": true
+  },
+  {
+    "id": "859",
+    "state": "Maharashtra",
+    "language": "Hindi",
+    "tvg_name_ta": "ರಿಪಬ್ಲಿಕ್ ಕನ್ನಡ",
+    "name_eng": "Republic Kannada",
+    "group_title": "PLC",
+    "region": "Mumbai;Maharashtra",
+    "logo": "",
+    "url": "https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8",
+    "status": "active",
+    "active": true
+  },
+  {
+    "id": "878",
+    "state": "Maharashtra",
+    "language": "Hindi",
+    "tvg_name_ta": "7S Music",
+    "name_eng": "7S Music",
+    "group_title": "Tamil Entertainment",
+    "region": "Mumbai;Maharashtra",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-16-2025-09_02_59-AM-1-185x278.png",
+    "url": "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "879",
+    "state": "India",
+    "language": "Hindi",
+    "tvg_name_ta": "Aastha Tamil",
+    "name_eng": "Aastha Tamil",
+    "group_title": "Tamil Entertainment",
+    "region": "India",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2023/12/ChatGPT-Image-Apr-10-2025-11_55_24-AM-185x278.png",
+    "url": "https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "913",
+    "state": "Maharashtra",
+    "language": "Hindi",
+    "tvg_name_ta": "Sana Plus HD",
+    "name_eng": "Sana Plus HD",
+    "group_title": "Tamil Entertainment",
+    "region": "Mumbai;Maharashtra",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Oct-18-2025-07_07_00-AM-1-185x278.png",
+    "url": "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    }
+  },
+  {
+    "id": "921",
+    "state": "Maharashtra",
+    "language": "Hindi",
+    "tvg_name_ta": "UTV HD",
+    "name_eng": "UTV HD",
+    "group_title": "Tamil Entertainment",
+    "region": "Mumbai;Maharashtra",
+    "logo": "https://bhoomtv.org/wp-content/uploads/2025/04/ChatGPT-Image-Mar-11-2026-11_27_27-PM-1-185x278.png",
+    "url": "https://mumbai-edge.smartplaytv.in/utv/index.m3u8",
+    "status": "active",
+    "active": true,
+    "http_headers": {
+      "Referer": "https://bhoomtv.me/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    }
   }
 ]
