@@ -19,20 +19,23 @@ from pathlib import Path
 INPUT_RAW_FILE = Path("channels_raw.json")
 FALLBACK_RAW_FILE = Path("sources/channels_raw.json")
 DUPLICATES_FILE = Path("duplicates.json")
+HEALTH_FILE = Path("channel_health.json")
 
 OUTPUT_LIVE_JSON = Path("channels.json")
 OUTPUT_SLOW_JSON = Path("channels_slow_network.json")
 OUTPUT_SPEED_JSON = Path("channels_speed_network.json")
 OUTPUT_DEAD_JSON = Path("dead_channels.json")
 OUTPUT_STATUS_JSON = Path("status.json")
-OLD_EXTRA_DIR = Path("live_by_language")
 
-MAX_WORKERS = 30
-PER_DOMAIN_MAX = 3               # ஒரே சர்வருக்கு அதிகபட்சம் 3 இணைப்புகள் (timeout/ban தடுக்க)
+# Android Termux & வீட்டு Wi-Fi-க்கு ஏற்ற அமைப்பு
+MAX_WORKERS = 20
+PER_DOMAIN_MAX = 3
+MAX_M3U8_BYTES = 524288          # 512 KB (48KB வெட்டுப் பிழையை நீக்கும்)
 TIMEOUT_FIRST = 10
 TIMEOUT_RETRY = 14
 FFPROBE_TIMEOUT = 9
 MIN_PASS_THRESHOLD = 10
+MAX_TEMP_STRIKES = 3             # முன்பு ஓடிய சேனல் தொடர்ந்து 3 முறை தோற்றால் மட்டுமே நீக்கப்படும்
 
 SLOW_MAX_BITRATE_KBPS = 1200
 SLOW_ABR_MIN_BITRATE_KBPS = 900
@@ -79,17 +82,25 @@ def make_opener() -> urllib.request.OpenerDirector:
     )
 
 
+def clean_stream_url(url: str) -> str:
+    """URL இடைவெளி மற்றும் இரட்டை '?' பிழைகளைச் சுத்தப்படுத்தும்."""
+    url = (url or "").strip().replace(" ", "%20")
+    if url.count("?") > 1:
+        first, rest = url.split("?", 1)
+        url = first + "?" + rest.replace("?", "&")
+    return url
+
+
 def build_headers(user_agent: str, url: str, with_referer: bool = False, extra: dict | None = None) -> dict:
     headers = {
         "User-Agent": user_agent,
         "Accept": "*/*",
         "Connection": "close",
     }
+    # Origin ஹெடரைத் தவிர்த்து Referer மட்டும் தேவையானபோது அனுப்பும் (http_400 தவிர்க்க)
     if with_referer:
         parsed = urllib.parse.urlparse(url)
-        origin = f"{parsed.scheme}://{parsed.netloc}"
-        headers["Referer"] = origin + "/"
-        headers["Origin"] = origin
+        headers["Referer"] = f"{parsed.scheme}://{parsed.netloc}/"
     if extra:
         headers.update(extra)
     return headers
@@ -99,12 +110,12 @@ def fetch_bytes(
     opener: urllib.request.OpenerDirector,
     url: str,
     user_agent: str,
-    max_bytes: int = 32768,
+    max_bytes: int = MAX_M3U8_BYTES,
     timeout: int = TIMEOUT_FIRST,
     with_referer: bool = False,
     extra_headers: dict | None = None,
 ) -> tuple[int, str, bytes, str, float, float]:
-    safe_url = url.replace(" ", "%20")
+    safe_url = clean_stream_url(url)
     req = urllib.request.Request(safe_url, headers=build_headers(user_agent, safe_url, with_referer, extra_headers))
     t0 = time.perf_counter()
     with opener.open(req, timeout=timeout) as resp:
@@ -158,6 +169,7 @@ def probe_with_ffprobe(url: str, user_agent: str = UA_PLAYER, timeout: int = FFP
     if not HAS_FFPROBE:
         return {"ok": False}
 
+    safe_url = clean_stream_url(url)
     cmd = [
         "ffprobe",
         "-v", "error",
@@ -167,12 +179,12 @@ def probe_with_ffprobe(url: str, user_agent: str = UA_PLAYER, timeout: int = FFP
         "-analyzeduration", "3000000",
         "-probesize", "2000000",
     ]
-    if url.startswith(("http://", "https://")):
+    if safe_url.startswith(("http://", "https://")):
         ua = (extra_headers or {}).get("User-Agent", user_agent)
         cmd += ["-user_agent", ua, "-rw_timeout", str(timeout * 1_000_000)]
         if extra_headers and extra_headers.get("Referer"):
             cmd += ["-headers", f"Referer: {extra_headers['Referer']}\r\n"]
-    cmd.append(url)
+    cmd.append(safe_url)
 
     t0 = time.perf_counter()
     try:
@@ -210,15 +222,15 @@ def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool, ex
     opener = make_opener()
     try:
         status, ctype, data, final_url, latency_ms, speed_kbps = fetch_bytes(
-            opener, url, user_agent=user_agent, max_bytes=49152, timeout=timeout,
+            opener, url, user_agent=user_agent, max_bytes=MAX_M3U8_BYTES, timeout=timeout,
             with_referer=with_referer, extra_headers=extra_headers
         )
         if status >= 400 or not data:
-            return {"ok": False, "reason": f"http_{status}", "retryable": status not in (404, 410)}
+            return {"ok": False, "reason": f"http_{status}", "retryable": status not in (404, 410), "permanent": status in (404, 410)}
 
         head_lower = data[:400].decode("utf-8", errors="ignore").lower().lstrip()
         if head_lower.startswith(("<!doctype html", "<html")):
-            return {"ok": False, "reason": "html_error_page", "retryable": False}
+            return {"ok": False, "reason": "html_error_page", "retryable": False, "permanent": True}
 
         # 1. HLS (.m3u8)
         if "#extm3u" in head_lower or ".m3u8" in final_url.lower():
@@ -246,28 +258,56 @@ def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool, ex
                 max_height = max(heights) if heights else 0
                 max_width = max(widths) if widths else 0
 
-                chosen = variants[0]["uri"]
-                v_status, _, v_data, v_final, v_lat, _ = fetch_bytes(
-                    opener, chosen, user_agent=user_agent, max_bytes=49152, timeout=timeout,
-                    with_referer=with_referer, extra_headers=extra_headers
-                )
-                if v_status >= 400 or not v_data:
-                    return {"ok": False, "reason": f"variant_http_{v_status}", "retryable": True}
-                media_text = v_data.decode("utf-8", errors="ignore")
-                media_url = v_final
-                latency_ms = max(latency_ms, v_lat)
+                v_ok = False
+                for var in variants[:2]:  # முதல் variant தோற்றால் இரண்டாவது variant-ஐச் சோதிக்கும்
+                    try:
+                        v_status, _, v_data, v_final, v_lat, _ = fetch_bytes(
+                            opener, var["uri"], user_agent=user_agent, max_bytes=MAX_M3U8_BYTES,
+                            timeout=timeout, with_referer=with_referer, extra_headers=extra_headers
+                        )
+                        if v_status < 400 and v_data and b"#EXTM3U" in v_data:
+                            media_text = v_data.decode("utf-8", errors="ignore")
+                            media_url = v_final
+                            latency_ms = max(latency_ms, v_lat)
+                            v_ok = True
+                            break
+                    except Exception:
+                        continue
+                if not v_ok:
+                    return {"ok": False, "reason": "variant_failed", "retryable": True}
 
             segments = extract_media_segments(media_text, media_url)
             if not segments:
                 return {"ok": False, "reason": "no_media_segments", "retryable": True}
 
-            seg_url = segments[-1]
-            s_status, _, s_data, _, s_lat, s_speed = fetch_bytes(
-                opener, seg_url, user_agent=user_agent, max_bytes=65536, timeout=timeout,
-                with_referer=with_referer, extra_headers=extra_headers
-            )
-            if s_status >= 400 or len(s_data) < 188:
-                return {"ok": False, "reason": "dead_media_segment", "retryable": True}
+            # கடைசி செக்மென்ட் ([-1]) தவிர்த்து [-2] மற்றும் [0] ஆகியவற்றைப் பாதுகாப்பாகச் சோதிக்கும்
+            candidate_segs = []
+            if len(segments) >= 2:
+                candidate_segs.append(segments[-2])
+            candidate_segs.append(segments[0])
+            if len(segments) == 1:
+                candidate_segs.append(segments[-1])
+
+            seg_ok_url = ""
+            s_lat = latency_ms
+            s_speed = speed_kbps
+            for seg_url in dict.fromkeys(candidate_segs):
+                try:
+                    s_status, _, s_data, _, lat_cur, spd_cur = fetch_bytes(
+                        opener, seg_url, user_agent=user_agent, max_bytes=65536, timeout=timeout,
+                        with_referer=with_referer, extra_headers=extra_headers
+                    )
+                    if s_status < 400 and len(s_data) >= 188:
+                        seg_ok_url = seg_url
+                        s_lat = lat_cur
+                        s_speed = spd_cur
+                        break
+                except Exception:
+                    continue
+
+            if not seg_ok_url:
+                # பிளேலிஸ்ட் 200 OK ஆனால் செக்மென்ட் மட்டும் தோற்றால் retryable=True என ffprobe-க்கு அனுப்பும்
+                return {"ok": False, "reason": "segment_fetch_failed", "retryable": True}
 
             return {
                 "ok": True,
@@ -280,7 +320,7 @@ def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool, ex
                 "max_width": max_width,
                 "latency_ms": round((latency_ms + s_lat) / 2, 1),
                 "download_kbps": s_speed,
-                "probe_url": seg_url if not has_abr else final_url,
+                "probe_url": seg_ok_url if not has_abr else final_url,
                 "user_agent": user_agent,
             }
 
@@ -328,11 +368,11 @@ def http_attempt(url: str, user_agent: str, timeout: int, with_referer: bool, ex
         return {"ok": False, "reason": "non_media_content", "retryable": True}
 
     except urllib.error.HTTPError as e:
-        return {"ok": False, "reason": f"http_{e.code}", "retryable": e.code not in (404, 410)}
+        return {"ok": False, "reason": f"http_{e.code}", "retryable": e.code not in (404, 410), "permanent": e.code in (404, 410)}
     except urllib.error.URLError as e:
         err_str = str(e.reason).lower()
         if isinstance(e.reason, socket.gaierror) or "name or service not known" in err_str or "nodename" in err_str:
-            return {"ok": False, "reason": "dns_not_found", "retryable": False}
+            return {"ok": False, "reason": "dns_not_found", "retryable": False, "permanent": True}
         if "timed out" in err_str:
             return {"ok": False, "reason": "timeout", "retryable": True}
         return {"ok": False, "reason": "connection_error", "retryable": True}
@@ -384,7 +424,7 @@ def deep_check_channel(ch: dict) -> dict:
     url = (ch.get("url") or "").strip()
     extra_headers = ch.get("http_headers") or {}
     if not url:
-        return {"channel": ch, "is_live": False, "reason": "empty_url"}
+        return {"channel": ch, "is_live": False, "reason": "empty_url", "permanent": True}
 
     sem = get_domain_semaphore(url)
     with sem:
@@ -405,22 +445,23 @@ def deep_check_channel(ch: dict) -> dict:
                     }
                     q, res_str, net = classify_quality_and_network(info)
                     return {"channel": ch, "is_live": True, "quality": q, "resolution": res_str, "network_type": net, "metrics": info}
-                return {"channel": ch, "is_live": False, "reason": "rtmp_dead"}
-            return {"channel": ch, "is_live": False, "reason": "unsupported_protocol"}
+                return {"channel": ch, "is_live": False, "reason": "rtmp_dead", "permanent": False}
+            return {"channel": ch, "is_live": False, "reason": "unsupported_protocol", "permanent": True}
 
-        # முயற்சி 1: Chrome UA (+ custom headers இருந்தால் அதனுடன்)
+        # முயற்சி 1: சுத்தமான Chrome UA (Referer/Origin இல்லாமல்)
         res = http_attempt(url, user_agent=UA_CHROME, timeout=TIMEOUT_FIRST, with_referer=False, extra_headers=extra_headers)
 
-        # முயற்சி 2: தோல்வியடைந்தால் ExoPlayer UA + Referer
+        # முயற்சி 2: ExoPlayer UA (Referer தேவைப்படும்போது மட்டும்)
         if not res.get("ok") and res.get("retryable", True):
-            res = http_attempt(url, user_agent=UA_PLAYER, timeout=TIMEOUT_RETRY, with_referer=True, extra_headers=extra_headers)
+            need_ref = res.get("reason") in ("http_403", "http_401")
+            res = http_attempt(url, user_agent=UA_PLAYER, timeout=TIMEOUT_RETRY, with_referer=need_ref, extra_headers=extra_headers)
 
-        # முயற்சி 3: VLC UA (சில சர்வர்கள் VLC-க்கு மட்டுமே அனுமதிக்கும்)
-        if not res.get("ok") and res.get("reason") in ("http_400", "http_403", "timeout"):
-            res = http_attempt(url, user_agent=UA_VLC, timeout=TIMEOUT_RETRY, with_referer=False, extra_headers=extra_headers)
+        # முயற்சி 3: VLC UA + Referer
+        if not res.get("ok") and res.get("retryable", True):
+            res = http_attempt(url, user_agent=UA_VLC, timeout=TIMEOUT_RETRY, with_referer=True, extra_headers=extra_headers)
 
-        # முயற்சி 4: ffprobe Fallback
-        if not res.get("ok") and res.get("reason") not in ("dns_not_found", "http_404", "http_410", "html_error_page"):
+        # முயற்சி 4: ffprobe Fallback (நிரந்தரப் பிழை அல்லாத அனைத்திற்கும்)
+        if not res.get("ok") and not res.get("permanent", False):
             fp = probe_with_ffprobe(url, UA_PLAYER, timeout=FFPROBE_TIMEOUT, extra_headers=extra_headers)
             if fp.get("ok"):
                 res = {
@@ -438,7 +479,7 @@ def deep_check_channel(ch: dict) -> dict:
                 }
 
         if not res.get("ok"):
-            return {"channel": ch, "is_live": False, "reason": res.get("reason", "dead")}
+            return {"channel": ch, "is_live": False, "reason": res.get("reason", "dead"), "permanent": res.get("permanent", False)}
 
         if HAS_FFPROBE and (res.get("max_height", 0) == 0 or res.get("max_bitrate_kbps", 0) == 0) and res.get("probe_url"):
             fp = probe_with_ffprobe(res["probe_url"], res.get("user_agent", UA_CHROME), timeout=6, extra_headers=extra_headers)
@@ -482,38 +523,6 @@ def fresh_write_json(path: Path, payload) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def write_github_summary(status_payload: dict) -> None:
-    summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
-    lines = [
-        "## OorLive Deep Analysis & 3-Hour Live Report",
-        "",
-        f"- **கடைசி அப்டேட் (IST):** `{status_payload['updated_at_ist']}`",
-        f"- **மொத்த சேனல்கள் (Checked):** `{status_payload['checked_total']}`",
-        f"- **ஓடும் சேனல்கள் (Live):** `{status_payload['live']}`",
-        f"- **ஸ்லோ நெட்வொர்க்:** `{status_payload['slow_network_live']}` | **ஸ்பீட் நெட்வொர்க்:** `{status_payload['speed_network_live']}`",
-        f"- **ஓடாத சேனல்கள் (Dead):** `{status_payload['dead']}` | **டூப்ளிகேட்:** `{status_payload['duplicates_separated']}`",
-        f"- **நேரம்:** `{status_payload['duration_seconds']}s` | **`ffprobe`:** `{'Enabled' if HAS_FFPROBE else 'Disabled'}`",
-        "",
-        "### மொழி வாரியான முழு அட்டவணை",
-        "",
-        "| வரிசை | மொழி | மொத்தம் | Live | Slow Net | Speed Net | Dead | `channels.json` நம்பர் |",
-        "| :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |",
-    ]
-    by_lang = status_payload["by_language"]
-    ranges = status_payload["channel_id_ranges"]
-    for pos, lang in enumerate(sorted(by_lang.keys(), key=lambda l: (LANGUAGE_SORT_ORDER.get(l.lower(), 99), l.lower())), start=1):
-        st = by_lang[lang]
-        lines.append(
-            f"| {pos} | **{lang}** | {st['total']} | {st['live']} | {st['slow_network']} | {st['speed_network']} | {st['dead']} | `{ranges.get(lang, '-')}` |"
-        )
-    lines.append("")
-    report_text = "\n".join(lines)
-    print("\n" + report_text)
-    if summary_path:
-        with open(summary_path, "a", encoding="utf-8") as f:
-            f.write(report_text + "\n")
-
-
 def main():
     start_time = time.time()
     raw_file = INPUT_RAW_FILE if INPUT_RAW_FILE.exists() else FALLBACK_RAW_FILE
@@ -533,9 +542,28 @@ def main():
         except Exception:
             dup_count = 0
 
-    print(f"Deep Analysis for {total} channels (workers={MAX_WORKERS}, per_domain={PER_DOMAIN_MAX}, ffprobe={HAS_FFPROBE})...")
+    # 3-Strike Health History ஏற்றுதல்
+    health_map: dict[str, dict] = {}
+    if HEALTH_FILE.exists():
+        try:
+            health_map = json.loads(HEALTH_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            health_map = {}
+
+    # ஏற்கனவே Live ஆக இருந்த சேனல்களை நினைவில் கொள்ளுதல்
+    prev_live_by_url: dict[str, dict] = {}
+    if OUTPUT_LIVE_JSON.exists():
+        try:
+            for item in json.loads(OUTPUT_LIVE_JSON.read_text(encoding="utf-8")):
+                if item.get("url"):
+                    prev_live_by_url[item["url"].strip()] = item
+        except Exception:
+            pass
+
+    print(f"Tamil Nadu Deep Check started: {total} channels (workers={MAX_WORKERS}, ffprobe={HAS_FFPROBE})")
 
     results = [None] * total
+    completed = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         future_map = {executor.submit(deep_check_channel, ch): idx for idx, ch in enumerate(channels)}
         for future in concurrent.futures.as_completed(future_map):
@@ -543,18 +571,24 @@ def main():
             try:
                 results[idx] = future.result()
             except Exception as e:
-                results[idx] = {"channel": channels[idx], "is_live": False, "reason": str(e)}
+                results[idx] = {"channel": channels[idx], "is_live": False, "reason": str(e), "permanent": False}
+            completed += 1
+            if completed % 100 == 0 or completed == total:
+                print(f"  Checked {completed}/{total}...")
 
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
     now_ist = datetime.now(IST).strftime("%Y-%m-%d %I:%M:%S %p IST")
 
     live_all, slow_list, speed_list, dead_list = [], [], [], []
+    grace_kept_count = 0
     dead_reasons: dict[str, int] = {}
     lang_stats: dict[str, dict] = {}
     state_live_counts: dict[str, int] = defaultdict(int)
+    new_health_map: dict[str, dict] = {}
 
     for r in results:
         ch = r["channel"]
+        url_key = (ch.get("url") or "").strip()
         lang = (ch.get("language") or "English").strip()
         state = (ch.get("state") or "Tamil Nadu").strip()
         region = (ch.get("region") or "General").strip()
@@ -573,11 +607,9 @@ def main():
             st["live"] += 1
             st[net_type] += 1
             state_live_counts[state] += 1
-            if is_general:
-                st["general"] += 1
-            else:
-                st["with_district"] += 1
+            st["general" if is_general else "with_district"] += 1
 
+            new_health_map[url_key] = {"fails": 0, "ever_live": True, "last_ok": now_ist}
             entry = {
                 "id": "",
                 "state": state,
@@ -605,23 +637,66 @@ def main():
             (slow_list if net_type == "slow_network" else speed_list).append(entry)
         else:
             reason = r.get("reason", "dead")
-            st["dead"] += 1
-            dead_reasons[reason] = dead_reasons.get(reason, 0) + 1
-            dead_list.append({
-                "id": "",
-                "state": state,
-                "language": lang,
-                "tvg_name_ta": ch.get("tvg_name_ta") or ch.get("name_eng", ""),
-                "name_eng": ch.get("name_eng") or ch.get("tvg_name_ta", ""),
-                "group_title": ch.get("group_title", "PLC"),
-                "region": region or "General",
-                "logo": ch.get("logo", ""),
-                "url": ch["url"],
-                "status": "dead",
-                "active": False,
-                "dead_reason": reason,
-                "checked_at_ist": now_ist,
-            })
+            is_permanent = r.get("permanent", False)
+            prev_h = health_map.get(url_key, {})
+            was_live = prev_h.get("ever_live", False) or (url_key in prev_live_by_url)
+            fails = (prev_h.get("fails", 0) + 1) if not is_permanent else MAX_TEMP_STRIKES
+            new_health_map[url_key] = {"fails": fails, "ever_live": was_live, "last_reason": reason}
+
+            # 3-Strike பாதுகாப்பு: முன்பு ஓடிய சேனல் தற்காலிகப் பிழையில் 1-2 முறை தோற்றால் உடனே நீக்காது
+            if was_live and not is_permanent and fails < MAX_TEMP_STRIKES:
+                grace_kept_count += 1
+                old = prev_live_by_url.get(url_key, {})
+                net_type = old.get("network_type", "speed_network")
+                st["live"] += 1
+                st[net_type] += 1
+                state_live_counts[state] += 1
+                st["general" if is_general else "with_district"] += 1
+
+                entry = {
+                    "id": "",
+                    "state": state,
+                    "language": lang,
+                    "tvg_name_ta": ch.get("tvg_name_ta") or ch.get("name_eng", ""),
+                    "name_eng": ch.get("name_eng") or ch.get("tvg_name_ta", ""),
+                    "group_title": ch.get("group_title", "PLC"),
+                    "region": region or "General",
+                    "logo": ch.get("logo", ""),
+                    "url": ch["url"],
+                    "status": "active",
+                    "active": True,
+                    "backupUrls": ch.get("backupUrls", []),
+                    "quality": old.get("quality", "LIVE"),
+                    "resolution": old.get("resolution", "Unknown"),
+                    "network_type": net_type,
+                    "bitrate_kbps": old.get("bitrate_kbps", 0),
+                    "min_bitrate_kbps": old.get("min_bitrate_kbps", 0),
+                    "has_abr": old.get("has_abr", False),
+                    "response_ms": old.get("response_ms", 0),
+                    "download_kbps": old.get("download_kbps", 0),
+                    "protocol": old.get("protocol", "hls"),
+                }
+                live_all.append(entry)
+                (slow_list if net_type == "slow_network" else speed_list).append(entry)
+            else:
+                st["dead"] += 1
+                dead_reasons[reason] = dead_reasons.get(reason, 0) + 1
+                dead_list.append({
+                    "id": "",
+                    "state": state,
+                    "language": lang,
+                    "tvg_name_ta": ch.get("tvg_name_ta") or ch.get("name_eng", ""),
+                    "name_eng": ch.get("name_eng") or ch.get("tvg_name_ta", ""),
+                    "group_title": ch.get("group_title", "PLC"),
+                    "region": region or "General",
+                    "logo": ch.get("logo", ""),
+                    "url": ch["url"],
+                    "status": "dead",
+                    "active": False,
+                    "dead_reason": reason,
+                    "consecutive_fails": fails,
+                    "checked_at_ist": now_ist,
+                })
 
     live_all = renumber_list(live_all)
     slow_list = renumber_list(slow_list)
@@ -647,40 +722,40 @@ def main():
         fresh_write_json(OUTPUT_SLOW_JSON, slow_list)
         fresh_write_json(OUTPUT_SPEED_JSON, speed_list)
         fresh_write_json(OUTPUT_DEAD_JSON, dead_list)
-        if OLD_EXTRA_DIR.exists() and OLD_EXTRA_DIR.is_dir():
-            shutil.rmtree(OLD_EXTRA_DIR)
+        fresh_write_json(HEALTH_FILE, new_health_map)
         updated_live = True
 
     status_payload = {
         "updated_at_ist": now_ist,
         "updated_at_utc": now_utc,
+        "checked_from": "Tamil Nadu (Termux Local Network)" if "TERMUX_VERSION" in os.environ else "Cloud Runner",
         "schedule": "Every 3 hours",
         "ffprobe_enabled": HAS_FFPROBE,
         "checked_total": total,
         "live": live_count,
+        "grace_kept_3strike": grace_kept_count,
         "slow_network_live": len(slow_list),
         "speed_network_live": len(speed_list),
         "dead": dead_count,
         "duplicates_separated": dup_count,
         "duration_seconds": elapsed,
         "files_updated": updated_live,
-        "files": {
-            "live_all": str(OUTPUT_LIVE_JSON),
-            "slow_network": str(OUTPUT_SLOW_JSON),
-            "speed_network": str(OUTPUT_SPEED_JSON),
-            "dead_channels": str(OUTPUT_DEAD_JSON),
-            "status": str(OUTPUT_STATUS_JSON),
-        },
         "channel_id_ranges": lang_ranges,
         "by_language": lang_stats,
         "by_state_or_country_live": dict(sorted(state_live_counts.items(), key=lambda x: x[1], reverse=True)),
         "dead_reasons": dict(sorted(dead_reasons.items(), key=lambda x: x[1], reverse=True)),
     }
     fresh_write_json(OUTPUT_STATUS_JSON, status_payload)
-    write_github_summary(status_payload)
+
+    print(
+        f"\nDONE in {elapsed}s | Live: {live_count} (Slow: {len(slow_list)}, Speed: {len(speed_list)}, "
+        f"3-Strike Kept: {grace_kept_count}) | Dead: {dead_count}"
+    )
+    for lg, st in lang_stats.items():
+        print(f"  - {lg}: {st['live']}/{st['total']} live ({lang_ranges.get(lg, '-')})")
 
     if not updated_live:
-        raise RuntimeError(f"Only {live_count} channels passed (< {MIN_PASS_THRESHOLD} minimum). Kept old channels.json.")
+        raise RuntimeError(f"Only {live_count} channels passed (< {MIN_PASS_THRESHOLD}). Kept old channels.json.")
 
 
 if __name__ == "__main__":
