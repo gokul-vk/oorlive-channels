@@ -2,107 +2,107 @@
   "https://stream.ottlive.co.in/sanatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ottlive.co.in/sanaplus/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://galaxyott.live/hls/ntv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cable85tataplay.akamaized.net/live/ntvpkt/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://stream.ottlive.co.in/utvtamil/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cable92tataplay.akamaized.net/live/utv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://server.sscloud7.in/live/anandhamtv/index.mpd": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://anandhamtv.stream.ipcloud.live/anandhamtv/anandhamtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ottlive.co.in/suryatvtamil/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ottlive.co.in/subintvtamil/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://subintv.phoenixcreations.online/subintv/subintv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://stream.ottlive.co.in/suriyantvtamil/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://apis.avmediawork.in/tvhls/rocktv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live1.sscloud7.com/live/suriyantv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8": {
-    "fails": 0,
+    "fails": 1,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_503"
   },
   "https://stream.ottlive.co.in/aryatvtamil/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.sscloud7.in/live/aaryaatv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
   "https://hls.rojatv.cloud/rojatv/rojatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://hls.rojatv.cloud/rojamovies/rojamovies/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://bhagyam.iptv.pics/bhagyam/index.m3u8": {
     "fails": 3,
@@ -112,27 +112,27 @@
   "https://nijamtv.nijamtv.org/live/nijamtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.galaxyott.live/live/nijamtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.bmlive.net/bms/kctv/stream.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.bmlive.net/bms/kcmusic/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.onecloudlive.in/ragatv/ragatvhd/index.m3u8": {
     "fails": 3,
@@ -142,17 +142,17 @@
   "https://live1.sscloud7.com/live/omsakthitv/index.mpd": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/omsakthitv/omsakthitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.olidigital.in/olitv/olitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.olidigital.in/timetv/timetv/index.m3u8": {
     "fails": 3,
@@ -162,7 +162,7 @@
   "https://live.sscloud7.in/live/moontv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.skystream.in/live/ntntv/index.m3u8": {
     "fails": 3,
@@ -175,14 +175,14 @@
     "last_reason": "http_404"
   },
   "https://live.sscloud7.in/live/sakthitv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
   "https://live.applelive.in/primetv/primetv/index.m3u8": {
-    "fails": 0,
+    "fails": 3,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_404"
   },
   "https://rtmp.applelive.in/srivelavantv/srivelavantv4k/index.m3u8": {
     "fails": 3,
@@ -207,7 +207,7 @@
   "https://account33.livebox.co.in/7GREEN4Khls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://streaming.livebox.co.in/tharunmovieshls/live.m3u8": {
     "fails": 3,
@@ -217,35 +217,35 @@
   "https://mntv.livebox.co.in/mntvhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mntv.livebox.co.in/musichls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://gem.inet.moe/live/gemtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://103.87.105.51:8080/acphd/acphd.m3u8?psk=123456": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "http://103.87.105.51:8080/acpclassic/acpclassic.m3u8?psk=123456": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "http://103.87.105.51:8080/acpisaioli/acpisaioli.m3u8?psk=123456": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
@@ -257,7 +257,7 @@
   "http://ipcloud.live/asokatv/asokahd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/thalapathytv/thalapathytv.m3u8": {
     "fails": 3,
@@ -277,7 +277,7 @@
   "https://ipcloud.live/harintv/harintvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/phoenixtv/phoenixtv/index.m3u8": {
     "fails": 3,
@@ -287,17 +287,17 @@
   "https://live.olidigital.in/nilatv/nilatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/skytv/skytv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://singamcloud.in/smcvtv/smcvtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://apsgold-a1.tamilstream.in/apsgold/apsgold/index.m3u8": {
     "fails": 3,
@@ -305,27 +305,27 @@
     "last_reason": "dns_not_found"
   },
   "http://sasitv.phoenixcreations.online/sasitv/sasitv/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://sartv.phoenixcreations.online/sartv/sartv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://sartv2.phoenixcreations.online/sartv2/sartv2/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://josetv.phoenixcreations.online/josetv/josetv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
   "http://phoenix.phoenixcreations.online/phoenix/phoenix/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
@@ -350,19 +350,19 @@
     "last_reason": "http_404"
   },
   "https://server.sscloud7.in/isaihd/isaihd/index.m3u8": {
-    "fails": 3,
-    "ever_live": false,
-    "last_reason": "http_404"
+    "fails": 0,
+    "ever_live": true,
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.rcserver.in/tmp_hls7/tamilolitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.rcserver.in/tmp_hls16/senthamiltv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/udhayamtv/udhayamtv/index.m3u8": {
     "fails": 3,
@@ -372,7 +372,7 @@
   "https://stream.onecloudlive.in/sailamtv/sailamtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/shatv/shatv.m3u8": {
     "fails": 3,
@@ -380,22 +380,22 @@
     "last_reason": "http_404"
   },
   "https://ipcloud.live/mullaitv/mullaitv/index.m3u8": {
-    "fails": 6,
-    "ever_live": false,
-    "last_reason": "http_503"
+    "fails": 0,
+    "ever_live": true,
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.apcloud.in/mullaitv/live/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/sachintv/sachintvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "rtmp://sachintv.ipcloud.live:1935/sachintv/sachintvhd": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "rtmp_dead"
   },
@@ -410,19 +410,19 @@
     "last_reason": "http_404"
   },
   "rtmp://sachintv.ipcloud.live:1935/sachintv/dhonitv": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "rtmp_dead"
   },
   "https://ipcloud.live/sachintv/aadviktv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/strawberrytvhd/strawberryhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://jptv.sscloud7.in/live/jptv/video.m3u8": {
     "fails": 3,
@@ -432,22 +432,22 @@
   "http://stream.onecloudlive.in/sachintv/aarontvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://stream.onecloudlive.in/sachintv/devasenatvhd/index.mpd": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/sachintv/sakthitv/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live3.onecloudlive.in/sachintv/sarvikhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/app/minnaltv/minnalhd/index.m3u8": {
     "fails": 3,
@@ -455,7 +455,7 @@
     "last_reason": "http_404"
   },
   "https://stream.onecloudlive.in/akilamtv/akilamtvhd/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
@@ -470,9 +470,9 @@
     "last_reason": "http_404"
   },
   "https://live.apcloud.in/thulirtv/thulirtv/index.m3u8": {
-    "fails": 5,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_503"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://w6oy7zkpdxrg-hls-live.5centscdn.com/THENDRALHD/aac0b08f91370cd39f61343d2b6e8069.sdp/playlist.m3u8": {
     "fails": 3,
@@ -482,22 +482,22 @@
   "https://cdn1.rojatv.cloud/nammagobi/tv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/rjtamiltv/rjtamil/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.apserver.in/tmp_hls3/aadhavantv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "https://ipcloud.live/aadhavantv/aadhavanhd/index.m3u8?token=aadhavantv": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.olidigital.in/aadhavantvcolours/aadhavantvcolours/index.m3u8": {
     "fails": 3,
@@ -505,7 +505,7 @@
     "last_reason": "http_404"
   },
   "https://view.apserver.in/tmp_hls4/aadhavancolours/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
@@ -527,22 +527,22 @@
   "rtmp://in-south-blr.livepush.io/live/rtmp_855a06c27c63420e9eb56e6ff68dd2v7": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://jayamtv-ott.tamilstream.in/jayamtv/sivakasi/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://jayamtv.phoenixcreations.online/jayamtv/sivakasi/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/mtv/menhd/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/msntv/msntv/index.m3u8": {
     "fails": 3,
@@ -557,37 +557,37 @@
   "https://stream.singamcloud.in/Jeevantv/Jeevantv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://ipcloud.live/riotv/riotvhd/index.m3u8": {
-    "fails": 0,
+    "fails": 1,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_403"
   },
   "https://stream.onecloudlive.in/riotv/riotvmax/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/veerali/veeralitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.bmlive.net/kingtv/kingtv/stream.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/threestartv/threestarhd/index.mpd": {
-    "fails": 3,
+    "fails": 4,
     "ever_live": true,
     "last_reason": "http_503"
   },
   "https://ipcloud.live/shalinitv/shalinitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/jcvtv/jcvtv.m3u8": {
     "fails": 3,
@@ -612,17 +612,17 @@
   "https://hlsstream.olidigital.in/jjtvnewstamil/jjtvnewstamil/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/spicetv/spicetv/index.m3u8": {
-    "fails": 0,
+    "fails": 3,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_404"
   },
   "https://stream.onecloudlive.in/spicetv/spicetv/index.mpd": {
-    "fails": 1,
+    "fails": 2,
     "ever_live": true,
-    "last_reason": "http_503"
+    "last_reason": "timeout"
   },
   "https://rtmp.bmlive.net/bms/urchagamtv/stream.m3u8": {
     "fails": 3,
@@ -637,17 +637,17 @@
   "https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://hls.thendraltv.in/ganeshtv_ade49abb/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.bmlive.net/bms/eagletv/stream.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ashokadigital.net/ashokaslm/ashokahd/index.m3u8": {
     "fails": 3,
@@ -657,12 +657,12 @@
   "https://notvstream.in/mathitv/mathitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.cloudvu.in/rainbowtv/ssdslive/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cloudstream4k.com/rainbowtv/ssdslive/index.m3u8": {
     "fails": 3,
@@ -670,12 +670,12 @@
     "last_reason": "http_404"
   },
   "https://stream.onecloudlive.in/saitvmdu/saitvmdu/index.mpd": {
-    "fails": 5,
+    "fails": 6,
     "ever_live": true,
     "last_reason": "timeout"
   },
   "https://3.proxy.nellaiiptv.com/NOTV/SAITVMD/index.m3u8?token=GTR": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
@@ -687,7 +687,7 @@
   "https://stream.onecloudlive.in/nellaitv/nellaitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/nellaitv/suriyatv/index.m3u8": {
     "fails": 3,
@@ -712,27 +712,27 @@
   "http://srvvii.nellaiiptv.com:8033/app-restream/q8cb9q-vishiltv1/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://srvvii.nellaiiptv.com:8033/app-restream/5j7iw8-vishilmaxtv2/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/duraitv/live/index.m3u8": {
-    "fails": 1,
+    "fails": 2,
     "ever_live": true,
     "last_reason": "http_403"
   },
   "https://stream.iplive.xyz/hls/duraitv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://stream.onecloudlive.in/duraitv/classic/index.m3u8": {
-    "fails": 1,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_503"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/appletv/appletv.m3u8": {
     "fails": 3,
@@ -747,7 +747,7 @@
   "https://web.applelive.in/stream/appletv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/jeysontv/jeysontv.m3u8": {
     "fails": 3,
@@ -782,22 +782,22 @@
   "https://ipcloud.live/veeratv/veeratvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/eaglemedia/eagletv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://notvstream.in/ntv/ntv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.sscloud7.in/live/ntv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://notvstream.in/arunaitv/arunaitv/index.m3u8": {
     "fails": 3,
@@ -817,27 +817,27 @@
   "https://notvstream.in/utv/utv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://notvstream.in/thirumalaitv/thirumalaitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://notvstream.in/subitv/subitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.apcloud.in/subitv/subitvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://notvstream.in/anandamtv/anandamtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://notvstream.in/hitechtv/hitechtv/index.m3u8": {
     "fails": 3,
@@ -847,22 +847,22 @@
   "https://notvstream.in/orangetv/orangetv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/leotv/leotvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.iplive.xyz/hls/leotv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://web.applelive.in/bosstv/bosstv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://notvstream.in/aasaitv/aasaitv/index.m3u8": {
     "fails": 3,
@@ -877,12 +877,12 @@
   "https://stream.singamcloud.in/Dheiveegamtv/Dheiveegamtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://103.159.180.5:1935/live/nishanew/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/78b1bc36/index.m3u8": {
     "fails": 3,
@@ -892,17 +892,17 @@
   "rtmp://103.155.33.67:1935/live/ammantv": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "rtmp://103.155.33.67:1935/live/ammantvplus": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://account21.livebox.co.in/oscartvhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://notvstream.in/tembletv/tembletv/index.m3u8": {
     "fails": 3,
@@ -912,7 +912,7 @@
   "https://notvstream.in/brightsimrosetv/brightsimrosetv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/malathitv/malathitvhd/index.m3u8": {
     "fails": 3,
@@ -935,24 +935,24 @@
     "last_reason": "http_404"
   },
   "https://stream.onecloudlive.in/jeyantv/jeyantv/index.m3u8": {
-    "fails": 0,
+    "fails": 1,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_503"
   },
   "https://account11.livebox.co.in/vidyaltvhls/live.m3u8?psk=stream": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://217.216.79.247/rtv/rtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://pothigai.stream.ipcloud.live/pothigai/thendral/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.iplive.xyz/mayatv/mayatv/index.m3u8": {
     "fails": 3,
@@ -967,7 +967,7 @@
   "https://ipcloud.live/jrptv/jrphd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/jrptv/bala/index.m3u8": {
     "fails": 3,
@@ -977,15 +977,15 @@
   "https://hd.singamcloud.in/adhiyamamtv/adhiyamamtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.notvstream.in/ezhiltv/ezhiltv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://3.proxy.nellaiiptv.com/NOTV/KAVINTV/index.m3u8?token=GTR": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
@@ -1002,22 +1002,22 @@
   "http://premium.7starcloud.com:1935/live/7star/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://premium.7starcloud.com:1935/live/7starmusic/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://acv.7starcloud.com:1935/tamilstar/tv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/santhiyatv/santhiyatvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mumt07.tangotv.in/zHjX9OFlANANDAMTV/index.m3u8": {
     "fails": 3,
@@ -1025,14 +1025,14 @@
     "last_reason": "http_404"
   },
   "https://mumt07.tangotv.in/zHjX9OFlABITV/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://in-2.castr.io/live_b47b59f00ef311f0ad1ef1ea4c2387d9/index.mpd": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mumt07.tangotv.in/zHjX9OFlUTVANANDAM/index.m3u8": {
     "fails": 3,
@@ -1042,12 +1042,12 @@
   "http://hdserver.7starcloud.com:1935/jayaamtv/jayaamtv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://account26.livebox.co.in/RAGAMMTPhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ashokadigital.net/csktv/csktv/index.m3u8": {
     "fails": 3,
@@ -1057,15 +1057,15 @@
   "http://103.110.236.141:8080/hls/erodekrishnatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/63351686/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vaanivisualsin.proxy.nellaiiptv.com/vaanitv/vaanitv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
@@ -1077,37 +1077,37 @@
   "https://ktismaservers.in:3395/live/ctntvlive.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ktismaservers.in:3207/live/thirumagaltvlive.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ktismaservers.in:3879/live/vanaviltvlive.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.rcserver.in/tmp_hls12/kcntv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://120.138.14.16:8080/hls/tamilmagantv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "http://yours.7starcloud.com:1935/live/nmtv/playlist.m3u8": {
-    "fails": 0,
+    "fails": 3,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_404"
   },
   "http://yours.7starcloud.com:1935/live/yourstv/playlist.m3u8": {
-    "fails": 0,
+    "fails": 3,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_404"
   },
   "http://visaka.7starcloud.com:1935/live/visakatv/playlist.m3u8": {
     "fails": 3,
@@ -1117,7 +1117,7 @@
   "https://live.brightmeltech.in/kchannel/kchannel.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://hlsstream.apcloud.in/iworld/iworldhd/index.m3u8": {
     "fails": 3,
@@ -1127,7 +1127,7 @@
   "http://aadhavantamiltv.phoenixcreations.online/aadhavantamiltv/aadhavantamiltv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://aadhavantamiltv.tamilstream.in/aadhavantamiltv/aadhavantamiltv/playlist.m3u8": {
     "fails": 3,
@@ -1145,19 +1145,19 @@
     "last_reason": "dns_not_found"
   },
   "http://thendraltv.phoenixcreations.online/thendraltv/thendraltv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://ntv.phoenixcreations.online/ntv/ntv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://skymedia.phoenixcreations.online/skymedia/skymedia/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://magizhtv.phoenixcreations.online/magizhtv/magizhtv/index.m3u8": {
     "fails": 3,
@@ -1167,25 +1167,25 @@
   "https://ipcloud.live/thirumalaitv/madurai/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.singamcloud.in/maatv/maatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://maatv.phoenixcreations.online/maatv/maatv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
   "https://server.sscloud7.in/live/sshd/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.sscloud7.in/live/livepcv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
@@ -1197,27 +1197,27 @@
   "https://sscloud7.com/live/jithtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.sscloud7.in/live/bhakthitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://sscloud7.com/live/skytv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.applelive.in/boystv/boystv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.singamcloud.in/bsctv/bsctv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://server.sscloud7.in/kingtv/kingtv/index.m3u8": {
     "fails": 3,
@@ -1242,7 +1242,7 @@
   "https://stream.ashokadigital.net/KMTELEVISION/kmtelevision/index.m3u8?token=dHVsbml0aXNhZHVtZHVt": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ashokadigital.net/kmmusic/kmmusic/index.m3u8": {
     "fails": 3,
@@ -1257,7 +1257,7 @@
   "https://view.rcserver.in/tmp_hls11/skytv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.rcserver.in/tmp_hls8/udhayamtv/index.m3u8": {
     "fails": 3,
@@ -1267,12 +1267,12 @@
   "https://view.rcserver.in/tmp_hls10/jayamtvkarur/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.rcserver.in/tmp_hls6/jeyasubbutv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.rcserver.in/tmp_hls15/jeyasubbumovies/index.m3u8": {
     "fails": 3,
@@ -1287,7 +1287,7 @@
   "https://view.rcserver.in/tmp_hls19/ammavision/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.rcserver.in/tmp_hls20/index.m3u8": {
     "fails": 3,
@@ -1302,30 +1302,30 @@
   "https://live.apcloud.in/thiraitv/thiraitvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.apserver.in/tmp_hls2/thiraitv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "https://view.apserver.in/tmp_hls1/thiraitvplus/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "https://live.apcloud.in/thiraimusic/thiraimusichd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.apcloud.in/liketv/liketvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.apcloud.in/leaftv/leaftvhd/index.m3u8": {
-    "fails": 5,
+    "fails": 6,
     "ever_live": true,
     "last_reason": "http_503"
   },
@@ -1355,19 +1355,19 @@
     "last_reason": "http_404"
   },
   "http://ajaytv.sscloud7.in/live/ajaytv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
   "https://server.sscloud7.in/live/ayyatv/index.mpd": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_503"
   },
   "https://stream.onecloudlive.in/samuthirapandi/ayyavaikundartv/index.mpd": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.rojatv.cloud/AYYAVAIKUNDARTV/onecloud/index.m3u8": {
     "fails": 3,
@@ -1377,7 +1377,7 @@
   "https://sscloud7.com/live/thendraltv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://amigofx.com:1936/easontv/easontv/playlist.m3u8": {
     "fails": 3,
@@ -1387,12 +1387,12 @@
   "http://senthurtv.phoenixcreations.online/senthurtv/senthurtv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.bmlive.net/ctn/ctntn/stream.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ashokadigital.net/voicetv/voicetvhd/index.m3u8": {
     "fails": 3,
@@ -1402,32 +1402,32 @@
   "https://account31.livebox.co.in/IRATTAIPAATHAITVhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://madhantv.phoenixcreations.online/madhantv/madhantv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://velantv.phoenixcreations.online/velantv/velantv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.bmlive.net/bms/emperortv/stream.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/jayamtv/jayamtvhd/index.m3u8?token=jayamtv": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.bmlive.net/bms/jayamtv/stream.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/mcntv/mcntv.m3u8": {
     "fails": 3,
@@ -1457,22 +1457,22 @@
   "https://server.sscloud7.in/live/malligai/index.mpd": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/dd82e91b/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/55c65ef4/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/74f6070c/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://103.78.164.62:8090/QTVHD/index.m3u8": {
     "fails": 3,
@@ -1487,7 +1487,7 @@
   "https://meialai.iptelevishion.com/meialai/2/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.apcloud.in/chentv/chentvhd/index.m3u8": {
     "fails": 3,
@@ -1502,22 +1502,22 @@
   "http://217.216.79.247/ctn/channel/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/kingtv/kingtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/yatra/yatratv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.rcserver.in/tmp_hls9/suriyantv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://notvstream.in/nrstv/nrstv/index.m3u8": {
     "fails": 3,
@@ -1545,9 +1545,9 @@
     "last_reason": "http_404"
   },
   "https://account18.livebox.co.in/IMAGESEQUENCEhls/live.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/hls/garudantv.m3u8": {
     "fails": 3,
@@ -1562,7 +1562,7 @@
   "http://live.brightmeltech.in/ramyatv/ramyatv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://live.brightmeltech.in/rajatv/rajatv.m3u8": {
     "fails": 3,
@@ -1580,19 +1580,19 @@
     "last_reason": "http_404"
   },
   "https://3.proxy.nellaiiptv.com/NOTV/AARTHITV/index.m3u8?token=GTR": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://live1.sscloud7.in/live/jenifertv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live1.sscloud7.in/live/raghultv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/7fff5003/index.m3u8": {
     "fails": 3,
@@ -1600,7 +1600,7 @@
     "last_reason": "http_404"
   },
   "https://stream.onecloudlive.in/karnan/bharathitv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
@@ -1622,22 +1622,22 @@
   "https://live.singamcloud.in/eesantv/eesantv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mmtv.stream.onecloudlive.in/mmtv/vajramtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mmtv.stream.onecloudlive.in/mmtv/vajratvtac/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mmtv.stream.onecloudlive.in/mmtv/vajratv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ashokadigital.net/cititv/cititvhd/index.m3u8": {
     "fails": 3,
@@ -1645,9 +1645,9 @@
     "last_reason": "http_404"
   },
   "http://srvvii.nellaiiptv.com:8033/app-restream/88kp4t-vtamizhtv/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://srvvii.nellaiiptv.com:8033/app-restream/5akaf8-vmusictv/index.m3u8": {
     "fails": 3,
@@ -1662,7 +1662,7 @@
   "https://view.rcserver.in/tmp_hls17/azhagitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://polimer.7starcloud.com:1935/polimer/live/live.m3u8": {
     "fails": 3,
@@ -1680,19 +1680,19 @@
     "last_reason": "http_404"
   },
   "https://stream.sscloud7.in/live/maishatv/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.sscloud7.in/live/jeyamtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live1.sscloud7.in/live/ohmtv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/atn/atn.m3u8": {
     "fails": 3,
@@ -1705,24 +1705,24 @@
     "last_reason": "http_404"
   },
   "https://3.proxy.nellaiiptv.com/NOTV/ASOSACHENNAI/index.m3u8?token=GTR": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://3.proxy.nellaiiptv.com/DINESH/PT2/index.m3u8?token=YAAL": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://3.proxy.nellaiiptv.com/DINESH/PT/index.m3u8?token=YAAL": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://mumbai-edge.smartplaytv.in/smartsri/index.m3u8": {
-    "fails": 1,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "timeout"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.singamcloud.in/jeyamplus/jeyamplus/index.m3u8": {
     "fails": 3,
@@ -1732,7 +1732,7 @@
   "https://stream.singamcloud.in/djeyam/djeyam/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://singamcloud.in/tharanitvtvl/tharanitvtvl/index.m3u8": {
     "fails": 3,
@@ -1742,20 +1742,20 @@
   "https://stream.onecloudlive.in/stv/stvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/raagamtv/raagamtvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/superstartv/superstarhd/index.m3u8": {
-    "fails": 0,
+    "fails": 1,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_503"
   },
   "https://stream.onecloudlive.in/krntv/krntvhd/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": true,
     "last_reason": "http_503"
   },
@@ -1772,7 +1772,7 @@
   "https://stream.onecloudlive.in/forttv/fortchannel/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/aktvhd/aktv/index.m3u8": {
     "fails": 3,
@@ -1795,32 +1795,32 @@
     "last_reason": "http_404"
   },
   "https://ipcloud.live/mmtv/jeyamplus/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rojatv.cloud/mallaitv/mallaitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/mmtv/mmtvhd/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://srvvii.nellaiiptv.com:8033/app-restream/ae5dja-athithoothartv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ktismaservers.in:3161/live/mahimaitvlive.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mahimai.iptelevision.live/mahimaitv/video.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
@@ -1832,12 +1832,12 @@
   "https://live1.sscloud7.in/live/yovantv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.mathatv.in/mathatv/mathatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/crstv/crstv.m3u8": {
     "fails": 3,
@@ -1852,7 +1852,7 @@
   "http://indiamatrix.in/goodnewstv/goodnewstv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/hls/nanjilnathamtv.m3u8": {
     "fails": 3,
@@ -1887,22 +1887,22 @@
   "https://sscloud7.com/live/sharontv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vinmeentv.livebox.co.in/vinmeentvhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://jaeppiyar.livebox.co.in/jeevaolitvhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.brightmeltech.in/jkingtv/jkingtv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/nithyavelichamtv/nithyavelichamtv.m3u8": {
     "fails": 3,
@@ -1910,9 +1910,9 @@
     "last_reason": "http_404"
   },
   "https://ipcloud.live/novamani/jctv/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/novamani/kingofglorytv/index.m3u8": {
     "fails": 3,
@@ -1920,19 +1920,19 @@
     "last_reason": "http_404"
   },
   "https://ipcloud.live/novamani/lovejoytv/index.m3u8": {
-    "fails": 0,
+    "fails": 3,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_404"
   },
   "https://ipcloud.live/novamani/divinetv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://jtktv.indiamatrix.in/jtktvkay/jtktvkay.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.xstream.onecloudlive.in/jtktv/jtktvhd/index.m3u8": {
     "fails": 3,
@@ -1947,12 +1947,12 @@
   "https://iptvhls.inet.moe/hls/newchannel_src/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ytv.iptv.pics/hls/cross_src/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/gcv/gcv.m3u8": {
     "fails": 3,
@@ -1965,19 +1965,19 @@
     "last_reason": "http_404"
   },
   "https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "http://almthendraltv.phoenixcreations.online/almthendraltv/almthendraltv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/toptv/toptvhd/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.rojatv.cloud/TOPTV/onecloud/index.m3u8": {
     "fails": 3,
@@ -1987,12 +1987,12 @@
   "https://stream.onecloudlive.in/jaytv/jaytvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://annainew.livebox.co.in/annailivehls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://annainew.livebox.co.in/annaitamilhls/live.m3u8": {
     "fails": 3,
@@ -2002,30 +2002,30 @@
   "https://annainew.livebox.co.in/7startvhls/livestream.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://annainew.livebox.co.in/ammatvhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://srnet-bmlive-net.proxy.nellaiiptv.com/isaisaral/mystream/playlist.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://srnet-bmlive-net.proxy.nellaiiptv.com/srmusic/myStream/playlist.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://arulstream.in:1935/ArulTv/live/playlist.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "https://3.proxy.nellaiiptv.com/NOTV/KANCHIMEDIA/index.m3u8?token=GTR": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
@@ -2052,42 +2052,42 @@
   "http://punnagaidesamtv.phoenixcreations.online/punnagaidesamtv/punnagaidesamtv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live1.sscloud7.in/live/ayyatv/playlist.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
   "http://148.113.170.17:8091/montamil/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://3.proxy.nellaiiptv.com/ANALAI_MOVIE/index.m3u8?token=GTR": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://3.proxy.nellaiiptv.com/MONTAMIL_CINEMA/index.m3u8?token=GTR": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://148.113.170.17:8091/analaimusic/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://148.113.170.17:8091/analaireplay1/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://148.113.170.17:8091/rudhram/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/mapatv/mapatv.m3u8": {
     "fails": 3,
@@ -2127,7 +2127,7 @@
   "http://nagatv.phoenixcreations.online/nagatv/nagatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://subash.phoenixcreations.online/subash/subash/index.m3u8": {
     "fails": 3,
@@ -2160,24 +2160,24 @@
     "last_reason": "http_404"
   },
   "http://kakatv.phoenixcreations.online/kakatv/kaka/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
   "http://jostv.phoenixcreations.online/jostv/jostv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://kannatv.phoenixcreations.online/kannatv/kanna/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://joshuatv.phoenixcreations.online/joshuatv/joshuatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://joshuatv-hs1.tamilstream.in/joshuatv/joshuatv/playlist.m3u8": {
     "fails": 3,
@@ -2192,7 +2192,7 @@
   "http://kirubaitv.phoenixcreations.online/kirubaitv/kirubaitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.sscloud7.in/live/paasamalartv/index.m3u8": {
     "fails": 3,
@@ -2202,7 +2202,7 @@
   "https://ipcloud.live/karthick/karthicktvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/karthick/vimaltv/index.m3u8": {
     "fails": 3,
@@ -2232,22 +2232,22 @@
   "http://122.165.249.163:8080/hls/supertv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.rojatv.cloud/super/tv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ark.inet.moe/ark/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ktismaservers.in:3917/live/arktvlive.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://view.rcserver.in/tmp_hls23/kaalaitv/index.m3u8": {
     "fails": 3,
@@ -2277,12 +2277,12 @@
   "https://web.applelive.in/stream/acntv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://web.applelive.in/stream/anjaitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://web.applelive.in/anisatv/anisatv/index.m3u8": {
     "fails": 3,
@@ -2292,20 +2292,20 @@
   "https://live.applelive.in/ruhashatv/ruhashatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/ezhiltv/ezhilhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://web.applelive.in/koodaltv/koodaltv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://sanplayout.xyz/live2/crayonztv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
@@ -2317,7 +2317,7 @@
   "https://stream.onecloudlive.in/mullaitvhd/thirumalai/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/saharatv/saharatvhd/index.m3u8": {
     "fails": 3,
@@ -2327,7 +2327,7 @@
   "https://kayal.inet.moe/kayal/kayaltv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://play.applelive.in/islamicchannel/islamicchannel.m3u8": {
     "fails": 3,
@@ -2347,30 +2347,30 @@
   "https://arputharyesutv.arputharyesutv.com/live/md/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://account33.livebox.co.in/jesushelpshls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/foxtv/foxtv/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/ctn/ctntvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/ctn/arasu/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/ctn/magalir/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_503"
   },
@@ -2382,7 +2382,7 @@
   "https://ktismaservers.in:3382/live/tcbntvlive.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://server1.thewebworld.in:3797/stream/play.m3u8": {
     "fails": 3,
@@ -2392,42 +2392,42 @@
   "https://ktismaservers.in:3220/hybrid/play.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://2-fss-2.streamhoster.com/pl_118/203324-1410936-1/chunklist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/rtv/rtvstream/index.m3u8": {
-    "fails": 7,
+    "fails": 8,
     "ever_live": false,
-    "last_reason": "http_403"
+    "last_reason": "http_503"
   },
   "https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://3.proxy.nellaiiptv.com/NOTV/NEWS80/index.m3u8?token=GTR": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://ctv.phoenixcreations.online/ctv/ctv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://thentv.stream.onecloudlive.in/thentv/thentvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://rktv.phoenixcreations.online/rktv/rktv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rktv-hs1.tamilstream.in/rktv/tenkasi/playlist.m3u8": {
     "fails": 3,
@@ -2437,7 +2437,7 @@
   "http://mangalamtv.phoenixcreations.online/mangalamtv/mangalam/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://sstv-ott.tamilstream.in/sstv/sstv/playlist.m3u8": {
     "fails": 3,
@@ -2445,37 +2445,37 @@
     "last_reason": "dns_not_found"
   },
   "http://rajatv.phoenixcreations.online/rajatv/raja/playlist.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://mmtv.phoenixcreations.online/mmtv/mm/index.mpd": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.bmlive.net/webaduga/webaduga/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream6.livebox.co.in/manasutvhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/mm/maduratv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.notvstream.in/starmedia/starmedia/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://jowhtv.phoenixcreations.online/jowhtv/jowh/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
@@ -2492,7 +2492,7 @@
   "https://ipcloud.live/mathantv/mathantv/index.mpd": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/citytv/citytv/index.m3u8": {
     "fails": 3,
@@ -2510,24 +2510,24 @@
     "last_reason": "http_404"
   },
   "https://web.applelive.in/stream/ttntv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
   "https://web.applelive.in/ommtv/ommtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://web.applelive.in/stream/ammatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://web.applelive.in/stream/srtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://web.applelive.in/stream/kktv/index.m3u8": {
     "fails": 3,
@@ -2537,7 +2537,7 @@
   "http://malartv.sscloud7.in/malartv/malartv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/righttv/live/index.m3u8": {
     "fails": 3,
@@ -2547,12 +2547,12 @@
   "https://stream.ashokadigital.net/thendraltv/thendraltv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://ratchagartv.phoenixcreations.online/ratchagartv/ratchagar/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/0fca457c/index.m3u8": {
     "fails": 3,
@@ -2562,37 +2562,37 @@
   "http://117.247.192.123:8080/vds/vds.m3u8?psk=123456": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://cdn.utvtamil.in/utvkovai/utv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://apis.avmediawork.in/tvhls/stv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cloudstream4k.com/jptvhd/bsk/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.rojatv.cloud/ATNHD/onecloud/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://hdstreambox.in:1935/Arramtv/livetv/playlist.m3u8": {
-    "fails": 2,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "timeout"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live3.onecloudlive.in/luckytv/luckytvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.rojatv.cloud/LUCKYTV/onecloud/index.m3u8": {
     "fails": 3,
@@ -2605,29 +2605,29 @@
     "last_reason": "http_404"
   },
   "https://3.proxy.nellaiiptv.com/NOTV/VTV1/index.m3u8?token=GTR": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://real-vk.proxy.nellaiiptv.com/VTV/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://stream.onecloudlive.in/ksrtv/ksrtvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/bhairavatv/bhairavahd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/sabaritv/sabaritvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/vip/viptv/index.m3u8": {
     "fails": 3,
@@ -2637,17 +2637,17 @@
   "https://joy.inet.moe/live/joytv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ktismaservers.in:3412/live/joytvlive.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://dmtv.iptv.pics/live/dmtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://server1.thewebworld.in:3208/hybrid/play.m3u8": {
     "fails": 3,
@@ -2657,20 +2657,20 @@
   "http://144.217.77.42:8888/gta_tamil/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.cmr24.fm/TVI/HD/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://live20.bozztv.com/giatv/giatv-Sooriyantv/Sooriyantv/playlist.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
@@ -2680,14 +2680,14 @@
     "last_reason": "dns_not_found"
   },
   "https://ap02.iqplay.tv:8082/hls/thailive/playlist.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "https://kali.vdopanel.com:3169/stream/play.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ca.streamjo.com/live/samugam.m3u8": {
     "fails": 3,
@@ -2697,15 +2697,15 @@
   "https://eu.streamjo.com/eetlive/eettv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://btc.inet.moe/live/btctv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://tcclbtc.iptelevision.live/btc/video.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
@@ -2727,7 +2727,7 @@
   "https://meiveli.livebox.co.in/MEIVELIMAINhls/meivelimain.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://transcoding.livebox.co.in/Yeshuahls/live.m3u8": {
     "fails": 3,
@@ -2737,7 +2737,7 @@
   "https://rtmp.applelive.in/twoctv/twoctv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.xstream.onecloudlive.in/abinayatv/abinayatv/index.m3u8": {
     "fails": 3,
@@ -2745,7 +2745,7 @@
     "last_reason": "http_404"
   },
   "https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
@@ -2757,42 +2757,42 @@
   "https://ktismaservers.in:3902/live/salvationtvlive.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.iplive.xyz/faithtv/faithtv/index.m3u8": {
-    "fails": 3,
-    "ever_live": false,
-    "last_reason": "http_404"
+    "fails": 0,
+    "ever_live": true,
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://livetv.adhisayamtv.org/adhisayamtv/83a062a18a761b948a73ad2ba7747a8f.sdp/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ashokadigital.net/mtvlive/mtvlive/index.m3u8": {
-    "fails": 0,
-    "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
-  },
-  "http://indiamatrix.in/thuthitv/thuthitv.m3u8": {
-    "fails": 0,
-    "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
-  },
-  "http://indiamatrix.in/sirustigartv/sirustigartv.m3u8": {
-    "fails": 0,
-    "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
-  },
-  "http://indiamatrix.in/penieltv/penieltv.m3u8": {
     "fails": 3,
     "ever_live": true,
     "last_reason": "http_404"
   },
+  "http://indiamatrix.in/thuthitv/thuthitv.m3u8": {
+    "fails": 0,
+    "ever_live": true,
+    "last_ok": "2026-12-20 08:53:21 AM IST"
+  },
+  "http://indiamatrix.in/sirustigartv/sirustigartv.m3u8": {
+    "fails": 0,
+    "ever_live": true,
+    "last_ok": "2026-12-20 08:53:21 AM IST"
+  },
+  "http://indiamatrix.in/penieltv/penieltv.m3u8": {
+    "fails": 0,
+    "ever_live": true,
+    "last_ok": "2026-12-20 08:53:21 AM IST"
+  },
   "https://sanplayout.xyz/live2/silversatmedia/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://srvx.nellaiiptv.com/restream/4yw4r6/index.m3u8": {
     "fails": 3,
@@ -2802,22 +2802,22 @@
   "https://stream.onecloudlive.in/thangamtv/thangamtvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://5dd3981940faa.streamlock.net/goodnewstime/goodnewstime/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.onecloudlive.in/jmhd/jmtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ipcloud.live/kathirtvhd/livestream/index.m3u8": {
-    "fails": 1,
+    "fails": 2,
     "ever_live": true,
-    "last_reason": "http_503"
+    "last_reason": "http_403"
   },
   "http://dharnitv.phoenixcreations.online/dharnitv/dharni/playlist.m3u8": {
     "fails": 3,
@@ -2832,22 +2832,22 @@
   "https://app.xstream.onecloudlive.in/pgtv/pgtvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.primestream.in/prime/music/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
   "http://deepam.7starcloud.com:1935/live/deepamtv/live.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://shreeparams.7starcloud.com:1935/live/paramstv/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://jhptv.7starcloud.com:1935/live/jhptv/playlist.m3u8": {
     "fails": 3,
@@ -2857,7 +2857,7 @@
   "https://cloudstream4k.com/shakthihd/bsk/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://devatv.sscloud7.in/live/devatv/index.m3u8": {
     "fails": 3,
@@ -2867,20 +2867,20 @@
   "http://saitv.sscloud7.in/live/livesaitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.applelive.in/boobsh/boobsh/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.apcloud.in/mrtv/mrtvhd/index.mpd": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://jothi.inet.moe/jothitv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
@@ -2900,14 +2900,14 @@
     "last_reason": "http_404"
   },
   "https://srvvii.proxy.nellaiiptv.com/live/podhigai-primetv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://sanplayout.xyz/live2/idhayamkidz/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://sanplayout.xyz/live2/a1medianews/index.m3u8": {
     "fails": 3,
@@ -2917,52 +2917,52 @@
   "https://web.applelive.in/jeevaneerodaitv/jeevaneerodaitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://5790d294af2dc.streamlock.net/myjesustv/myjesustv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://account33.livebox.co.in/bibletvhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://heaventv.livebox.co.in/heaventvhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://server.streamwell.in/chittoortvhd.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://channel316.livebox.co.in/c316hls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://gracetvcgl.livebox.co.in/Gracetvhls/Gracetv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://samson.streamerr.co:8081/tvt/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://5790d294af2dc.streamlock.net/aathitv/aathitv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://ptuf.ridsys.in/riptv/live/S_MEDIA/index.m3u8": {
     "fails": 3,
@@ -2980,7 +2980,7 @@
     "last_reason": "http_404"
   },
   "https://stream.iplive.xyz/limetv/limetvchannel/index.mpd": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
@@ -2992,47 +2992,47 @@
   "https://sanplayout.xyz/live2/retromusichd/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.xstream.onecloudlive.in/maduraiarasi/livestream/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://3.proxy.nellaiiptv.com/DINESH/EURO/index.m3u8?token=YAAL": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://3.proxy.nellaiiptv.com/DINESH/NRJTV/index.m3u8?token=YAAL": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://3.proxy.nellaiiptv.com/DINESH/PJTV/index.m3u8?token=YAAL": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://2.proxy.nellaiiptv.com/EyeMedia/EyeTV/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://2.proxy.nellaiiptv.com/EyeMedia/music/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://2.proxy.nellaiiptv.com/EyeMedia/comedy/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://princetv.phoenixcreations.online/princetv/prince/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://belantv.phoenixcreations.online/belantv/belan/playlist.m3u8": {
     "fails": 3,
@@ -3042,7 +3042,7 @@
   "http://sritv.phoenixcreations.online/sritv/sri/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://veltv.phoenixcreations.online/veltv/vel/playlist.m3u8": {
     "fails": 3,
@@ -3065,19 +3065,19 @@
     "last_reason": "dns_not_found"
   },
   "https://view.apserver.in/tmp_hls6/srisakthitv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "http://real-vk.proxy.nellaiiptv.com/PDPTV/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://srvvii.nellaiiptv.com:8033/app-restream/e434f1-dureshtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://srvvii.nellaiiptv.com:8033/iptv.com/live/smstv/index.m3u8": {
     "fails": 3,
@@ -3087,12 +3087,12 @@
   "http://srvvii.nellaiiptv.com:8033/app-restream/j0tt23-thendraltv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://srvvii.nellaiiptv.com:8033/app-restream/av4i2-sharktv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://srvvii.nellaiiptv.com:8033/https://http://-restream/dbjd1j-gjvtv/index.m3u8": {
     "fails": 3,
@@ -3105,47 +3105,47 @@
     "last_reason": "http_404"
   },
   "https://real-vk.proxy.nellaiiptv.com/SRIVARAHITV/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://real-vk.proxy.nellaiiptv.com/TELEMAX/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://real-vk.proxy.nellaiiptv.com/DIAMONDTV/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://real-vk.proxy.nellaiiptv.com/DIAMONDTALKIES/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://real-vk.proxy.nellaiiptv.com/DIAMONDMUSIC/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://1.proxy.nellaiiptv.com/srivinayagatv/hd/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://1.proxy.nellaiiptv.com/srivinayagatv/movies/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://1.proxy.nellaiiptv.com/srivinayagatv/music/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://1.proxy.nellaiiptv.com/srivinayagatv/hollywood/playlist.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
@@ -3167,12 +3167,12 @@
   "http://srvvii.nellaiiptv.com:8033/app-restream/u2m3so-lourdestv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://srvvii.nellaiiptv.com:8033/app-restream/150cqo-selfietv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://srvx.nellaiiptv.com/restream/rwtcwi/index.m3u8": {
     "fails": 3,
@@ -3187,20 +3187,20 @@
   "https://live3.onecloudlive.in/sunsmart/sunsmarttvhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://real-vk.proxy.nellaiiptv.com/SUNSMARTTV/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://stream.onecloudlive.in/thoma/thoma/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://real-vk.proxy.nellaiiptv.com/SAKTHITV/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
@@ -3212,7 +3212,7 @@
   "https://rtmp.notvstream.in/anj/anjtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rstv.stream.onecloudlive.in/rstv/rstvhd/index.m3u8": {
     "fails": 3,
@@ -3245,7 +3245,7 @@
     "last_reason": "http_404"
   },
   "http://103.186.231.25:8080/hls/mayiltv/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_500"
   },
@@ -3262,7 +3262,7 @@
   "http://srvvii.nellaiiptv.com:8033/app-restream/rhk94a-swasthiktv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://deva.nellaiiptv.com/Gurudevan/tv/index.m3u8": {
     "fails": 3,
@@ -3277,12 +3277,12 @@
   "https://live.sscloud7.in/live/kirubaitv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://thogaitv.stream.onecloudlive.in/thogaitv/12345678/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://hlsstream.olidigital.in/sgbtv/sgbtv/index.m3u8": {
     "fails": 3,
@@ -3290,24 +3290,24 @@
     "last_reason": "http_404"
   },
   "https://sarah-7starcloud-com.proxy.nellaiiptv.com/live/sarahtv/live.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://app.ashokadigital.net/app/eb990565/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://lanka.vaanam24.com:3712/hybrid/play.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "https://live.toponlinetv.com/abnaztv/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/knrtv/knrtvhd/index.m3u8": {
     "fails": 3,
@@ -3317,10 +3317,10 @@
   "http://ctntv.7starcloud.com:1935/live/ctn/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://3.proxy.nellaiiptv.com/DINESH/YUGAM/index.m3u8?token=YAAL": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
@@ -3337,7 +3337,7 @@
   "http://hlsstream.apcloud.in/aptv/aptv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/cctv/cctvhd/index.m3u8": {
     "fails": 3,
@@ -3345,14 +3345,14 @@
     "last_reason": "http_404"
   },
   "https://lanka.vaanam24.com:3682/hybrid/play.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "connection_error"
   },
   "http://210.18.191.60/hls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://icm.iptv.pics/live/icmtv/index.m3u8": {
     "fails": 3,
@@ -3362,7 +3362,7 @@
   "rtmp://victorytv.indiamatrix.in/victorytv/victorytv": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://agashamtv.stream.ipcloud.live/agashamtv/livestream/index.m3u8": {
     "fails": 3,
@@ -3377,7 +3377,7 @@
   "https://gun.phoenixcreations.online/khilatv/khilatv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://oqgdrwzzy4rm-hls-live.5centscdn.com/eye/dd6f0d500e182201ad9681c7cc7d4f9e.sdp/playlist.m3u8": {
     "fails": 3,
@@ -3385,39 +3385,39 @@
     "last_reason": "http_404"
   },
   "https://live.onecloudlive.in/palaartv/palaartv/index.m3u8?token=github.com/amazeyourself": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.onecloudlive.in/palaartv/nilatv/index.m3u8?token=github.com/amazeyourself": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.xstream.onecloudlive.in/vtrtelevision/vtrhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://5dd3981940faa.streamlock.net/aalayamtv/aalayamtv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://bk7l2z5nlx53-hls-live.5centscdn.com/alpha/55f071ebe5152828fdcc330c765659ea.sdp/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://gopuram.stream.onecloudlive.in/gopuram/gopuramhd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.applelive.in/aalayatv/aalayatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://hlsstream.olidigital.in/adhiralaitv/adhiralaitv/index.m3u8": {
     "fails": 3,
@@ -3425,7 +3425,7 @@
     "last_reason": "http_404"
   },
   "http://iptv.iptelevision.live/smadantv/index.m3u8?token=github.com/amazeyourself": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
@@ -3447,22 +3447,22 @@
   "https://stream.d6-pro.com/dtv/live/video.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.d6-pro.com/Tunes6music/live/video.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.d6-pro.com/dbhakhi/live/video.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/thalapathytv/thalapathytv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/riyatv/riyatv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3472,7 +3472,7 @@
   "https://applelive.in/darktv/darktv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://rojatventer.stream.nellaiiptv.com/rojatventer/rojatventer/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3487,52 +3487,52 @@
   "https://applelive.in/shatv/shatv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://thendraltvhd.live.mystreams.in/live/thendraltv-hd/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/jcvtv/jcvtv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/jcvtv/jcvmusix/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/haitv/haitv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/stv/stv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live-stream.in/ashokatv/ashokatv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://whistletv1.stream.nellaiiptv.com:80/live/whistletv1/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://whistletv2.stream.nellaiiptv.com/live/whistletv2/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/appletv/appletv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/appletv/appletvklm/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3542,7 +3542,7 @@
   "https://applelive.in/jeysontv/jeysontv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/jjmax/jjmax/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3552,12 +3552,12 @@
   "https://applelive.in/selfeetv/selfeetv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/jctv/jctv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/digitaltv/digitaltv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3572,57 +3572,57 @@
   "http://appletv.live.mystreams.in/live/appletv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://account9.livebox.co.in/velantvhls/live.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/7086d917/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/9d60f10e/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ashokadigital.net/KMTELEVISION/kmtelevision/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://srv-i.maduraiiptv.in/live/JEYASUBBUTV/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://applelive.in/smaxtv/smaxtv/index.m3u8?origin=github.com/amazeyourself": {
-    "fails": 0,
+    "fails": 3,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_404"
   },
   "https://rtmp.applelive.in/velavantv/srivelavantvultrahd/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/mcntv/mcntv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/stntv/stntvhd/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/stntv/stntv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/robotv/robotv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3632,12 +3632,12 @@
   "https://applelive.in/jaitv/jaitv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/vasanthtv/vasanthtv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/vtv/vtv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3660,14 +3660,14 @@
     "last_reason": "dns_not_found"
   },
   "https://hd.singamcloud.in/udhayam/udhayamtv/index.m3u8?origin=github.com/amazeyourself": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/atn/atn/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/dolphintv/dolphintv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3677,27 +3677,27 @@
   "https://applelive.in/crstv/crstv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/joygoodnewstv/joygoodnewstv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/shammahtv/shammahtv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/mariyamathatv/mariyamathatv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/devatv/devatv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/jesustv/jesustv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3707,17 +3707,17 @@
   "https://applelive.in/praisetv/praisetv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/nithyavelichamtv/nithyavelichamtv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/winvisiontv/winvisiontv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/gcv/gcv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3730,9 +3730,9 @@
     "last_reason": "http_404"
   },
   "https://applelive.in/globaltv/globaltv/index.m3u8?origin=github.com/amazeyourself": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/penguinhd/penguinhd/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3742,17 +3742,17 @@
   "https://applelive.in/mapatv/mapatv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/mariyaannaitv/mariyaannaitv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/gospeltv/gospeltv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/jesusalivetv/jesusalivetv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3760,14 +3760,14 @@
     "last_reason": "http_404"
   },
   "https://applelive.in/royaltv/royaltv/index.m3u8?origin=github.com/amazeyourself": {
-    "fails": 0,
+    "fails": 3,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_reason": "http_404"
   },
   "https://applelive.in/holylandtv/holylandtv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/ayyatv/ayyatv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3797,15 +3797,15 @@
   "https://srv-i.maduraiiptv.in/live/righttv-sd/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://hlsstream.olidigital.in/primemusic/primemusic/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://jothi.inet.moe/jothitv/index.m3u8?origin=github.com/amazeyourself": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_400"
   },
@@ -3827,7 +3827,7 @@
   "http://podhigai-primetv.stream.nellaiiptv.com/live/podhigai-primetv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://sharktv.stream.mystreams.in/sharktv/sharktv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3837,7 +3837,7 @@
   "http://srvvii.nellaiiptv.com:8033/app-restream/rwtcaa-stv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://sunsmart.ipcloud.live/sunsmarttv/sunsmarttv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3847,12 +3847,12 @@
   "https://live-stream.in/vaagaitv/vaagaitv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://applelive.in/mtntv/mtntv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://tvstream.cloudlive24.com/live/c882af65-7145-4e9b-9fc0-bffede00e640.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3867,32 +3867,32 @@
   "http://eyetv.live.mystreams.in:80/live/eyetv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.onecloudlive.in/palaartv/palaartv/index.m3u8?origin=github.com/amazeyourself": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.onecloudlive.in/palaartv/nilatv/index.m3u8?origin=github.com/amazeyourself": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://iptv.iptelevision.live/smadantv/index.m3u8?origin=github.com/amazeyourself": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "https://live-stream.in/archanatv/archanatv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live4.onecloudlive.in/tamil/live/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/341dfe1b/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3917,7 +3917,7 @@
   "https://rtmp.applelive.in/kingdomtv/kingdomtv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.apcloud.in/SriVELAVANTVULTRAHD/srivelavantv/video.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3932,7 +3932,7 @@
   "https://live3.onecloudlive.in/deiveegam/deiveegamtv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.onecloudlive.in/amn/amntv/index.m3u8?origin=github.com/amazeyourself": {
     "fails": 3,
@@ -3952,15 +3952,15 @@
   "http://sarplus.phoenixcreations.online/sarplus/sarplus/playlist.m3u8?origin=github.com/amazeyourself": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://198.144.149.206:8080/DINESH/YAALTV/index.m3u8?origin=github.com/amazeyourself&token=YAAL": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://shinetv.ipcloud.live/shinetv/shinetv/index.m3u8?origin=github.com/amazeyourself": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
@@ -3975,14 +3975,14 @@
     "last_reason": "http_404"
   },
   "http://stream.onecloudlive.in/nachiyaatv/nachiyaahd/index.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_503"
   },
   "https://rtmphub.in/hls/ilantv/live/YesMTyuJdQmyMeWf4ktWAQ3ELJSBSDTR/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://147.93.29.33:8888/theni/channel1/index.m3u8": {
     "fails": 3,
@@ -4007,37 +4007,37 @@
   "http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://cloud.logichost.in:1935/live/mplus/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://kcnsdhlsapp.ylivestream.com/kcnsdapphls/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://royalstarindia.co.in/pularitv_hls/pularitv.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.wmncdn.net/worldtoworld/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://5a1178b42cc03.streamlock.net/8182/8182/playlist.m3u8": {
     "fails": 3,
@@ -4062,12 +4062,12 @@
   "https://kcltv.livebox.co.in/kclhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8": {
     "fails": 3,
@@ -4077,7 +4077,7 @@
   "https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://cloud.logichost.in:1935/kannurvision/live/playlist.m3u8": {
     "fails": 3,
@@ -4087,37 +4087,37 @@
   "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://cloud.logichost.in:1935/live/citi/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.skystream.in/live/southvsnklm/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.skystream.in/live/citytv2924/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.skystream.in/live/citykannurcity/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.skystream.in/live/newmedia2924/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://livestream.vibgyortv.com/hls/stream.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://sx.nellaiiptv.com/app-restream/4vw22q-keralagtpltv/index.m3u8": {
     "fails": 3,
@@ -4132,7 +4132,7 @@
   "https://desitashantv.livebox.co.in/kmnewshls/kmnews.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://guru.sritv.co.in:1935/musicbeat/live/sri_network_cdn.m3u8": {
     "fails": 3,
@@ -4150,9 +4150,9 @@
     "last_reason": "http_404"
   },
   "https://mumbai-edge.smartplaytv.in/namcity2/index.m3u8": {
-    "fails": 4,
+    "fails": 3,
     "ever_live": false,
-    "last_reason": "timeout"
+    "last_reason": "http_404"
   },
   "http://guru.sritv.co.in:1935/akshaytv/live/sri_network_cdn.m3u8": {
     "fails": 3,
@@ -4170,9 +4170,9 @@
     "last_reason": "http_404"
   },
   "https://mumbai-edge.smartplaytv.in/Siri/index.m3u8": {
-    "fails": 4,
+    "fails": 3,
     "ever_live": false,
-    "last_reason": "timeout"
+    "last_reason": "http_404"
   },
   "http://guru.sritv.co.in:1935/sity/live/sri_network_cdn.m3u8": {
     "fails": 3,
@@ -4210,12 +4210,12 @@
     "last_reason": "http_404"
   },
   "http://103.159.180.34:5001/live/3504.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "http://103.159.180.34:5001/live/3461.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
@@ -4225,64 +4225,64 @@
     "last_reason": "http_404"
   },
   "http://103.159.180.34:5001/live/1221.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "http://account18.livebox.co.in/jktvkannadahls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "http://account10.livebox.co.in/enewstvnoonechannelomsairamhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://shashwatha.com/hls/samrudhi/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://shashwatha.com/hls/shashwatha/1streport.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://shashwatha.com/hls/shashwatha/sambrama.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cloud.dndcommunication.in/shinekannada/shinekannada/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vvsolutions-server12.in/sindhuranews_1/video.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vvsolutions-server12.in/sindhuratv_2/video.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vvsolutions-server12.in/localtvkaratagi_15/video.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vvsolution.in/hls/dtvkannada_627.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_503"
   },
   "https://vvsolutions.in/ctvnews/ctvnews.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vvsolutions-server11.in/dcn24_44/video.m3u8": {
     "fails": 3,
@@ -4290,14 +4290,14 @@
     "last_reason": "http_404"
   },
   "https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8": {
-    "fails": 1,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "timeout"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://account19.livebox.co.in/mmtvhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vvsolutions-server12.in/gubbinewskannada_11/video.m3u8": {
     "fails": 3,
@@ -4305,7 +4305,7 @@
     "last_reason": "http_404"
   },
   "https://server.thelegitpro.in/bhakthisiri/bhakthisiri/index.m3u8": {
-    "fails": 1,
+    "fails": 2,
     "ever_live": true,
     "last_reason": "no_media_segments"
   },
@@ -4317,12 +4317,12 @@
   "https://mars.streambridge.cloud/onekannadanews/live/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://venus.streambridge.link:8047/kannada/virattv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vvsolutions-server14.in/cbsnews_12/video.m3u8": {
     "fails": 3,
@@ -4330,19 +4330,19 @@
     "last_reason": "http_404"
   },
   "https://servers.castlerockin.com:5443/WebRTCApp/streams/nammatvshimoga.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mars.streambridge.cloud/uchannel/live/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cloud.dndcommunication.in/mediatv/mediatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vvsolutions-server14.in/krantisamachar_17/video.m3u8": {
     "fails": 3,
@@ -4350,473 +4350,473 @@
     "last_reason": "http_404"
   },
   "https://live.streambox24.in:5443/SalamBengalore/streams/SalamBengalore.m3u8": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "timeout"
   },
   "https://livestream.sunnxt.com/4d0eb3cde30247ada4ade679fdfbaf86/AdithyaTVB_IN_index.mpd": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://livestream.sunnxt.com/3ed29d5b01b546eaa05d184cd87535f1/ChuttiTVB_IN_index.mpd": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://livestream.sunnxt.com/6b79451f54284b3fb680fd717ee008dc/SunLifeB_IN_index.mpd": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://livestream.sunnxt.com/61477b4c8d8d45d5a49e044cc1dffc60/KTVHDB_IN_index.mpd": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://livestream.sunnxt.com/d434796d90fa4dc9b7ecfacedbe683f1/SunMusicHDB_IN_index.mpd": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://livestream2.sunnxt.com/19ee29194c4d4fc286c3e697362e60cd/SunTVHDB_IN_index.mpd": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "http_403"
   },
   "https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8": {
-    "fails": 1,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "timeout"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://yupp-tv.keralive.workers.dev/120723/smil:athavantv1.smil/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://login.bheem.tv/bpk-tv/22602/output/index.mpd?": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://login.bheem.tv/bpk-tv/22378/output/index.mpd?": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/chunklist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live.we2live.in/dheerantv/dheerantv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://login.bheem.tv/bpk-tv/22652/output/index.mpd?": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mproxy.keralive.workers.dev/http://eyetv.live.mystreams.in/live/eyetv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://webcast.emn.onl/IBC2/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://webcast.emn.onl/IBC/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://sanplayout.xyz/live2/idhayamtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/isaiaruvi_nim_https/140622/isaiaruvi/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://login.bheem.tv/bpk-tv/22374/output/index.mpd?": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://login.bheem.tv/bpk-tv/22373/output/index.mpd?": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://login.bheem.tv/bpk-tv/22376/output/index.mpd?": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.bmlive.net/bms/kcmusic/stream.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starvijay_live_https/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cdn.pishow.tv/ott/live/1253/master.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://yuppparoriglin.akamaized.net/181224/smil:mathimugam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "variant_failed"
   },
   "https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://d1msejlow1t3l4.cloudfront.net/fta/moontv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://segment.yuppcdn.net/050522/murasu/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://d1msejlow1t3l4.cloudfront.net/fta/peppers/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://yupp-tv.keralive.workers.dev/120723/smil:polimertv1.smil/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://da86m1sqpm3o0.cloudfront.net/260723/smil:puthuyugam1.smil/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://proxy.b4uplay.com/http://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://proxy.b4uplay.com/http://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://proxy.b4uplay.com/http://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ssai.adstudio.runn.media/manifest/live/runntv/rojamov/runntv/master.m3u8?&w=1920&h=1080&cb=1796184826684_54212&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Movies&channel_name=ROJA%2520MOVIES&language=&content_title=&content_genre=Movies&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "segment_fetch_failed"
   },
   "https://ssai.adstudio.runn.media/manifest/live/runntv/rojatv/runntv/master.m3u8?&w=1920&h=1080&cb=1796184996884_96750&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Entertainment&channel_name=ROJA%2520TV&language=&content_title=&content_genre=Entertainment&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "segment_fetch_failed"
   },
   "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8": {
-    "fails": 1,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "timeout"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/siripoli_nim_https/240122/siripoli/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://d2gvyg6lvauoko.cloudfront.net/230226/srisankaratamil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://runn-tv.keralive.workers.dev/runntv/stream/suptam/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cdn.zionmediait.com/zionmediaitserver2024/97484f5ce6da96e496a9b87c439835d0.sdp/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cd198.anystream.uk:9092/kaneen/thailive/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://d1rf0vmxuk9xgp.cloudfront.net/981f8f06-782a-4962-b5e0-7dcccd65279c_0_HLS/manifest.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cc-nuot8fierqxsv.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nuot8fierqxsv/vglive-sk-505974/v1/019ed4237f0f15fc600b1796d4ad80/019ed42e801215fc600b1796d4ad83/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mumbai-edge.smartplaytv.in/utv/index.m3u8": {
-    "fails": 1,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "timeout"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://vasanth.pc.cdn.bitgravity.com/vasanth/secure/live/feed01/playlist_b250.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://tglmp01.akamaized.net/out/v1/8605c1013e3148aa809c296dd76c3fa5/manifest.mpd": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://da86m1sqpm3o0.cloudfront.net/120723/smil:vendhartv.smil/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://yuppparoriglin.akamaized.net//181224//smil:wowkidztam.smil//playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b": {
-    "fails": 6,
+    "fails": 7,
     "ever_live": false,
     "last_reason": "variant_failed"
   },
   "https://phoenixcreations.keralive.workers.dev/aadhavantamiltv/aadhavantamiltv/aadhavantamiltv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.onecloudlive.in/sachintv/aarontvhd/index.m3u8": {
-    "fails": 1,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_503"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ipcloud.live/asokatv/asokahd/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://ott.bhagyam.net/hls/bhagyamweb/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://mproxy.keralive.workers.dev/http://srvvii.nellaiiptv.com:8033/app-restream/e434f1-dureshtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://recordings.eyetamil.tv/livetv/index.m3u8?token=eyetamil2024": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/jostv/jostv/jostv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/gun/khilatv/khilatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.iplive.xyz/smmedia/liontv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/mmtv/mmtv/mm/index.mpd": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/madhantv/madhantv/madhantv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/mangalamtv/mangalamtv/mangalam/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/nagatv/nagatv/nagatv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/princetv/princetv/prince/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/punnagaidesamtv/punnagaidesamtv/punnagaidesamtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/rktv/rktv/rktv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/sarplus/sarplus/sarplus/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/sasitv/sasitv/sasitv/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/skymedia/skymedia/skymedia/index.mpd": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://annainew.livebox.co.in/srisaihls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/sritv/sritv/sri/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://5790d294af2dc.streamlock.net/tvt/tvt/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://phoenixcreations.keralive.workers.dev/almthendraltv/almthendraltv/almthendraltv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://hlsstream.olidigital.in/vtv/vtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/89c09acf/index.m3u8": {
-    "fails": 3,
+    "fails": 0,
     "ever_live": true,
-    "last_reason": "http_404"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://live-stream.in/vtv/vtv/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/3b31be9f/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://app.ashokadigital.net/app/68b001a0/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cdn.smartstream.video/smartstream-us/velichamtv/velichamtv/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://account11.livebox.co.in/vidyaltvhls/live.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://rtmp.bmlive.net/webaduga/webaduga/stream.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/chunks.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://stream.ottlive.co.in/newstamil/index.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://segment.yuppcdn.net/240122/news7/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://segment.yuppcdn.net/110322/polimernews/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   },
   "https://livegeoroueu.akamaized.net/120723/smil:seithagal.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b": {
     "fails": 0,
     "ever_live": true,
-    "last_ok": "2026-12-20 05:22:26 AM IST"
+    "last_ok": "2026-12-20 08:53:21 AM IST"
   }
 }
