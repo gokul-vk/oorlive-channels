@@ -1,36 +1,36 @@
 {
-  "updated_at_ist": "2026-12-25 06:46:50 AM IST",
-  "updated_at_utc": "2026-12-25 01:16:50 UTC",
+  "updated_at_ist": "2026-12-25 03:34:58 PM IST",
+  "updated_at_utc": "2026-12-25 10:04:58 UTC",
   "checked_from": "Cloud Runner",
   "schedule": "Every 3 hours",
   "ffprobe_enabled": true,
   "checked_total": 964,
-  "live": 493,
-  "grace_kept_3strike": 5,
-  "slow_network_live": 93,
-  "speed_network_live": 400,
-  "dead": 471,
+  "live": 512,
+  "grace_kept_3strike": 17,
+  "slow_network_live": 108,
+  "speed_network_live": 404,
+  "dead": 452,
   "duplicates_separated": 701,
-  "duration_seconds": 838.8,
+  "duration_seconds": 901.3,
   "files_updated": true,
   "channel_id_ranges": {
-    "Tamil": "#1 - #445",
-    "Telugu": "#446 - #447",
-    "Malayalam": "#448 - #453",
-    "Kannada": "#454 - #470",
-    "Hindi": "#471 - #477",
-    "English": "#478 - #492",
-    "International": "#493 - #493"
+    "Tamil": "#1 - #464",
+    "Telugu": "#465 - #466",
+    "Malayalam": "#467 - #472",
+    "Kannada": "#473 - #490",
+    "Hindi": "#491 - #497",
+    "English": "#498 - #511",
+    "International": "#512 - #512"
   },
   "by_language": {
     "Tamil": {
       "total": 875,
-      "live": 445,
-      "dead": 430,
-      "slow_network": 85,
-      "speed_network": 360,
-      "with_district": 288,
-      "general": 157
+      "live": 464,
+      "dead": 411,
+      "slow_network": 102,
+      "speed_network": 362,
+      "with_district": 303,
+      "general": 161
     },
     "Hindi": {
       "total": 9,
@@ -45,8 +45,8 @@
       "total": 16,
       "live": 6,
       "dead": 10,
-      "slow_network": 1,
-      "speed_network": 5,
+      "slow_network": 0,
+      "speed_network": 6,
       "with_district": 6,
       "general": 0
     },
@@ -61,11 +61,11 @@
     },
     "Kannada": {
       "total": 37,
-      "live": 17,
-      "dead": 20,
-      "slow_network": 1,
-      "speed_network": 16,
-      "with_district": 17,
+      "live": 18,
+      "dead": 19,
+      "slow_network": 0,
+      "speed_network": 18,
+      "with_district": 18,
       "general": 0
     },
     "International": {
@@ -79,18 +79,18 @@
     },
     "English": {
       "total": 24,
-      "live": 15,
-      "dead": 9,
+      "live": 14,
+      "dead": 10,
       "slow_network": 5,
-      "speed_network": 10,
-      "with_district": 15,
+      "speed_network": 9,
+      "with_district": 14,
       "general": 0
     }
   },
   "by_state_or_country_live": {
-    "Tamil Nadu": 428,
-    "Karnataka": 16,
-    "International": 15,
+    "Tamil Nadu": 447,
+    "Karnataka": 17,
+    "International": 14,
     "Canada": 8,
     "Maharashtra": 6,
     "Kerala": 6,
@@ -102,7 +102,7 @@
     "India": 1
   },
   "dead_reasons": {
-    "http_404": 278,
+    "http_404": 259,
     "timeout": 103,
     "dns_not_found": 36,
     "http_400": 15,
